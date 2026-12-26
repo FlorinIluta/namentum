@@ -1,0 +1,161 @@
+{
+  "engine_mode": "generic_standard_v1",
+  "run_id": "NIME_STANDARD_100",
+  "seed": 9505000,
+  "search_scale": "native",
+  "raw_target_total": 100,
+  "island_targets": {
+    "A": 10,
+    "B": 10,
+    "C": 10,
+    "D": 10,
+    "E": 10,
+    "F": 10,
+    "G": 10,
+    "H": 10,
+    "I": 10,
+    "J": 10
+  },
+  "creative_survivor_target": 40,
+  "human_visible_target": 30,
+  "serious_ranked_target": 60,
+  "project_profile": "configs/projects/PROJECT_TEMPLATE_STANDARD_V1.json",
+  "runtime_profile": "laptop_safe_2",
+  "generation_sharding": {
+    "A": {
+      "nominal_worker_target": 2500,
+      "max_worker_target": 3000,
+      "oversample_fraction": 0.06
+    },
+    "B": {
+      "nominal_worker_target": 2500,
+      "max_worker_target": 3000,
+      "oversample_fraction": 0.06
+    },
+    "C": {
+      "nominal_worker_target": 2500,
+      "max_worker_target": 3000,
+      "oversample_fraction": 0.06
+    },
+    "D": {
+      "nominal_worker_target": 2500,
+      "max_worker_target": 3000,
+      "oversample_fraction": 0.06
+    },
+    "E": {
+      "nominal_worker_target": 2500,
+      "max_worker_target": 3000,
+      "oversample_fraction": 0.06
+    },
+    "F": {
+      "nominal_worker_target": 2500,
+      "max_worker_target": 3000,
+      "oversample_fraction": 0.06
+    },
+    "G": {
+      "nominal_worker_target": 2500,
+      "max_worker_target": 3000,
+      "oversample_fraction": 0.06
+    },
+    "H": {
+      "nominal_worker_target": 2500,
+      "max_worker_target": 3000,
+      "oversample_fraction": 0.06
+    },
+    "I": {
+      "nominal_worker_target": 2500,
+      "max_worker_target": 3000,
+      "oversample_fraction": 0.06
+    },
+    "J": {
+      "nominal_worker_target": 2500,
+      "max_worker_target": 3000,
+      "oversample_fraction": 0.06
+    }
+  },
+  "rdap": {
+    "concurrency": 6,
+    "delay_ms": 150,
+    "timeout_ms": 8000,
+    "retries": 2,
+    "checkpoint_every": 50
+  },
+  "personalization_policy": {
+    "mode": "review_only_no_engine_authority",
+    "generation_invariant": true,
+    "universal_quality_invariant": true,
+    "project_rerank_enabled": false,
+    "resettable": true
+  },
+  "nqr2_components": {
+    "supply": true,
+    "formation": true
+  },
+  "nqr3_components": {
+    "eligibility": true,
+    "formation": true
+  },
+  "nqr31_components": {
+    "inflection": true,
+    "people": true,
+    "filler": true,
+    "sense": true,
+    "blend": true
+  },
+  "c4_components": {
+    "supply": true,
+    "formation": true,
+    "selection": true,
+    "phoneme": true
+  },
+  "c41_components": {
+    "roles": true,
+    "selection": true,
+    "variety": true,
+    "parts": true
+  },
+  "c42_components": {
+    "seams": true,
+    "pieces": true,
+    "variety": true,
+    "source_safety": true,
+    "preflight_cache": true,
+    "domains": true
+  },
+  "c5_components": {
+    "sense_fit": true,
+    "ideas": true,
+    "explore": true,
+    "style": true,
+    "pieces": true
+  },
+  "c51_components": {
+    "lineage_safety": true
+  },
+  "c6n_components": {
+    "sound_donor_safety": true
+  },
+  "c6l_components": {
+    "visible_term_safety": true
+  },
+  "c52_components": {
+    "near_variants": true
+  },
+  "c53_components": {
+    "word_class": true,
+    "sub_senses": true,
+    "compound_parts": true,
+    "part_labels": true
+  },
+  "c54_components": {
+    "pieces": true,
+    "batch_islands": true
+  },
+  "c55_components": {
+    "rhyme_swap": true
+  },
+  "c57_components": {
+    "meaning_consistency": true,
+    "donor_review": true
+  }
+}

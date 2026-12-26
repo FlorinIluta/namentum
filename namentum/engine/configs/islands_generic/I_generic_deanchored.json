@@ -1,0 +1,20 @@
+{
+  "id": "I",
+  "name": "Naturalized invention",
+  "target": 10000,
+  "strategy": "generic_deanchored",
+  "source_files": [],
+  "candidate_types": [
+    "real",
+    "invented"
+  ],
+  "forbidden_literal_terms": [],
+  "seed_offset": 89072,
+  "version": "1.2.0-generic-standard-r17",
+  "semantic_access": "generic_neutral",
+  "quality_saturation": {
+    "allow": true,
+    "min_rows": 1,
+    "reason": "deanchored_real_role_preserved_at_historical_45pct_draw_share_while_unvalidated_naturalized_invention_remains_research_only"
+  }
+}

@@ -1,0 +1,554 @@
+{
+ "schema_version": "1.0",
+ "asset_id": "NQR2_OEWN_TYPED_RELATIONS_V1",
+ "status": "NQR2_RESEARCH_DEFAULT_OFF",
+ "runtime_role": "research suggestion material, default OFF",
+ "authority": "oewn_2025_typed_relation_projection_nqr2",
+ "default_enabled": false,
+ "source": {
+  "provider": "Open English WordNet (OEWN)",
+  "url": "https://github.com/globalwordnet/english-wordnet",
+  "version": "2025",
+  "path": "data/open/oewn/english-wordnet-2025.xml.gz",
+  "sha256": "9ca6d1dcb75f822fdd66617f7d9da48142ace38dd544d6ad5e2feca1674ad3fe",
+  "licence": "CC-BY-4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0",
+  "notice_path": "THIRD_PARTY_NOTICES/OEWN_2025_NOTICE.md",
+  "attribution": "Open English WordNet 2025 (McCrae et al.), CC BY 4.0; derived typed-relation projection by NIME NQR-2 research"
+ },
+ "bank": {
+  "path": "data/generic/GENERIC_LEXICAL_BANK_V1.csv",
+  "sha256": "69076b9e9b9d56ff81cbdf35c6572bded1fada4e7625f6d9cd70683e571a3cd4",
+  "terms": 45162
+ },
+ "policy": {
+  "path": "experimental/nqr2_engine_recovery_2026-10-20/engine_src/data/NQR2_TYPED_RELATIONS_POLICY_V1.json",
+  "sha256": "e8a21b7b3d4d9fd4adfcf48f63a18fcf6b71a0c0ea2d6f5adf0337fd6ef8fd2e",
+  "policy_id": "NQR2_TYPED_RELATIONS_POLICY_V1",
+  "denied_topic_synsets": [
+   {
+    "topic_synset_id": "oewn-00182630-n",
+    "category": "political_ideology"
+   },
+   {
+    "topic_synset_id": "oewn-00446787-n",
+    "category": "combat_hunting_violence"
+   },
+   {
+    "topic_synset_id": "oewn-00448525-n",
+    "category": "combat_hunting_violence"
+   },
+   {
+    "topic_synset_id": "oewn-00453138-n",
+    "category": "gambling_animal_cruelty"
+   },
+   {
+    "topic_synset_id": "oewn-00453279-n",
+    "category": "combat_hunting_violence"
+   },
+   {
+    "topic_synset_id": "oewn-00495779-n",
+    "category": "gambling_animal_cruelty"
+   },
+   {
+    "topic_synset_id": "oewn-00499231-n",
+    "category": "gambling_animal_cruelty"
+   },
+   {
+    "topic_synset_id": "oewn-00509963-n",
+    "category": "gambling_animal_cruelty"
+   },
+   {
+    "topic_synset_id": "oewn-00612411-n",
+    "category": "law_jurisprudence"
+   },
+   {
+    "topic_synset_id": "oewn-00613447-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-00672594-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-00695934-n",
+    "category": "law_jurisprudence"
+   },
+   {
+    "topic_synset_id": "oewn-00701905-n",
+    "category": "psychiatry_mental_health"
+   },
+   {
+    "topic_synset_id": "oewn-00705558-n",
+    "category": "psychiatry_mental_health"
+   },
+   {
+    "topic_synset_id": "oewn-00735181-n",
+    "category": "law_jurisprudence"
+   },
+   {
+    "topic_synset_id": "oewn-00748513-n",
+    "category": "sexual_content"
+   },
+   {
+    "topic_synset_id": "oewn-00761047-n",
+    "category": "military_weapons_violence"
+   },
+   {
+    "topic_synset_id": "oewn-00767761-n",
+    "category": "military_weapons_violence"
+   },
+   {
+    "topic_synset_id": "oewn-00845915-n",
+    "category": "sexual_content"
+   },
+   {
+    "topic_synset_id": "oewn-00975181-n",
+    "category": "military_weapons_violence"
+   },
+   {
+    "topic_synset_id": "oewn-01034400-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-01127115-n",
+    "category": "political_ideology"
+   },
+   {
+    "topic_synset_id": "oewn-01128014-n",
+    "category": "political_ideology"
+   },
+   {
+    "topic_synset_id": "oewn-01328932-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-01331343-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-01351171-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-01864419-n",
+    "category": "sexual_content"
+   },
+   {
+    "topic_synset_id": "oewn-02474924-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-02953127-n",
+    "category": "drugs_narcotics"
+   },
+   {
+    "topic_synset_id": "oewn-03252323-n",
+    "category": "drugs_narcotics"
+   },
+   {
+    "topic_synset_id": "oewn-03745652-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-03814104-n",
+    "category": "drugs_narcotics"
+   },
+   {
+    "topic_synset_id": "oewn-05012229-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-05296556-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-05643293-n",
+    "category": "combat_hunting_violence"
+   },
+   {
+    "topic_synset_id": "oewn-05955536-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-05960836-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-05986207-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-06052606-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-06056223-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-06059381-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-06059555-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-06061073-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-06062970-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-06063977-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-06064231-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-06064423-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-06065477-n",
+    "category": "psychiatry_mental_health"
+   },
+   {
+    "topic_synset_id": "oewn-06067070-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-06070395-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-06071957-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-06073138-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-06073656-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-06074012-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-06074973-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-06075190-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-06080976-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-06087198-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-06088528-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-06090110-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-06145709-n",
+    "category": "psychiatry_mental_health"
+   },
+   {
+    "topic_synset_id": "oewn-06157599-n",
+    "category": "political_ideology"
+   },
+   {
+    "topic_synset_id": "oewn-06171758-n",
+    "category": "law_jurisprudence"
+   },
+   {
+    "topic_synset_id": "oewn-06171939-n",
+    "category": "law_jurisprudence"
+   },
+   {
+    "topic_synset_id": "oewn-06172093-n",
+    "category": "law_jurisprudence"
+   },
+   {
+    "topic_synset_id": "oewn-06191860-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-06193615-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-06194005-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-06225371-n",
+    "category": "political_ideology"
+   },
+   {
+    "topic_synset_id": "oewn-06232886-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-06236188-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-06243034-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-06244979-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-06246956-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-06249785-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-06250061-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-06250374-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-06252178-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-06254279-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-06255946-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-06443410-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-06461405-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-06465519-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-06546650-n",
+    "category": "law_jurisprudence"
+   },
+   {
+    "topic_synset_id": "oewn-06547026-n",
+    "category": "law_jurisprudence"
+   },
+   {
+    "topic_synset_id": "oewn-06547213-n",
+    "category": "law_jurisprudence"
+   },
+   {
+    "topic_synset_id": "oewn-06551169-n",
+    "category": "military_weapons_violence"
+   },
+   {
+    "topic_synset_id": "oewn-06665623-n",
+    "category": "political_ideology"
+   },
+   {
+    "topic_synset_id": "oewn-07000717-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-08098545-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-08100476-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-08103322-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-08104536-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-08104947-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-08105438-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-08112613-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-08180172-n",
+    "category": "political_ideology"
+   },
+   {
+    "topic_synset_id": "oewn-08208631-n",
+    "category": "military_weapons_violence"
+   },
+   {
+    "topic_synset_id": "oewn-08215965-n",
+    "category": "military_weapons_violence"
+   },
+   {
+    "topic_synset_id": "oewn-08262723-n",
+    "category": "military_weapons_violence"
+   },
+   {
+    "topic_synset_id": "oewn-08336128-n",
+    "category": "political_ideology"
+   },
+   {
+    "topic_synset_id": "oewn-08458195-n",
+    "category": "law_jurisprudence"
+   },
+   {
+    "topic_synset_id": "oewn-08470310-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-08470475-n",
+    "category": "law_jurisprudence"
+   },
+   {
+    "topic_synset_id": "oewn-08471202-n",
+    "category": "law_jurisprudence"
+   },
+   {
+    "topic_synset_id": "oewn-08472282-n",
+    "category": "military_weapons_violence"
+   },
+   {
+    "topic_synset_id": "oewn-08472840-n",
+    "category": "religion"
+   },
+   {
+    "topic_synset_id": "oewn-09664887-n",
+    "category": "ethnic_identity"
+   },
+   {
+    "topic_synset_id": "oewn-09708548-n",
+    "category": "ethnic_identity"
+   },
+   {
+    "topic_synset_id": "oewn-09721373-n",
+    "category": "ethnic_identity"
+   },
+   {
+    "topic_synset_id": "oewn-09737613-n",
+    "category": "ethnic_identity"
+   },
+   {
+    "topic_synset_id": "oewn-13862918-n",
+    "category": "political_ideology"
+   },
+   {
+    "topic_synset_id": "oewn-14069684-n",
+    "category": "medicine_disease_pathology"
+   },
+   {
+    "topic_synset_id": "oewn-14878134-n",
+    "category": "body_disgust"
+   },
+   {
+    "topic_synset_id": "oewn-84123305-n",
+    "category": "sexual_content"
+   }
+  ],
+  "register_tags": {
+   "oewn-01157531-n": "racism",
+   "oewn-06347907-n": "street_name",
+   "oewn-06730109-n": "disparagement",
+   "oewn-06731387-n": "aspersion_slur",
+   "oewn-06731706-n": "ethnic_slur",
+   "oewn-06858649-n": "trade_name",
+   "oewn-06864792-n": "trademark",
+   "oewn-07139048-n": "obscenity",
+   "oewn-07171981-n": "slang"
+  }
+ },
+ "builder": {
+  "path": "experimental/nqr2_engine_recovery_2026-10-20/tools/build_nqr2_typed_relations.mjs",
+  "sha256": "46fe957baa6ff712498870fb0d60a6f6fe2aca6f57ff63fe4e63bc7d627c320f",
+  "deterministic": "stable JSON key order and sorts; gzip level 9, MTIME 0, OS 255; no timestamps"
+ },
+ "output": {
+  "path": "data/generic/NQR2_OEWN_TYPED_RELATIONS_V1.json.gz",
+  "schema": "nqr2.oewn_typed_relations.v1",
+  "sha256": "c8b6469037fa523e78e03400fcf249238cf21fc6edf4338aa536ace8d4c4a38f",
+  "bytes": 203678,
+  "uncompressed_sha256": "4c3d31fd7d70878afccd97d13a1f620b4229ea79594b801748044bfb34bb129c"
+ },
+ "counts": {
+  "topic_synsets": 431,
+  "noun_topic_synsets": 430,
+  "denied_topic_synsets": 115,
+  "member_links": 6433,
+  "member_lemma_occurrences": 10047,
+  "bank_member_occurrences": 5224,
+  "bank_member_occurrences_in_allowed_topics": 3411,
+  "register_tagged_bank_member_occurrences": 218,
+  "pertainym_adjective_senses": 4012,
+  "pertainym_links": 4121,
+  "distinct_bank_members": 4118,
+  "distinct_bank_members_allowed": 2731,
+  "register_tagged_bank_lemmas": 441,
+  "register_tag_bank_lemmas": {
+   "aspersion_slur": 1,
+   "disparagement": 248,
+   "ethnic_slur": 4,
+   "obscenity": 96,
+   "racism": 0,
+   "slang": 99,
+   "street_name": 4,
+   "trade_name": 1,
+   "trademark": 16
+  }
+ },
+ "transform_description": "Deterministic regex parse of the OEWN 2025 WN-LMF XML (lexicon identity and entry/sense/synset counts asserted). Emits, without adding any relation: (1) for every synset with has_domain_topic relations, its member lemmas that are exact GENERIC_LEXICAL_BANK_V1 terms, each with the member sense id, member synset, pos and lexfile; topics in the policy deny list are kept but stamped denied; (2) adjective/satellite sense -> pertainym target sense with its lemma, synset, pos and lexfile; (3) exemplifies register tags restricted to the policy register set, at synset and sense level, and lifted to bank lemmas (a lemma is tagged if any of its senses is tagged). One hop only; no gloss harvesting; no two-hop walk; no morphosemantic subtype; no hyponym/meronym re-derivation.",
+ "licence_ledger_section5": {
+  "upstream_provider_url": "Open English WordNet, https://github.com/globalwordnet/english-wordnet",
+  "exact_version": "OEWN 2025 (english-wordnet-2025.xml.gz, as shipped in nime/engine/data/open/oewn)",
+  "raw_hash": "9ca6d1dcb75f822fdd66617f7d9da48142ace38dd544d6ad5e2feca1674ad3fe",
+  "derived_hash": "c8b6469037fa523e78e03400fcf249238cf21fc6edf4338aa536ace8d4c4a38f",
+  "transform_code_hash": "46fe957baa6ff712498870fb0d60a6f6fe2aca6f57ff63fe4e63bc7d627c320f",
+  "original_licence": "CC BY 4.0",
+  "required_attribution_notice": "engine/THIRD_PARTY_NOTICES/OEWN_2025_NOTICE.md (existing OEWN notice; unchanged)",
+  "redistribution_commercial_classification": "CC BY 4.0 permits redistribution and commercial use with attribution; this research projection is rebuilt inside disposable copies and is not committed or redistributed",
+  "data_language_type_locator": "en; lexical-semantic typed relations (has_domain_topic, pertainym, exemplifies); OEWN sense ids and synset ids",
+  "runtime_role_authority": "research suggestion material, default OFF (NQR-2 supply, cfg.nqr2_components.supply===true only); never an OEWN fact about the brief, never a selected sense",
+  "review_admission_state": "NQR-2 research only; same admitted upstream and licence as the R34 OEWN interpretation projection (licence ledger sections 2-3); not promoted"
+ }
+}

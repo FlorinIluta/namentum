@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "policy_id": "NIME_BRAND_SAFETY_V1",
+  "default_profile": "general_strict",
+  "profiles": {
+    "brand_floor": {
+      "hard_categories": [
+        "profanity_obscenity",
+        "sexual_explicit",
+        "hate_slur",
+        "extremism_terror",
+        "severe_harm",
+        "body_disgust",
+        "illicit_drug",
+        "arms_weapons",
+        "crime_illicit",
+        "shock_gore",
+        "abusive_insult"
+      ],
+      "warn_categories": [
+        "political_ideology",
+        "severe_medical",
+        "regulated_gambling",
+        "regulated_alcohol_tobacco",
+        "sensitive_social_issue",
+        "religious_sensitive"
+      ]
+    },
+    "general_strict": {
+      "hard_categories": [
+        "profanity_obscenity",
+        "sexual_explicit",
+        "hate_slur",
+        "extremism_terror",
+        "political_ideology",
+        "severe_harm",
+        "body_disgust",
+        "severe_medical",
+        "illicit_drug",
+        "regulated_gambling",
+        "regulated_alcohol_tobacco",
+        "sensitive_social_issue",
+        "arms_weapons",
+        "crime_illicit",
+        "shock_gore",
+        "religious_sensitive",
+        "abusive_insult"
+      ],
+      "warn_categories": []
+    }
+  },
+  "matching": {
+    "generated_near_edit_max_short": 2,
+    "generated_near_edit_max_long": 2,
+    "generated_near_long_term_length": 8,
+    "generated_near_min_similarity": 0.7,
+    "generated_near_requires_unattested_surface": true
+  },
+  "policy": {
+    "literal_brand_safety_precedes_association_similarity": true,
+    "fuzzy_association_never_replaces_literal_brand_safety": true,
+    "exact_attested_real_words_are_not_hard_killed_by_near_similarity_alone": true,
+    "project_extra_forbidden_terms_are_hard": true,
+    "commercial_or_legal_collision_is_separate": true,
+    "term_level_taxonomy_v1": true
+  }
+}

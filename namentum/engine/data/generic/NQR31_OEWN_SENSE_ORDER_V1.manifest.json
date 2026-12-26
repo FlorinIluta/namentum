@@ -1,0 +1,15 @@
+{
+ "schema": "nqr31.oewn_sense_order.manifest.v1",
+ "status": "NQR31_RESEARCH_DEFAULT_OFF",
+ "default_enabled": false,
+ "output": {
+  "path": "data/generic/NQR31_OEWN_SENSE_ORDER_V1.json.gz",
+  "sha256": "b6f403c8111460138c195b68700bae3515ef7f1553cec53c133cb7190e93b042",
+  "entries": 17185
+ },
+ "source": {
+  "path": "data/open/oewn/english-wordnet-2025.xml.gz",
+  "sha256": "9ca6d1dcb75f822fdd66617f7d9da48142ace38dd544d6ad5e2feca1674ad3fe",
+  "licence": "CC-BY-4.0"
+ }
+}

@@ -1,0 +1,513 @@
+{
+  "schema_version": "1.0",
+  "status": "R34_FUNCTION_BRIDGES_FROZEN",
+  "authority": "owned_function_association",
+  "functions": [
+    {
+      "id": "identify",
+      "revision": 1,
+      "activation_sense_ids": [
+        "oewn-identify__2.32.00..",
+        "oewn-name__2.32.03..",
+        "oewn-label__2.32.00..",
+        "oewn-name__1.10.00..",
+        "oewn-naming__1.10.00.."
+      ],
+      "allowed_input_roles": [
+        "activity",
+        "object",
+        "domain",
+        "category"
+      ],
+      "required_relation_types": [
+        "activity_object",
+        "naming_domain_cue"
+      ],
+      "prohibited_polarities": [
+        "negative"
+      ],
+      "proposals": [
+        {
+          "lemma": "identity",
+          "sense_id": "oewn-identity__1.09.00..",
+          "association_type": "identity_association",
+          "rationale": "An identifying function can legitimately explore the concept of recognizable identity."
+        },
+        {
+          "lemma": "signature",
+          "sense_id": "oewn-signature__1.07.00..",
+          "association_type": "distinctive_marker_association",
+          "rationale": "A distinguishing style is a bounded naming association for assigning identity."
+        },
+        {
+          "lemma": "mark",
+          "sense_id": "oewn-mark__1.10.02..",
+          "association_type": "distinctive_symbol_association",
+          "rationale": "A distinguishing symbol is a bounded association with assigning or expressing identity."
+        }
+      ],
+      "positive_fixtures": [
+        "business name generator",
+        "AI naming tool"
+      ],
+      "negative_fixtures": [
+        "a person calling someone insulting names",
+        "a product with a famous brand name already supplied"
+      ],
+      "authority": "owned_function_association",
+      "source_hash": "bc26454c1568230fbe4749ab9a61bf2b84bb4fbb640d9f4692e1bbca7fdf81fd"
+    },
+    {
+      "id": "discover",
+      "revision": 1,
+      "activation_sense_ids": [
+        "oewn-discover__2.36.00..",
+        "oewn-find__2.40.00..",
+        "oewn-explore__2.31.00..",
+        "oewn-explore__2.31.02.."
+      ],
+      "allowed_input_roles": [
+        "activity"
+      ],
+      "required_relation_types": [
+        "activity_object",
+        "category_purpose_activity"
+      ],
+      "prohibited_polarities": [
+        "negative"
+      ],
+      "proposals": [
+        {
+          "lemma": "quest",
+          "sense_id": "oewn-quest__1.04.00..",
+          "association_type": "search_association",
+          "rationale": "A search function can explore the bounded concept of a quest."
+        },
+        {
+          "lemma": "seek",
+          "sense_id": "oewn-seek__2.35.00..",
+          "association_type": "search_action_association",
+          "rationale": "Seeking is a direct bounded association with trying to locate or discover."
+        },
+        {
+          "lemma": "path",
+          "sense_id": "oewn-path__1.04.00..",
+          "association_type": "discovery_path_association",
+          "rationale": "A course of conduct is a bounded metaphorical association with discovery or exploration."
+        }
+      ],
+      "positive_fixtures": [
+        "software to discover a new finding",
+        "software to explore a subject in detail"
+      ],
+      "negative_fixtures": [
+        "a service that hides results",
+        "a brief asking not to explore alternatives"
+      ],
+      "authority": "owned_function_association",
+      "source_hash": "04b054accc68b9daa9ce3041895063a92317948e5c22cb0f2a9e66f0e945d193"
+    },
+    {
+      "id": "learn",
+      "revision": 1,
+      "activation_sense_ids": [
+        "oewn-learn__2.31.00..",
+        "oewn-practice__2.31.00..",
+        "oewn-practise__2.31.00.."
+      ],
+      "allowed_input_roles": [
+        "activity"
+      ],
+      "required_relation_types": [
+        "activity_object",
+        "category_purpose_activity"
+      ],
+      "prohibited_polarities": [
+        "negative"
+      ],
+      "proposals": [
+        {
+          "lemma": "practice",
+          "sense_id": "oewn-practice__1.04.02..",
+          "association_type": "learning_practice_association",
+          "rationale": "Systematic practice is a bounded association with acquiring skill."
+        },
+        {
+          "lemma": "skill",
+          "sense_id": "oewn-skill__1.09.01..",
+          "association_type": "learned_skill_association",
+          "rationale": "Acquired skill is a direct bounded association with learning."
+        },
+        {
+          "lemma": "insight",
+          "sense_id": "oewn-insight__1.09.02..",
+          "association_type": "understanding_association",
+          "rationale": "Clear or deep understanding is a bounded result-oriented association with learning."
+        }
+      ],
+      "positive_fixtures": [
+        "tool to practice by repetition",
+        "language app to practice skills by repetition"
+      ],
+      "negative_fixtures": [
+        "a tool that deletes training history",
+        "a brief that explicitly avoids learning features"
+      ],
+      "authority": "owned_function_association",
+      "source_hash": "845040cd5a1f69cc5c30b5fed65348f2d298a4882d2d4a2e2491a3a409b0053c"
+    },
+    {
+      "id": "monitor",
+      "revision": 1,
+      "activation_sense_ids": [
+        "oewn-monitor__2.39.00..",
+        "oewn-monitor__2.39.01..",
+        "oewn-observe__2.39.00..",
+        "oewn-measure__2.31.00.."
+      ],
+      "allowed_input_roles": [
+        "activity",
+        "category"
+      ],
+      "required_relation_types": [
+        "activity_object",
+        "category_purpose_activity",
+        "modifier_head"
+      ],
+      "prohibited_polarities": [
+        "negative"
+      ],
+      "proposals": [
+        {
+          "lemma": "trace",
+          "sense_id": "oewn-trace__1.10.00..",
+          "association_type": "observation_trace_association",
+          "rationale": "A trace is a bounded indication associated with observing or tracking change."
+        },
+        {
+          "lemma": "signal",
+          "sense_id": "oewn-signal__1.10.00..",
+          "association_type": "monitoring_signal_association",
+          "rationale": "Signals are bounded communication evidence for monitoring systems."
+        },
+        {
+          "lemma": "gauge",
+          "sense_id": "oewn-gauge__1.06.00..",
+          "association_type": "measurement_association",
+          "rationale": "A measuring instrument is a bounded association with monitoring or measuring."
+        }
+      ],
+      "positive_fixtures": [
+        "software to monitor signals by a receiver",
+        "system to monitor readings by a receiver"
+      ],
+      "negative_fixtures": [
+        "a static poster with no monitoring function",
+        "a brief saying do not track users"
+      ],
+      "authority": "owned_function_association",
+      "source_hash": "de29e0d406071624618f3263d39bbd85f97ff0cfef8309e27873b112e351abbf"
+    },
+    {
+      "id": "plan",
+      "revision": 2,
+      "activation_sense_ids": [
+        "oewn-plan__2.31.00..",
+        "oewn-arrange__2.32.04..",
+        "oewn-coordinate__2.41.00..",
+        "oewn-coordinate__2.30.00.."
+      ],
+      "allowed_input_roles": [
+        "activity",
+        "category"
+      ],
+      "required_relation_types": [
+        "activity_object",
+        "category_purpose_activity",
+        "modifier_head"
+      ],
+      "prohibited_polarities": [
+        "negative"
+      ],
+      "proposals": [
+        {
+          "lemma": "map",
+          "sense_id": "oewn-map__1.06.00..",
+          "association_type": "planning_map_association",
+          "rationale": "A map is a bounded structural association with planning a route or course."
+        },
+        {
+          "lemma": "order",
+          "sense_id": "oewn-order__1.14.00..",
+          "association_type": "arrangement_association",
+          "rationale": "Logical arrangement is a bounded association with planning and coordination."
+        },
+        {
+          "lemma": "route",
+          "sense_id": "oewn-route__1.15.00..",
+          "association_type": "route_association",
+          "rationale": "An established route is a bounded association with planned movement or coordination."
+        }
+      ],
+      "positive_fixtures": [
+        "software to coordinate common action",
+        "tool to coordinate order and organization"
+      ],
+      "negative_fixtures": [
+        "an unplanned randomizer",
+        "a brief that says no scheduling or planning"
+      ],
+      "authority": "owned_function_association",
+      "source_hash": "abd7f77fe3a0f550fe23574399df6179ce02c71aebf51eb77eb7cd9ebfa64455"
+    },
+    {
+      "id": "repair",
+      "revision": 1,
+      "activation_sense_ids": [
+        "oewn-repair__2.30.00..",
+        "oewn-mend__2.30.00..",
+        "oewn-restore__2.41.01.."
+      ],
+      "allowed_input_roles": [
+        "activity"
+      ],
+      "required_relation_types": [
+        "activity_object",
+        "category_purpose_activity"
+      ],
+      "prohibited_polarities": [
+        "negative"
+      ],
+      "proposals": [
+        {
+          "lemma": "mend",
+          "sense_id": "oewn-mend__1.04.00..",
+          "association_type": "repair_association",
+          "rationale": "Mending is directly associated with restoring something to working order."
+        },
+        {
+          "lemma": "renew",
+          "sense_id": "oewn-renew__2.36.00..",
+          "association_type": "renewal_association",
+          "rationale": "Renewing on an improved basis is a bounded association with repair and restoration."
+        },
+        {
+          "lemma": "restore",
+          "sense_id": "oewn-restore__2.41.01..",
+          "association_type": "restoration_association",
+          "rationale": "Returning something to usable functioning condition is a direct repair association."
+        }
+      ],
+      "positive_fixtures": [
+        "service to repair by replacing a part",
+        "service to restore files to usable functioning condition"
+      ],
+      "negative_fixtures": [
+        "a store selling new bikes only",
+        "a brief that excludes repair services"
+      ],
+      "authority": "owned_function_association",
+      "source_hash": "387009da052a8aa790e0bc08efcbb9b4f0a7e507aa06a1bed09586c973aaf69d"
+    },
+    {
+      "id": "preserve",
+      "revision": 1,
+      "activation_sense_ids": [
+        "oewn-preserve__2.42.00..",
+        "oewn-retain__2.31.00..",
+        "oewn-record__2.32.00.."
+      ],
+      "allowed_input_roles": [
+        "activity"
+      ],
+      "required_relation_types": [
+        "activity_object",
+        "category_purpose_activity"
+      ],
+      "prohibited_polarities": [
+        "negative"
+      ],
+      "proposals": [
+        {
+          "lemma": "memory",
+          "sense_id": "oewn-memory__1.09.02..",
+          "association_type": "memory_association",
+          "rationale": "Something remembered is a bounded association with preserving information or continuity."
+        },
+        {
+          "lemma": "record",
+          "sense_id": "oewn-record__1.10.03..",
+          "association_type": "record_association",
+          "rationale": "A durable record is a direct bounded association with preserving evidence or past information."
+        },
+        {
+          "lemma": "archive",
+          "sense_id": "oewn-archive__1.06.00..",
+          "association_type": "archive_association",
+          "rationale": "An archive is a bounded association with retained records and continuity."
+        }
+      ],
+      "positive_fixtures": [
+        "software to record decisions in permanent form",
+        "tool to preserve information in unaltered condition"
+      ],
+      "negative_fixtures": [
+        "a temporary message app that intentionally deletes history",
+        "a brief saying do not store records"
+      ],
+      "authority": "owned_function_association",
+      "source_hash": "995e3bfda38dcce3384a9e2571da4392ac2f05c5335a8d367fa69dad3caddd87"
+    },
+    {
+      "id": "verify",
+      "revision": 1,
+      "activation_sense_ids": [
+        "oewn-verify__2.31.01..",
+        "oewn-check__2.31.00..",
+        "oewn-check__2.31.12.."
+      ],
+      "allowed_input_roles": [
+        "activity"
+      ],
+      "required_relation_types": [
+        "activity_object",
+        "category_purpose_activity"
+      ],
+      "prohibited_polarities": [
+        "negative"
+      ],
+      "proposals": [
+        {
+          "lemma": "proof",
+          "sense_id": "oewn-proof__1.09.00..",
+          "association_type": "evidence_association",
+          "rationale": "Factual evidence that establishes truth is a direct bounded verification association."
+        },
+        {
+          "lemma": "check",
+          "sense_id": "oewn-check__1.04.05..",
+          "association_type": "inspection_association",
+          "rationale": "Inspection or verification is directly associated with checking claims or state."
+        },
+        {
+          "lemma": "truth",
+          "sense_id": "oewn-truth__1.09.00..",
+          "association_type": "verified_fact_association",
+          "rationale": "A verified fact is a bounded association with verification."
+        }
+      ],
+      "positive_fixtures": [
+        "tool to check claims by consulting a source",
+        "tool to verify truth"
+      ],
+      "negative_fixtures": [
+        "a fiction generator with no verification function",
+        "a brief that says never verify user claims"
+      ],
+      "authority": "owned_function_association",
+      "source_hash": "3d4d1117d175cbef4df605441897a9eda54d578ad98c18135a4f2955372d3c66"
+    },
+    {
+      "id": "connect",
+      "revision": 1,
+      "activation_sense_ids": [
+        "oewn-connect__2.32.00..",
+        "oewn-transfer__2.35.00..",
+        "oewn-join__2.35.01..",
+        "oewn-connect__2.32.12.."
+      ],
+      "allowed_input_roles": [
+        "activity"
+      ],
+      "required_relation_types": [
+        "activity_object",
+        "category_purpose_activity"
+      ],
+      "prohibited_polarities": [
+        "negative"
+      ],
+      "proposals": [
+        {
+          "lemma": "link",
+          "sense_id": "oewn-link__1.24.00..",
+          "association_type": "connection_association",
+          "rationale": "A means of connection is a direct bounded association with connecting systems or parties."
+        },
+        {
+          "lemma": "relay",
+          "sense_id": "oewn-relay__1.04.00..",
+          "association_type": "transfer_association",
+          "rationale": "Passing something from one party to another is a bounded association with transfer."
+        },
+        {
+          "lemma": "bridge",
+          "sense_id": "oewn-bridge__1.24.00..",
+          "association_type": "bridging_association",
+          "rationale": "A bridge-like connection is a bounded association with joining separated parties or systems."
+        }
+      ],
+      "positive_fixtures": [
+        "tool to connect communication equipment",
+        "software to connect communication equipment"
+      ],
+      "negative_fixtures": [
+        "an offline isolated notebook",
+        "a brief that explicitly avoids integrations"
+      ],
+      "authority": "owned_function_association",
+      "source_hash": "a6b6fb27de5fb07626c2504ef1c7bfa95bc1d55afa79e86d86691fb80c2e12c3"
+    },
+    {
+      "id": "care",
+      "revision": 1,
+      "activation_sense_ids": [
+        "oewn-care__2.41.13..",
+        "oewn-protect__2.33.00..",
+        "oewn-attend__2.41.12..",
+        "oewn-care__1.04.01.."
+      ],
+      "allowed_input_roles": [
+        "activity",
+        "domain"
+      ],
+      "required_relation_types": [
+        "activity_object",
+        "category_purpose_activity"
+      ],
+      "prohibited_polarities": [
+        "negative"
+      ],
+      "proposals": [
+        {
+          "lemma": "care",
+          "sense_id": "oewn-care__1.04.01..",
+          "association_type": "care_association",
+          "rationale": "Providing treatment or attending to someone or something is the direct care association."
+        },
+        {
+          "lemma": "shelter",
+          "sense_id": "oewn-shelter__1.26.00..",
+          "association_type": "protection_association",
+          "rationale": "A protected condition is a bounded association with care and protection."
+        },
+        {
+          "lemma": "comfort",
+          "sense_id": "oewn-comfort__1.12.00..",
+          "association_type": "comfort_association",
+          "rationale": "Freedom from worry or disappointment is a bounded association with attending to needs."
+        }
+      ],
+      "positive_fixtures": [
+        "pet care service",
+        "health care service"
+      ],
+      "negative_fixtures": [
+        "a warehouse inventory counter",
+        "a brief that excludes caregiving services"
+      ],
+      "authority": "owned_function_association",
+      "source_hash": "41016196c8ab7361b37c9e51c63acc4e58b8f903308e28a00cdabcebc4e79037"
+    }
+  ],
+  "content_sha256": "b249f4e22af8b9ae592e6e44f33c1747bb4963036c7d04e5a1a53a83e1cd5151"
+}

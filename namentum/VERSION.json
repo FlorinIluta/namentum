@@ -1,0 +1,16 @@
+{
+  "product": "Namentum",
+  "version": "5.6.4-c6",
+  "release": "2026-11-20",
+  "default_search": "C8 Studio",
+  "search_depths": [],
+  "domain_gate": "explicit_optional_multi_tld_rdap",
+  "projects": "local_persistent",
+  "source_packs": "Studio runtime sources",
+  "feedback": "local_like_maybe_no",
+  "architecture": "one Studio + one C8 worker + historical read-only access",
+  "studio_revision": "C6E unified Studio",
+  "operator_surface": "studio_browser_app; /advanced redirects to Studio options",
+  "label": "Namentum: free local naming studio",
+  "status": "FREE_LOCAL_RELEASE"
+}

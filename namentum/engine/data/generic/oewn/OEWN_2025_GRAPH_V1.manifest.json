@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "status": "STANDARD_RESEARCH_GRAPH_READY",
+  "asset": "Open English WordNet 2025 base",
+  "source": {
+    "path": "data/open/oewn/english-wordnet-2025.xml.gz",
+    "official_url": "https://en-word.net/static/english-wordnet-2025.xml.gz",
+    "release": "2025 edition",
+    "release_date": "2025-12-31",
+    "sha256": "9ca6d1dcb75f822fdd66617f7d9da48142ace38dd544d6ad5e2feca1674ad3fe",
+    "bytes": 11363503,
+    "identity": {
+      "id": "oewn",
+      "label": "Open English Wordnet",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "version": "2025",
+      "url": "https://github.com/globalwordnet/english-wordnet"
+    }
+  },
+  "license": {
+    "oewn": "CC-BY-4.0",
+    "upstream_repository": "https://github.com/globalwordnet/english-wordnet",
+    "princeton_wordnet_notice_required": true,
+    "notice_path": "THIRD_PARTY_NOTICES/OEWN_2025_NOTICE.md"
+  },
+  "transform": {
+    "script": "src/build_standard_oewn_graph_v1.mjs",
+    "policy": "full sense/synset relation projection plus project-neutral Generic Lexical Bank runtime adjacency with sense metadata and phrase cues; no project selection; definitions retained; deterministic gzip mtime=0"
+  },
+  "counts": {
+    "lexical_entries": 135969,
+    "senses": 185129,
+    "lemmas": 127311,
+    "synsets": 107519,
+    "synset_relations": 234810,
+    "sense_relations": 120254,
+    "total_relations": 355064,
+    "runtime_terms": 45162,
+    "runtime_edges": 347130,
+    "runtime_contrasts": 3810
+  },
+  "relation_types": {
+    "synset": {
+      "attribute": 1260,
+      "hyponym": 88075,
+      "entails": 407,
+      "hypernym": 88075,
+      "similar": 23176,
+      "domain_topic": 6433,
+      "is_caused_by": 221,
+      "mero_part": 5387,
+      "exemplifies": 1639,
+      "is_entailed_by": 407,
+      "has_domain_topic": 6433,
+      "also": 2950,
+      "mero_substance": 825,
+      "holo_part": 5387,
+      "holo_member": 723,
+      "causes": 221,
+      "mero_member": 723,
+      "is_exemplified_by": 1639,
+      "holo_substance": 825,
+      "has_domain_region": 2,
+      "domain_region": 2
+    },
+    "sense": {
+      "exemplifies": 6625,
+      "pertainym": 7372,
+      "antonym": 7988,
+      "derivation": 73540,
+      "other": 16881,
+      "also": 1148,
+      "is_exemplified_by": 6625,
+      "participle": 73,
+      "similar": 2
+    }
+  },
+  "outputs": {
+    "OEWN_2025_LEMMA_SENSES_V1.jsonl.gz": {
+      "path": "data/generic/oewn/OEWN_2025_LEMMA_SENSES_V1.jsonl.gz",
+      "sha256": "d6350a72272456428c6c4f4b6fbb3184d00d5cb856b556c378760b5711a507a0",
+      "bytes": 2404207,
+      "rows": 127311
+    },
+    "OEWN_2025_SYNSETS_V1.jsonl.gz": {
+      "path": "data/generic/oewn/OEWN_2025_SYNSETS_V1.jsonl.gz",
+      "sha256": "0ffab0575196549adb3d57a9e8925d417915421b6dead71c3b25b8d68e53111b",
+      "bytes": 5038146,
+      "rows": 107519
+    },
+    "OEWN_2025_SENSE_RELATIONS_V1.jsonl.gz": {
+      "path": "data/generic/oewn/OEWN_2025_SENSE_RELATIONS_V1.jsonl.gz",
+      "sha256": "402f74a2bdfa8699fb28976af53d298db4bc0fc4e9360536597254a3e03fe97d",
+      "bytes": 1199478,
+      "rows": 60852
+    },
+    "OEWN_2025_STANDARD_RUNTIME_V1.jsonl.gz": {
+      "path": "data/generic/oewn/OEWN_2025_STANDARD_RUNTIME_V1.jsonl.gz",
+      "sha256": "7e80ef55c61c1e0d18f231cb7bf48b05862cea535ea1492b8ef3440b1c7b02b1",
+      "bytes": 8026303,
+      "rows": 45162
+    }
+  },
+  "nonclaims": [
+    "OEWN relation evidence is lexical-semantic evidence, not brand quality.",
+    "A graph path does not prove the intended current-project sense.",
+    "Unknown or ambiguous semantic evidence remains explicit.",
+    "Proper-name/commercial collision evidence is separate."
+  ]
+}

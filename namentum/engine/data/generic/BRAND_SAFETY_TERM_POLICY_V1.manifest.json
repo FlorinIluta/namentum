@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "NIME_BRAND_SAFETY_TERM_POLICY_V1",
+  "status": "R31_PROMOTED",
+  "source": {
+    "path": "data/intelligence/seed/BRAND_SAFETY_CORE_V1.csv",
+    "sha256": "0d68344dc9d4fe0be833cb82c22ec0faa71de8f3daa2a98d32abce77c754fe87"
+  },
+  "transform": {
+    "path": "src/build_brand_safety_term_policy_v1.mjs",
+    "sha256": "b170ee3098c9daeb95759df5c19f5225692d31a8a663dd609f0a0ec96e14e9d2"
+  },
+  "output": {
+    "path": "data/generic/BRAND_SAFETY_TERM_POLICY_V1.csv",
+    "sha256": "4a5745894ea6f6786f6495ca92f3767beba7a703dbda2ae35bd2b0ddce4b6ed9",
+    "rows": 364,
+    "action_counts": {
+      "CONTEXT_SENSITIVE": 264,
+      "ALLOW": 6,
+      "HARD_BLOCK": 60,
+      "WARNING": 34
+    }
+  },
+  "authority": "project-authored term-level safety policy; not legal, trademark, cultural or universal-language clearance",
+  "third_party_corpus_ingested": false,
+  "notes": [
+    "Derived deterministically from the existing project-authored BRAND_SAFETY_CORE_V1 source categories plus explicit R31 term overrides.",
+    "Context-sensitive and warning actions are intentionally distinct from severe hard blocks.",
+    "R31 promotion is bounded to English-first deterministic policy; phonetic safety remains shadow-only."
+  ]
+}

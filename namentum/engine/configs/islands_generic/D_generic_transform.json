@@ -1,0 +1,20 @@
+{
+  "id": "D",
+  "name": "Clipping and alternate spelling",
+  "target": 10000,
+  "strategy": "generic_transform",
+  "source_files": [],
+  "candidate_types": [
+    "near_word"
+  ],
+  "forbidden_literal_terms": [],
+  "seed_offset": 84027,
+  "version": "1.2.0-generic-standard",
+  "semantic_access": "current_project_literal",
+  "quality_saturation": {
+    "allow": true,
+    "allow_empty": true,
+    "min_rows": 0,
+    "reason": "defensible_transform_supply_exhausted_without_relaxing_transform_quality"
+  }
+}

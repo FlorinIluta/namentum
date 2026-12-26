@@ -1,0 +1,14 @@
+{
+  "id": "E",
+  "name": "Evocative de-anchored real words",
+  "target": 10000,
+  "strategy": "generic_evocative_real",
+  "source_files": [],
+  "candidate_types": [
+    "real"
+  ],
+  "forbidden_literal_terms": [],
+  "seed_offset": 85036,
+  "version": "1.1.0-generic-standard",
+  "semantic_access": "generic_neutral"
+}

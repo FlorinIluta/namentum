@@ -1,0 +1,9 @@
+# Namentum writes run outputs and run state inside the application folder; they are generated, never source
+namentum/engine/outputs/*
+!namentum/engine/outputs/.gitkeep
+namentum/engine/state/*
+!namentum/engine/state/.gitkeep
+# Your projects live in the Namentum data folder outside this folder (docs/PRIVACY.md); never commit a data folder, a USPTO index or a key
+*.sqlite
+*.sqlite.building
+secrets/

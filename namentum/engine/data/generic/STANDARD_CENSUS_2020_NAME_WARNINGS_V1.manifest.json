@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "STANDARD_CENSUS_2020_NAME_WARNINGS_V1",
+  "status": "STANDARD_WARNING_EVIDENCE_READY_RELEASE_AUDIT_PENDING",
+  "purpose": "Soft person-name collision warning evidence only; never lexical, semantic, taste, or hard-rejection authority.",
+  "provider": "U.S. Census Bureau",
+  "release": "2020 Census names data, released 2026-04-14",
+  "sources": [
+    {
+      "id": "census_2020_first_names",
+      "url": "https://www2.census.gov/topics/genealogy/2020surnames/Names2020_FirstNames_Sex.xlsx",
+      "raw_sha256": "b763374b9b0ea4a9496f8563721312e8572e5a45136d34244db9ffba666c3326"
+    },
+    {
+      "id": "census_2020_last_names",
+      "url": "https://www2.census.gov/topics/genealogy/2020surnames/Names2020_LastNames_RaceHispanic.xlsx",
+      "raw_sha256": "2e773c7edd934bb340b09be46e5d991b74a65cd63f547c94f80b6e233db462b3"
+    }
+  ],
+  "derived": {
+    "path": "data/generic/STANDARD_CENSUS_2020_NAME_WARNINGS_V1.csv",
+    "sha256": "41d180a272f4759cdbd1eb8b3863d370db787de17d3c9d8ec03615a8cab149b9",
+    "rows": 195310,
+    "fields": [
+      "name",
+      "first_count",
+      "last_count",
+      "first_rank",
+      "last_rank",
+      "person_name_score",
+      "source"
+    ]
+  },
+  "policy": {
+    "warning_only": true,
+    "hard_rejection_from_name_match": false,
+    "race_ethnicity_fields_in_runtime": false,
+    "sex_fields_in_runtime": false,
+    "lexical_homograph_soft_cap": 0.58,
+    "lexical_homograph_authority": "full OEWN lexical truth at candidate evaluation"
+  },
+  "rights_note": "U.S. Census Bureau statistical data. Public-release rights/notice audit remains a separate release gate; preserve Census source/year/method provenance."
+}

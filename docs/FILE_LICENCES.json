@@ -1,0 +1,1325 @@
+{
+ "schema": "namentum.file_licences.v1",
+ "policy": "NAMENTUM_C6L_PUBLIC_LICENSING_V1",
+ "project_licence": "AGPL-3.0-only",
+ "not_listed": "this map, MANIFEST.sha256 and docs/PUBLIC_RELEASE_GATE.json are build records written by the package builder; they are project records under AGPL-3.0-only",
+ "mode": "publication",
+ "statement": "Namentum's own code, configuration, documents and data in this package are licensed under the GNU Affero General Public License version 3 only (AGPL-3.0-only). Third-party data keeps its own licence, listed per file; a derived file names the licence of every source it was built from. Third-party notices and licence texts are shipped verbatim and are not relicensed. See NOTICE.md and docs/THIRD_PARTY_NOTICES.md.",
+ "licence_refs": {
+  "LicenseRef-WordNet-3.1": "the WordNet licence (Princeton University), as OEWN carries it: docs/licences/OEWN_WNDB_License.txt",
+  "LicenseRef-WordNet-3.0": "the Princeton WordNet 3.0 licence (the sentiment lexicon carries WordNet 3.0 sense ids and glosses): docs/licences/WORDNET_3.0_LICENSE.txt",
+  "LicenseRef-CMUdict": "the CMU Pronouncing Dictionary licence (BSD-style): namentum/engine/THIRD_PARTY_NOTICES/CMUDICT_DATA_LICENSE.txt",
+  "LicenseRef-SCOWL-Debian-hunspell-en-us": "the SCOWL collective-work notice as Debian ships it with hunspell-en-us 1:2020.12.07-2: namentum/engine/THIRD_PARTY_NOTICES/SCOWL_HUNSPELL_EN_US_COPYRIGHT.txt",
+  "LicenseRef-SCOWLv2": "the SCOWLv2 copyright and permission notice: docs/licences/SCOWL_Copyright_en-wl-wordlist_rel-2026.02.25.txt",
+  "LicenseRef-US-Census-2020-Names": "U.S. Census Bureau 2020 names data: U.S. federal statistical data (17 U.S.C. 105 basis in the United States; counsel item for elsewhere): docs/THIRD_PARTY_NOTICES.md",
+  "PDDL-1.0": "Open Data Commons Public Domain Dedication and License 1.0: docs/licences/ODC_PDDL_1.0.txt (the file declares it; the Pattern repository's BSD-3-Clause notice also ships: docs/licences/PATTERN_LICENSE.txt)",
+  "CC-BY-4.0": "Creative Commons Attribution 4.0 International, with OEWN's attribution statement: docs/licences/OEWN_LICENSE.md",
+  "CC-BY-3.0": "Creative Commons Attribution 3.0 Unported, with the Google Books Ngram attribution: docs/licences/GOOGLE_BOOKS_NGRAMS_NOTICE.md",
+  "AGPL-3.0-only": "GNU Affero General Public License version 3 only: LICENSE"
+ },
+ "files": [
+  {
+   "path": ".claude-plugin/marketplace.json",
+   "licence": "AGPL-3.0-only",
+   "kind": "configuration_or_record"
+  },
+  {
+   "path": ".claude-plugin/plugin.json",
+   "licence": "AGPL-3.0-only",
+   "kind": "configuration_or_record"
+  },
+  {
+   "path": ".gitattributes",
+   "licence": "AGPL-3.0-only",
+   "kind": "documentation"
+  },
+  {
+   "path": ".github/workflows/start-test.yml",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": ".gitignore",
+   "licence": "AGPL-3.0-only",
+   "kind": "documentation"
+  },
+  {
+   "path": "AGENT_SETUP.md",
+   "licence": "AGPL-3.0-only",
+   "kind": "documentation"
+  },
+  {
+   "path": "CONTRIBUTING.md",
+   "licence": "AGPL-3.0-only",
+   "kind": "documentation"
+  },
+  {
+   "path": "LICENSE",
+   "licence": "NOASSERTION",
+   "kind": "licence_text",
+   "note": "the GNU AGPL version 3 text, Copyright (C) 2007 Free Software Foundation, Inc.; verbatim copies only"
+  },
+  {
+   "path": "NOTICE.md",
+   "licence": "AGPL-3.0-only",
+   "kind": "documentation"
+  },
+  {
+   "path": "README.md",
+   "licence": "AGPL-3.0-only",
+   "kind": "documentation"
+  },
+  {
+   "path": "Start Namentum.cmd",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "Start Namentum.command",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "docs/INSTALL.md",
+   "licence": "AGPL-3.0-only",
+   "kind": "documentation"
+  },
+  {
+   "path": "docs/MODIFYING.md",
+   "licence": "AGPL-3.0-only",
+   "kind": "documentation"
+  },
+  {
+   "path": "docs/PRIVACY.md",
+   "licence": "AGPL-3.0-only",
+   "kind": "documentation"
+  },
+  {
+   "path": "docs/PRODUCT_GUIDE.md",
+   "licence": "AGPL-3.0-only",
+   "kind": "documentation"
+  },
+  {
+   "path": "docs/PUBLIC_PACKAGE_RECORD.json",
+   "licence": "AGPL-3.0-only",
+   "kind": "configuration_or_record"
+  },
+  {
+   "path": "docs/RELEASE_DATA_LEDGER.json",
+   "licence": "AGPL-3.0-only",
+   "kind": "configuration_or_record"
+  },
+  {
+   "path": "docs/RELEASE_DATA_LEDGER.md",
+   "licence": "AGPL-3.0-only",
+   "kind": "documentation"
+  },
+  {
+   "path": "docs/RELEASE_DATA_PROVENANCE_V1.json",
+   "licence": "AGPL-3.0-only",
+   "kind": "configuration_or_record"
+  },
+  {
+   "path": "docs/SECURITY.md",
+   "licence": "AGPL-3.0-only",
+   "kind": "documentation"
+  },
+  {
+   "path": "docs/THIRD_PARTY_NOTICES.md",
+   "licence": "AGPL-3.0-only",
+   "kind": "documentation"
+  },
+  {
+   "path": "docs/USPTO_LOCAL_INDEX.md",
+   "licence": "AGPL-3.0-only",
+   "kind": "documentation"
+  },
+  {
+   "path": "docs/licences/GOOGLE_BOOKS_NGRAMS_NOTICE.md",
+   "licence": "NOASSERTION",
+   "kind": "third_party_notice",
+   "note": "a third-party licence or notice text, shipped verbatim; not relicensed"
+  },
+  {
+   "path": "docs/licences/ODC_PDDL_1.0.txt",
+   "licence": "NOASSERTION",
+   "kind": "third_party_notice",
+   "note": "a third-party licence or notice text, shipped verbatim; not relicensed"
+  },
+  {
+   "path": "docs/licences/OEWN_LICENSE.md",
+   "licence": "NOASSERTION",
+   "kind": "third_party_notice",
+   "note": "a third-party licence or notice text, shipped verbatim; not relicensed"
+  },
+  {
+   "path": "docs/licences/OEWN_WNDB_License.txt",
+   "licence": "NOASSERTION",
+   "kind": "third_party_notice",
+   "note": "a third-party licence or notice text, shipped verbatim; not relicensed"
+  },
+  {
+   "path": "docs/licences/PATTERN_LICENSE.txt",
+   "licence": "NOASSERTION",
+   "kind": "third_party_notice",
+   "note": "a third-party licence or notice text, shipped verbatim; not relicensed"
+  },
+  {
+   "path": "docs/licences/SCOWL_Copyright_en-wl-wordlist_rel-2026.02.25.txt",
+   "licence": "NOASSERTION",
+   "kind": "third_party_notice",
+   "note": "a third-party licence or notice text, shipped verbatim; not relicensed"
+  },
+  {
+   "path": "docs/licences/WORDNET_3.0_LICENSE.txt",
+   "licence": "NOASSERTION",
+   "kind": "third_party_notice",
+   "note": "a third-party licence or notice text, shipped verbatim; not relicensed"
+  },
+  {
+   "path": "gemini-extension.json",
+   "licence": "AGPL-3.0-only",
+   "kind": "configuration_or_record"
+  },
+  {
+   "path": "namentum/STATIC_MANIFEST_SHA256.txt",
+   "licence": "AGPL-3.0-only",
+   "kind": "documentation"
+  },
+  {
+   "path": "namentum/VERSION.json",
+   "licence": "AGPL-3.0-only",
+   "kind": "configuration_or_record"
+  },
+  {
+   "path": "namentum/app/local_http_security.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/app/mcp.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/app/refresh_build_records_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/app/server.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/app/start_main.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/app/start_namentum.cjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/app/studio.html",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/app/test_c6v_first_user.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/app/test_mcp.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/app/test_package_start.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/app/test_refresh_build_records_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/app/test_start_namentum.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/app/ui/design_system_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/THIRD_PARTY_NOTICES/CMUDICT_DATA_LICENSE.txt",
+   "licence": "NOASSERTION",
+   "kind": "third_party_notice",
+   "note": "a third-party licence or notice text, shipped verbatim; not relicensed"
+  },
+  {
+   "path": "namentum/engine/THIRD_PARTY_NOTICES/CMUDICT_DATA_README.txt",
+   "licence": "NOASSERTION",
+   "kind": "third_party_notice",
+   "note": "a third-party licence or notice text, shipped verbatim; not relicensed"
+  },
+  {
+   "path": "namentum/engine/THIRD_PARTY_NOTICES/EN_SENTIMENT_PDDL_NOTICE.md",
+   "licence": "NOASSERTION",
+   "kind": "third_party_notice",
+   "note": "a third-party licence or notice text, shipped verbatim; not relicensed"
+  },
+  {
+   "path": "namentum/engine/THIRD_PARTY_NOTICES/OEWN_2025_NOTICE.md",
+   "licence": "NOASSERTION",
+   "kind": "third_party_notice",
+   "note": "a third-party licence or notice text, shipped verbatim; not relicensed"
+  },
+  {
+   "path": "namentum/engine/THIRD_PARTY_NOTICES/SCOWL_HUNSPELL_EN_US_COPYRIGHT.txt",
+   "licence": "NOASSERTION",
+   "kind": "third_party_notice",
+   "note": "a third-party licence or notice text, shipped verbatim; not relicensed"
+  },
+  {
+   "path": "namentum/engine/configs/BRAND_SAFETY_POLICY_V1.json",
+   "licence": "AGPL-3.0-only",
+   "kind": "configuration_or_record"
+  },
+  {
+   "path": "namentum/engine/configs/STANDARD_100.json",
+   "licence": "AGPL-3.0-only",
+   "kind": "configuration_or_record"
+  },
+  {
+   "path": "namentum/engine/configs/STANDARD_RUNTIME_V1.json",
+   "licence": "AGPL-3.0-only",
+   "kind": "configuration_or_record"
+  },
+  {
+   "path": "namentum/engine/configs/STANDARD_SEARCH_SCALES_V1.json",
+   "licence": "AGPL-3.0-only",
+   "kind": "configuration_or_record"
+  },
+  {
+   "path": "namentum/engine/configs/islands_generic/A_generic_real_word.json",
+   "licence": "AGPL-3.0-only",
+   "kind": "configuration_or_record"
+  },
+  {
+   "path": "namentum/engine/configs/islands_generic/B_generic_suggestive.json",
+   "licence": "AGPL-3.0-only",
+   "kind": "configuration_or_record"
+  },
+  {
+   "path": "namentum/engine/configs/islands_generic/C_generic_compound.json",
+   "licence": "AGPL-3.0-only",
+   "kind": "configuration_or_record"
+  },
+  {
+   "path": "namentum/engine/configs/islands_generic/D_generic_transform.json",
+   "licence": "AGPL-3.0-only",
+   "kind": "configuration_or_record"
+  },
+  {
+   "path": "namentum/engine/configs/islands_generic/E_generic_evocative_real.json",
+   "licence": "AGPL-3.0-only",
+   "kind": "configuration_or_record"
+  },
+  {
+   "path": "namentum/engine/configs/islands_generic/F_generic_descriptive.json",
+   "licence": "AGPL-3.0-only",
+   "kind": "configuration_or_record"
+  },
+  {
+   "path": "namentum/engine/configs/islands_generic/G_generic_phoneme_first.json",
+   "licence": "AGPL-3.0-only",
+   "kind": "configuration_or_record"
+  },
+  {
+   "path": "namentum/engine/configs/islands_generic/H_generic_blend.json",
+   "licence": "AGPL-3.0-only",
+   "kind": "configuration_or_record"
+  },
+  {
+   "path": "namentum/engine/configs/islands_generic/I_generic_deanchored.json",
+   "licence": "AGPL-3.0-only",
+   "kind": "configuration_or_record"
+  },
+  {
+   "path": "namentum/engine/configs/islands_generic/J_generic_structured.json",
+   "licence": "AGPL-3.0-only",
+   "kind": "configuration_or_record"
+  },
+  {
+   "path": "namentum/engine/data/corpora/cmudict.dict",
+   "licence": "LicenseRef-CMUdict",
+   "kind": "data_upstream_raw",
+   "sources": [
+    "cmudict"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/corpora/scowl_en_US_hunspell.dic",
+   "licence": "LicenseRef-SCOWL-Debian-hunspell-en-us",
+   "kind": "data_upstream_raw",
+   "sources": [
+    "scowl_hunspell_legacy"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/BRAND_CONTEXT_SENSITIVITY_V1.csv",
+   "licence": "AGPL-3.0-only",
+   "kind": "data_project",
+   "sources": [
+    "namentum_project"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/BRAND_LINGUISTIC_WARNING_V1.csv",
+   "licence": "AGPL-3.0-only",
+   "kind": "data_project",
+   "sources": [
+    "namentum_project"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/BRAND_MATERIAL_CAUTION_V1.csv",
+   "licence": "AGPL-3.0-only",
+   "kind": "data_project",
+   "sources": [
+    "namentum_project"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/BRAND_SAFETY_TERM_POLICY_V1.csv",
+   "licence": "AGPL-3.0-only",
+   "kind": "data_project",
+   "sources": [
+    "namentum_project"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/BRAND_SAFETY_TERM_POLICY_V1.manifest.json",
+   "licence": "AGPL-3.0-only",
+   "kind": "data_project",
+   "sources": [
+    "namentum_project"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/C4_VOCABULARY_V1.json.gz",
+   "licence": "CC-BY-4.0 AND LicenseRef-WordNet-3.1 AND LicenseRef-CMUdict AND LicenseRef-SCOWL-Debian-hunspell-en-us AND PDDL-1.0 AND LicenseRef-WordNet-3.0",
+   "kind": "data_derived",
+   "sources": [
+    "oewn_2025",
+    "princeton_wordnet",
+    "cmudict",
+    "scowl_hunspell_legacy",
+    "en_sentiment_pddl",
+    "princeton_wordnet_3_0"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/C4_VOCABULARY_V1.manifest.json",
+   "licence": "CC-BY-4.0 AND LicenseRef-WordNet-3.1 AND LicenseRef-CMUdict AND LicenseRef-SCOWL-Debian-hunspell-en-us AND PDDL-1.0 AND LicenseRef-WordNet-3.0",
+   "kind": "data_derived",
+   "sources": [
+    "oewn_2025",
+    "princeton_wordnet",
+    "cmudict",
+    "scowl_hunspell_legacy",
+    "en_sentiment_pddl",
+    "princeton_wordnet_3_0"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/C51_SOURCE_HAZARD_V1.json",
+   "licence": "CC-BY-4.0 AND LicenseRef-WordNet-3.1 AND AGPL-3.0-only",
+   "kind": "data_derived",
+   "sources": [
+    "oewn_2025",
+    "princeton_wordnet",
+    "namentum_project"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/C51_SOURCE_HAZARD_V1.manifest.json",
+   "licence": "CC-BY-4.0 AND LicenseRef-WordNet-3.1 AND AGPL-3.0-only",
+   "kind": "data_derived",
+   "sources": [
+    "oewn_2025",
+    "princeton_wordnet",
+    "namentum_project"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/C6N_SOUND_DONOR_HAZARD_V1.json",
+   "licence": "CC-BY-4.0 AND LicenseRef-WordNet-3.1 AND AGPL-3.0-only",
+   "kind": "data_derived",
+   "sources": [
+    "oewn_2025",
+    "princeton_wordnet",
+    "namentum_project"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/C6N_SOUND_DONOR_HAZARD_V1.manifest.json",
+   "licence": "CC-BY-4.0 AND LicenseRef-WordNet-3.1 AND AGPL-3.0-only",
+   "kind": "data_derived",
+   "sources": [
+    "oewn_2025",
+    "princeton_wordnet",
+    "namentum_project"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/DOMINANT_IDENTITY_CAUTION_V1.csv",
+   "licence": "AGPL-3.0-only",
+   "kind": "data_project",
+   "sources": [
+    "namentum_project"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/FUNCTION_BRIDGES_V1.json",
+   "licence": "AGPL-3.0-only",
+   "kind": "data_project",
+   "sources": [
+    "namentum_project"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/GENERIC_LEXICAL_BANK_V1.csv",
+   "licence": "CC-BY-4.0 AND LicenseRef-WordNet-3.1",
+   "kind": "data_derived",
+   "sources": [
+    "oewn_2025",
+    "princeton_wordnet"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/GENERIC_LEXICAL_BANK_V1.manifest.json",
+   "licence": "CC-BY-4.0 AND LicenseRef-WordNet-3.1",
+   "kind": "data_derived",
+   "sources": [
+    "oewn_2025",
+    "princeton_wordnet"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/GENERIC_SENTIMENT_CAUTION_V1.csv",
+   "licence": "PDDL-1.0 AND LicenseRef-WordNet-3.0",
+   "kind": "data_derived",
+   "sources": [
+    "en_sentiment_pddl",
+    "princeton_wordnet_3_0"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/GENERIC_SENTIMENT_CAUTION_V1.manifest.json",
+   "licence": "PDDL-1.0 AND LicenseRef-WordNet-3.0",
+   "kind": "data_derived",
+   "sources": [
+    "en_sentiment_pddl",
+    "princeton_wordnet_3_0"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/NQR2_OEWN_TYPED_RELATIONS_V1.json.gz",
+   "licence": "CC-BY-4.0 AND LicenseRef-WordNet-3.1",
+   "kind": "data_derived",
+   "sources": [
+    "oewn_2025",
+    "princeton_wordnet"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/NQR2_OEWN_TYPED_RELATIONS_V1.manifest.json",
+   "licence": "CC-BY-4.0 AND LicenseRef-WordNet-3.1",
+   "kind": "data_derived",
+   "sources": [
+    "oewn_2025",
+    "princeton_wordnet"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/NQR31_OEWN_SENSE_ORDER_V1.json.gz",
+   "licence": "CC-BY-4.0 AND LicenseRef-WordNet-3.1",
+   "kind": "data_derived",
+   "sources": [
+    "oewn_2025",
+    "princeton_wordnet"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/NQR31_OEWN_SENSE_ORDER_V1.manifest.json",
+   "licence": "CC-BY-4.0 AND LicenseRef-WordNet-3.1",
+   "kind": "data_derived",
+   "sources": [
+    "oewn_2025",
+    "princeton_wordnet"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/OWNED_NAMING_ASSOCIATIONS_NQR1_V1.json",
+   "licence": "AGPL-3.0-only",
+   "kind": "data_project",
+   "sources": [
+    "namentum_project_ai_assisted"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/R35_ALIGNMENT_MAPPING_V1.json",
+   "licence": "AGPL-3.0-only",
+   "kind": "data_project",
+   "sources": [
+    "namentum_project"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/STANDARD_CENSUS_2020_NAME_WARNINGS_V1.csv",
+   "licence": "LicenseRef-US-Census-2020-Names",
+   "kind": "data_derived",
+   "sources": [
+    "census_2020_names"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/STANDARD_CENSUS_2020_NAME_WARNINGS_V1.manifest.json",
+   "licence": "LicenseRef-US-Census-2020-Names",
+   "kind": "data_derived",
+   "sources": [
+    "census_2020_names"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/oewn/OEWN_2025_GRAPH_V1.manifest.json",
+   "licence": "CC-BY-4.0 AND LicenseRef-WordNet-3.1",
+   "kind": "data_derived",
+   "sources": [
+    "oewn_2025",
+    "princeton_wordnet"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/oewn/OEWN_2025_GRAPH_V2.manifest.json",
+   "licence": "CC-BY-4.0 AND LicenseRef-WordNet-3.1",
+   "kind": "data_derived",
+   "sources": [
+    "oewn_2025",
+    "princeton_wordnet"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/oewn/OEWN_2025_INTERPRETATION_LEMMAS_V2.jsonl.gz",
+   "licence": "CC-BY-4.0 AND LicenseRef-WordNet-3.1",
+   "kind": "data_derived",
+   "sources": [
+    "oewn_2025",
+    "princeton_wordnet"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/oewn/OEWN_2025_LEMMA_SENSES_V1.jsonl.gz",
+   "licence": "CC-BY-4.0 AND LicenseRef-WordNet-3.1",
+   "kind": "data_derived",
+   "sources": [
+    "oewn_2025",
+    "princeton_wordnet"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/oewn/OEWN_2025_MATERIAL_WITNESSES_V2.jsonl.gz",
+   "licence": "CC-BY-4.0 AND LicenseRef-WordNet-3.1",
+   "kind": "data_derived",
+   "sources": [
+    "oewn_2025",
+    "princeton_wordnet"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/oewn/OEWN_2025_SENSE_RELATIONS_V1.jsonl.gz",
+   "licence": "CC-BY-4.0 AND LicenseRef-WordNet-3.1",
+   "kind": "data_derived",
+   "sources": [
+    "oewn_2025",
+    "princeton_wordnet"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/oewn/OEWN_2025_STANDARD_RUNTIME_V1.jsonl.gz",
+   "licence": "CC-BY-4.0 AND LicenseRef-WordNet-3.1",
+   "kind": "data_derived",
+   "sources": [
+    "oewn_2025",
+    "princeton_wordnet"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/generic/oewn/OEWN_2025_SYNSETS_V1.jsonl.gz",
+   "licence": "CC-BY-4.0 AND LicenseRef-WordNet-3.1",
+   "kind": "data_derived",
+   "sources": [
+    "oewn_2025",
+    "princeton_wordnet"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/intelligence/derived/OEWN_NEUTRAL_EVIDENCE_V1.jsonl",
+   "licence": "CC-BY-4.0 AND LicenseRef-WordNet-3.1",
+   "kind": "data_derived",
+   "sources": [
+    "oewn_2025",
+    "princeton_wordnet"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/intelligence/seed/BRAND_SAFETY_CORE_V1.csv",
+   "licence": "AGPL-3.0-only",
+   "kind": "data_project",
+   "sources": [
+    "namentum_project"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/open/EN_SENTIMENT_V1_3_PDDL.xml",
+   "licence": "PDDL-1.0 AND LicenseRef-WordNet-3.0",
+   "kind": "data_upstream_raw",
+   "sources": [
+    "en_sentiment_pddl",
+    "princeton_wordnet_3_0"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/open/oewn/english-wordnet-2025.xml.gz",
+   "licence": "CC-BY-4.0 AND LicenseRef-WordNet-3.1",
+   "kind": "data_upstream_raw",
+   "sources": [
+    "oewn_2025",
+    "princeton_wordnet"
+   ]
+  },
+  {
+   "path": "namentum/engine/data/source_lexicons/G_phoneme_bits.csv",
+   "licence": "AGPL-3.0-only",
+   "kind": "data_project",
+   "sources": [
+    "namentum_project"
+   ]
+  },
+  {
+   "path": "namentum/engine/outputs/.gitkeep",
+   "licence": "AGPL-3.0-only",
+   "kind": "documentation"
+  },
+  {
+   "path": "namentum/engine/src/lib/brand_context_sensitivity_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/brand_material_caution_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/brand_safety_term_policy_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/brand_safety_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/c41_appeal_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/c41_roles_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/c42_refine_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/c4_concept_field_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/c4_formation_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/c4_lexicon_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/c4_phoneme_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/c4_selection_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/c51_lineage_safety_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/c52_variants_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/c53_meaning_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/c54_pieces_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/c55_rhyme_swap_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/c57_source_corrections_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/c5_creative_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/c6l_visible_term_safety_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/c6n_sound_donor_safety_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/c6w_invented_name_safety_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/cmudict.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/csv.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/dominant_identity_caution_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/generic_brief_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/generic_brief_v2.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/generic_sentiment_caution_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/generic_source_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/generic_source_v2.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/lexical_intelligence.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/nqr2_brief_frame_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/nqr2_formation_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/nqr2_owned_associations_v2.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/nqr2_supply_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/nqr2_typed_relations_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/nqr31_filler_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/nqr31_formation_quality_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/nqr31_inflection_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/nqr31_person_anchor_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/nqr31_sense_consistency_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/nqr3_source_eligibility_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/phonetics.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/real_word_evidence_policy.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/rng.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/standard_brand_entity_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/standard_concept_pair_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/standard_config_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/standard_contextual_pair_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/standard_final_selection_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/standard_formation_quality_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/standard_function_bridges_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/standard_intent_contract_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/standard_interpretation_lexicon_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/standard_lexical_relations_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/standard_oewn_semantics_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/standard_oewn_semantics_v2.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/standard_phoneme_first_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/standard_qd_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/standard_r34_evidence_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/standard_source_alignment_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/standard_surface_authority_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/standard_surface_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/stress_prosody_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/text.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/src/lib/trait_form_fit_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/engine/state/.gitkeep",
+   "licence": "AGPL-3.0-only",
+   "kind": "documentation"
+  },
+  {
+   "path": "namentum/runtime/c42_domains_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/runtime/c51_trial_launch_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/runtime/data_lifecycle.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/runtime/env_names_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/runtime/path_context.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/runtime/studio_host_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/ai_switch_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/naming/C7_IDEA_MAP_V1.json",
+   "licence": "AGPL-3.0-only",
+   "kind": "data_project",
+   "sources": [
+    "namentum_project_ai_assisted"
+   ]
+  },
+  {
+   "path": "namentum/studio/naming/C7_WORD_FREQUENCY_V1.json.gz",
+   "licence": "CC-BY-3.0 AND CC-BY-4.0 AND LicenseRef-WordNet-3.1",
+   "kind": "data_derived",
+   "sources": [
+    "google_books_ngrams_2020",
+    "oewn_2025",
+    "princeton_wordnet"
+   ]
+  },
+  {
+   "path": "namentum/studio/naming/C8_IDEA_MAP_V1.json",
+   "licence": "AGPL-3.0-only AND CC-BY-4.0 AND LicenseRef-WordNet-3.1",
+   "kind": "data_project",
+   "sources": [
+    "namentum_project_ai_assisted",
+    "oewn_2025",
+    "princeton_wordnet"
+   ]
+  },
+  {
+   "path": "namentum/studio/naming/G_ATTRACTORS_V2.json",
+   "licence": "AGPL-3.0-only AND CC-BY-4.0 AND LicenseRef-WordNet-3.1 AND LicenseRef-SCOWL-Debian-hunspell-en-us",
+   "kind": "data_derived",
+   "sources": [
+    "namentum_project",
+    "oewn_2025",
+    "princeton_wordnet",
+    "scowl_hunspell_legacy"
+   ]
+  },
+  {
+   "path": "namentum/studio/naming/SOUND_LEXICON_C6E_V1.json",
+   "licence": "AGPL-3.0-only AND LicenseRef-CMUdict",
+   "kind": "data_derived",
+   "sources": [
+    "namentum_project",
+    "cmudict"
+   ]
+  },
+  {
+   "path": "namentum/studio/naming/brief_material_c6d_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/naming/brief_material_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/naming/c57_gate_port_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/naming/c6c_sound_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/naming/c6d_finish_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/naming/c6e_finish_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/naming/c6e_sound_supply_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/naming/c7_names_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/naming/c8_names_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/naming/fast_client.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/naming/fast_engine_v2.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/naming/fast_policy_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/naming/fast_policy_v2.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/naming/fast_worker.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/naming/invented_term_safety_v2.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/naming/territory_source_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/naming/test_brief_material_c6d.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/naming/test_c6e_sound_supply.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/naming/test_c6l_visible_term_studio.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/naming/test_c6n_donor_studio.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/naming/test_public_studio_c6p.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/plain_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/screening/report_v2.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/screening/screening_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/screening/sources_v2.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/screening/test_euipo_c6x.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/screening/test_screening_c6s.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/screening/test_screening_c6u.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/screening/test_screening_v2.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/screening/uspto_bulk_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/studio_local_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/test_studio_c6l.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/test_studio_c6x.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/test_studio_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "namentum/studio/test_unified_studio_v1.mjs",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  },
+  {
+   "path": "skills/name-something/SKILL.md",
+   "licence": "AGPL-3.0-only",
+   "kind": "documentation"
+  },
+  {
+   "path": "start-namentum.sh",
+   "licence": "AGPL-3.0-only",
+   "kind": "code"
+  }
+ ]
+}

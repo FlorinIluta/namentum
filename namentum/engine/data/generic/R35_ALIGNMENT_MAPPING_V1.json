@@ -1,0 +1,2350 @@
+{
+  "schema_version": "r35_alignment_mapping_v1",
+  "cmudict_sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+  "seed_zero_cost_source": "engine/src/lib/cmudict.mjs SPELLINGS reverse mapping",
+  "seed_zero_cost_mapping_count": 50,
+  "direct_mappings": [
+    {
+      "grapheme": "ph",
+      "phones": [
+        "F"
+      ],
+      "cost": 0,
+      "kind": "ordinary_digraph",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 1048,
+        "examples": [
+          {
+            "word": "adelpha",
+            "phones": "AH0 D EH1 L F AH0"
+          },
+          {
+            "word": "adelphi",
+            "phones": "AH0 D EH1 L F IY0"
+          },
+          {
+            "word": "adelphia",
+            "phones": "AH0 D EH1 L F IY0 AH0"
+          },
+          {
+            "word": "adelphias",
+            "phones": "AH0 D EH1 L F IY0 AH0 Z"
+          },
+          {
+            "word": "adolph",
+            "phones": "EY1 D AO0 L F"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "ck",
+      "phones": [
+        "K"
+      ],
+      "cost": 0,
+      "kind": "ordinary_digraph",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 3737,
+        "examples": [
+          {
+            "word": "aback",
+            "phones": "AH0 B AE1 K"
+          },
+          {
+            "word": "ack",
+            "phones": "AE1 K"
+          },
+          {
+            "word": "acker",
+            "phones": "AE1 K ER0"
+          },
+          {
+            "word": "ackers",
+            "phones": "AE1 K ER0 Z"
+          },
+          {
+            "word": "ackerley",
+            "phones": "AE1 K ER0 L IY0"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "qu",
+      "phones": [
+        "K",
+        "W"
+      ],
+      "cost": 0,
+      "kind": "ordinary_digraph",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 1041,
+        "examples": [
+          {
+            "word": "acquaint",
+            "phones": "AH0 K W EY1 N T"
+          },
+          {
+            "word": "acquaintance",
+            "phones": "AH0 K W EY1 N T AH0 N S"
+          },
+          {
+            "word": "acquainted",
+            "phones": "AH0 K W EY1 N T IH0 D"
+          },
+          {
+            "word": "acquaviva",
+            "phones": "AA0 K W AA0 V IY1 V AH0"
+          },
+          {
+            "word": "acquiesce",
+            "phones": "AE2 K W IY0 EH1 S"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "x",
+      "phones": [
+        "K",
+        "S"
+      ],
+      "cost": 0,
+      "kind": "ordinary_digraph",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 1827,
+        "examples": [
+          {
+            "word": "abex",
+            "phones": "EY1 B EH0 K S"
+          },
+          {
+            "word": "abraxa",
+            "phones": "AH0 B R AE1 K S AH0"
+          },
+          {
+            "word": "abraxas",
+            "phones": "AH0 B R AE1 K S AH0 Z"
+          },
+          {
+            "word": "adaptaplex",
+            "phones": "AH0 D AE1 P T AH0 P L EH2 K S"
+          },
+          {
+            "word": "adcox",
+            "phones": "AH0 D K AA1 K S"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "wh",
+      "phones": [
+        "W"
+      ],
+      "cost": 0,
+      "kind": "ordinary_digraph",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 752,
+        "examples": [
+          {
+            "word": "anywhere",
+            "phones": "EH1 N IY0 W EH2 R"
+          },
+          {
+            "word": "applewhite",
+            "phones": "AE1 P AH0 L W AY2 T"
+          },
+          {
+            "word": "awhile",
+            "phones": "AH0 W AY1 L"
+          },
+          {
+            "word": "buckwheat",
+            "phones": "B AH1 K W IY2 T"
+          },
+          {
+            "word": "bushwhack",
+            "phones": "B UH1 SH W AE2 K"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "tch",
+      "phones": [
+        "CH"
+      ],
+      "cost": 0,
+      "kind": "ordinary_digraph",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 521,
+        "examples": [
+          {
+            "word": "aitchison",
+            "phones": "EY1 CH IH0 S AH0 N"
+          },
+          {
+            "word": "apparatchik",
+            "phones": "AE2 P ER0 AE1 CH IH0 K"
+          },
+          {
+            "word": "apparatchiks",
+            "phones": "AE2 P ER0 AE1 CH IH0 K S"
+          },
+          {
+            "word": "atcheson",
+            "phones": "AE1 CH IH0 S AH0 N"
+          },
+          {
+            "word": "atchinson",
+            "phones": "AE1 CH IH0 N S AH0 N"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "dge",
+      "phones": [
+        "JH"
+      ],
+      "cost": 0,
+      "kind": "ordinary_digraph",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 368,
+        "examples": [
+          {
+            "word": "abridge",
+            "phones": "AH0 B R IH1 JH"
+          },
+          {
+            "word": "abridged",
+            "phones": "AH0 B R IH1 JH D"
+          },
+          {
+            "word": "abridgement",
+            "phones": "AH0 B R IH1 JH M AH0 N T"
+          },
+          {
+            "word": "abridges",
+            "phones": "AH0 B R IH1 JH AH0 Z"
+          },
+          {
+            "word": "acknowledge",
+            "phones": "AE0 K N AA1 L IH0 JH"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "ay",
+      "phones": [
+        "EY"
+      ],
+      "cost": 0,
+      "kind": "vowel_group",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 1435,
+        "examples": [
+          {
+            "word": "kay",
+            "phones": "K EY1"
+          },
+          {
+            "word": "accuray",
+            "phones": "AE1 K Y ER0 EY2"
+          },
+          {
+            "word": "accurays",
+            "phones": "AE1 K Y ER0 EY2 Z"
+          },
+          {
+            "word": "aday",
+            "phones": "AH0 D EY1"
+          },
+          {
+            "word": "aguayo",
+            "phones": "AA0 G W EY1 OW0"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "au",
+      "phones": [
+        "AO"
+      ],
+      "cost": 0,
+      "kind": "vowel_group",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 1251,
+        "examples": [
+          {
+            "word": "adnauseam",
+            "phones": "AE1 D N AO1 Z IY0 AA0 M"
+          },
+          {
+            "word": "adnauseum",
+            "phones": "AE1 D N AO1 Z IY0 AH0 M"
+          },
+          {
+            "word": "aeronauticas",
+            "phones": "EH2 R OW0 N AO1 T IH0 K AH0 S"
+          },
+          {
+            "word": "aeronautics",
+            "phones": "EH2 R AH0 N AO1 T IH0 K S"
+          },
+          {
+            "word": "albaugh",
+            "phones": "AH0 L B AO1"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "ea",
+      "phones": [
+        "IY"
+      ],
+      "cost": 0,
+      "kind": "vowel_group",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 2667,
+        "examples": [
+          {
+            "word": "achaean",
+            "phones": "AH0 CH IY1 AH0 N"
+          },
+          {
+            "word": "adnauseam",
+            "phones": "AE1 D N AO1 Z IY0 AA0 M"
+          },
+          {
+            "word": "adrea",
+            "phones": "AA1 D R IY0 AH0"
+          },
+          {
+            "word": "adsteam",
+            "phones": "AE1 D S T IY0 M"
+          },
+          {
+            "word": "aegean",
+            "phones": "IH0 JH IY1 AH0 N"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "ea",
+      "phones": [
+        "EH"
+      ],
+      "cost": 0,
+      "kind": "vowel_group",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 828,
+        "examples": [
+          {
+            "word": "abreast",
+            "phones": "AH0 B R EH1 S T"
+          },
+          {
+            "word": "accuhealth",
+            "phones": "AE1 K Y UW0 HH EH2 L TH"
+          },
+          {
+            "word": "aerolineas",
+            "phones": "EH2 R OW0 L IH1 N IY0 AH0 S"
+          },
+          {
+            "word": "ahead",
+            "phones": "AH0 HH EH1 D"
+          },
+          {
+            "word": "airhead",
+            "phones": "EH1 R HH EH2 D"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "ei",
+      "phones": [
+        "IY"
+      ],
+      "cost": 0,
+      "kind": "vowel_group",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 716,
+        "examples": [
+          {
+            "word": "absenteeism",
+            "phones": "AE2 B S AH0 N T IY1 IH0 Z AH0 M"
+          },
+          {
+            "word": "acrolein",
+            "phones": "AE1 K R OW0 L IY2 N"
+          },
+          {
+            "word": "adelstein",
+            "phones": "AE1 D AH0 L S T IY0 N"
+          },
+          {
+            "word": "aeneid",
+            "phones": "AH0 N IY1 IH0 D"
+          },
+          {
+            "word": "agreeing",
+            "phones": "AH0 G R IY1 IH0 NG"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "ei",
+      "phones": [
+        "EY"
+      ],
+      "cost": 0,
+      "kind": "vowel_group",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 310,
+        "examples": [
+          {
+            "word": "airfreight",
+            "phones": "EH1 R F R EY2 T"
+          },
+          {
+            "word": "alamein",
+            "phones": "AE1 L AH0 M EY2 N"
+          },
+          {
+            "word": "aleichem",
+            "phones": "AH0 L EY1 HH EH0 M"
+          },
+          {
+            "word": "alexei",
+            "phones": "AH0 L EH1 K S EY2"
+          },
+          {
+            "word": "andrei",
+            "phones": "AE1 N D R EY2"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "ey",
+      "phones": [
+        "IY"
+      ],
+      "cost": 0,
+      "kind": "vowel_group",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 2039,
+        "examples": [
+          {
+            "word": "abbey",
+            "phones": "AE1 B IY0"
+          },
+          {
+            "word": "abbeys",
+            "phones": "AE1 B IY0 Z"
+          },
+          {
+            "word": "abney",
+            "phones": "AE1 B N IY0"
+          },
+          {
+            "word": "acey",
+            "phones": "EY1 S IY0"
+          },
+          {
+            "word": "achey",
+            "phones": "AE1 CH IY0"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "ey",
+      "phones": [
+        "EY"
+      ],
+      "cost": 0,
+      "kind": "vowel_group",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 416,
+        "examples": [
+          {
+            "word": "abeyance",
+            "phones": "AH0 B EY1 AH0 N S"
+          },
+          {
+            "word": "abeyta",
+            "phones": "AA0 B EY1 T AH0"
+          },
+          {
+            "word": "acey",
+            "phones": "EY1 S IY0"
+          },
+          {
+            "word": "adey",
+            "phones": "EY1 D IY0"
+          },
+          {
+            "word": "aggrey",
+            "phones": "AE0 G R EY1"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "ie",
+      "phones": [
+        "IY"
+      ],
+      "cost": 0,
+      "kind": "vowel_group",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 3771,
+        "examples": [
+          {
+            "word": "abadie",
+            "phones": "AH0 B AE1 D IY0"
+          },
+          {
+            "word": "abbatiello",
+            "phones": "AA0 B AA0 T IY0 EH1 L OW0"
+          },
+          {
+            "word": "abbie",
+            "phones": "AE1 B IY0"
+          },
+          {
+            "word": "abercrombie",
+            "phones": "AE2 B ER0 K R AA1 M B IY0"
+          },
+          {
+            "word": "abie",
+            "phones": "AE1 B IY0"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "ie",
+      "phones": [
+        "AY"
+      ],
+      "cost": 0,
+      "kind": "vowel_group",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 612,
+        "examples": [
+          {
+            "word": "acidified",
+            "phones": "AH0 S IH1 D AH0 F AY2 D"
+          },
+          {
+            "word": "acidifies",
+            "phones": "AH0 S IH1 D AH0 F AY2 Z"
+          },
+          {
+            "word": "advisories",
+            "phones": "AH0 D V AY1 Z ER0 IY0 Z"
+          },
+          {
+            "word": "aeroscience",
+            "phones": "EH2 R OW0 S AY1 AH0 S"
+          },
+          {
+            "word": "aiello",
+            "phones": "AY2 EH1 L OW0"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "oa",
+      "phones": [
+        "OW"
+      ],
+      "cost": 0,
+      "kind": "vowel_group",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 629,
+        "examples": [
+          {
+            "word": "achoa",
+            "phones": "AH0 CH OW1 AH0"
+          },
+          {
+            "word": "achoas",
+            "phones": "AH0 CH OW1 AH0 Z"
+          },
+          {
+            "word": "afloat",
+            "phones": "AH0 F L OW1 T"
+          },
+          {
+            "word": "afroamerican",
+            "phones": "AE1 F R OW0 AH0 M EH1 R AH0 K AH0 N"
+          },
+          {
+            "word": "airboat",
+            "phones": "EH1 R B OW0 T"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "oe",
+      "phones": [
+        "OW"
+      ],
+      "cost": 0,
+      "kind": "vowel_group",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 704,
+        "examples": [
+          {
+            "word": "aloe",
+            "phones": "AE1 L OW2"
+          },
+          {
+            "word": "arapahoe",
+            "phones": "ER0 AE1 P AH0 HH OW2"
+          },
+          {
+            "word": "autoeurope",
+            "phones": "AO2 T OW0 Y UH1 R AH0 P"
+          },
+          {
+            "word": "backhoe",
+            "phones": "B AE1 K HH OW2"
+          },
+          {
+            "word": "backhoes",
+            "phones": "B AE1 K HH OW2 Z"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "oi",
+      "phones": [
+        "OY"
+      ],
+      "cost": 0,
+      "kind": "vowel_group",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 578,
+        "examples": [
+          {
+            "word": "adenoid",
+            "phones": "AE1 D AH0 N OY2 D"
+          },
+          {
+            "word": "adenoids",
+            "phones": "AE1 D AH0 N OY2 D Z"
+          },
+          {
+            "word": "adjoin",
+            "phones": "AH0 JH OY1 N"
+          },
+          {
+            "word": "adjoining",
+            "phones": "AH0 JH OY1 N IH0 NG"
+          },
+          {
+            "word": "adjoins",
+            "phones": "AH0 JH OY1 N Z"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "oo",
+      "phones": [
+        "UH"
+      ],
+      "cost": 0,
+      "kind": "vowel_group",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 916,
+        "examples": [
+          {
+            "word": "adulthood",
+            "phones": "AH0 D AH1 L T HH UH2 D"
+          },
+          {
+            "word": "afoot",
+            "phones": "AH0 F UH1 T"
+          },
+          {
+            "word": "allenwood",
+            "phones": "AE1 L AH0 N W UH2 D"
+          },
+          {
+            "word": "allgood",
+            "phones": "AO1 L G UH2 D"
+          },
+          {
+            "word": "alligood",
+            "phones": "AE1 L IH0 G UH2 D"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "ou",
+      "phones": [
+        "AW"
+      ],
+      "cost": 0,
+      "kind": "vowel_group",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 1621,
+        "examples": [
+          {
+            "word": "bout",
+            "phones": "B AW1 T"
+          },
+          {
+            "word": "round",
+            "phones": "R AW1 N D"
+          },
+          {
+            "word": "abboud",
+            "phones": "AH0 B AW1 D"
+          },
+          {
+            "word": "abound",
+            "phones": "AH0 B AW1 N D"
+          },
+          {
+            "word": "abounded",
+            "phones": "AH0 B AW1 N D IH0 D"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "ou",
+      "phones": [
+        "UW"
+      ],
+      "cost": 0,
+      "kind": "vowel_group",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 722,
+        "examples": [
+          {
+            "word": "abboud",
+            "phones": "AH0 B UW1 D"
+          },
+          {
+            "word": "abou",
+            "phones": "AH0 B UW1"
+          },
+          {
+            "word": "aboud",
+            "phones": "AA0 B UW1 D"
+          },
+          {
+            "word": "abouhalima",
+            "phones": "AA2 B UW0 HH AA0 L IY1 M AH0"
+          },
+          {
+            "word": "abouhalimas",
+            "phones": "AA2 B UW0 HH AA0 L IY1 M AH0 Z"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "ou",
+      "phones": [
+        "AH"
+      ],
+      "cost": 0,
+      "kind": "vowel_group",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 1384,
+        "examples": [
+          {
+            "word": "abboud",
+            "phones": "AH0 B UW1 D"
+          },
+          {
+            "word": "abou",
+            "phones": "AH0 B UW1"
+          },
+          {
+            "word": "abouhalima",
+            "phones": "AA2 B UW0 HH AA0 L IY1 M AH0"
+          },
+          {
+            "word": "abouhalimas",
+            "phones": "AA2 B UW0 HH AA0 L IY1 M AH0 Z"
+          },
+          {
+            "word": "abound",
+            "phones": "AH0 B AW1 N D"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "ou",
+      "phones": [
+        "OW"
+      ],
+      "cost": 0,
+      "kind": "vowel_group",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 297,
+        "examples": [
+          {
+            "word": "acrimonious",
+            "phones": "AE2 K R AH0 M OW1 N IY0 AH0 S"
+          },
+          {
+            "word": "although",
+            "phones": "AO2 L DH OW1"
+          },
+          {
+            "word": "antoniou",
+            "phones": "AA0 N T OW0 N IY1 UW0"
+          },
+          {
+            "word": "apostolopoul",
+            "phones": "AH0 P AA2 S T OW0 L OW0 P UW1 L"
+          },
+          {
+            "word": "argyropoulos",
+            "phones": "AA2 R JH IH0 R AA1 P OW0 L AH0 S"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "ow",
+      "phones": [
+        "OW"
+      ],
+      "cost": 0,
+      "kind": "vowel_group",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 1095,
+        "examples": [
+          {
+            "word": "abelow",
+            "phones": "AE1 B AH0 L OW0"
+          },
+          {
+            "word": "afterglow",
+            "phones": "AE1 F T ER0 G L OW2"
+          },
+          {
+            "word": "afterglows",
+            "phones": "AE1 F T ER0 G L OW2 Z"
+          },
+          {
+            "word": "aglow",
+            "phones": "AH0 G L OW1"
+          },
+          {
+            "word": "airflow",
+            "phones": "EH1 R F L OW0"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "ue",
+      "phones": [
+        "UW"
+      ],
+      "cost": 0,
+      "kind": "vowel_group",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 634,
+        "examples": [
+          {
+            "word": "accrue",
+            "phones": "AH0 K R UW1"
+          },
+          {
+            "word": "accrued",
+            "phones": "AH0 K R UW1 D"
+          },
+          {
+            "word": "accrues",
+            "phones": "AH0 K R UW1 Z"
+          },
+          {
+            "word": "advalue",
+            "phones": "AE1 D V AH0 L UW2"
+          },
+          {
+            "word": "affluence",
+            "phones": "AE1 F L UW0 AH0 N S"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "ui",
+      "phones": [
+        "IH"
+      ],
+      "cost": 0,
+      "kind": "vowel_group",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 681,
+        "examples": [
+          {
+            "word": "abiquiu",
+            "phones": "AH0 B IH1 K Y UW0"
+          },
+          {
+            "word": "accruing",
+            "phones": "AH0 K R UW1 IH0 NG"
+          },
+          {
+            "word": "acquiescing",
+            "phones": "AE2 K W IY0 EH1 S IH0 NG"
+          },
+          {
+            "word": "acquiring",
+            "phones": "AH0 K W AY1 R IH0 NG"
+          },
+          {
+            "word": "acquisition",
+            "phones": "AE2 K W AH0 Z IH1 SH AH0 N"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "ui",
+      "phones": [
+        "UW"
+      ],
+      "cost": 0,
+      "kind": "vowel_group",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 330,
+        "examples": [
+          {
+            "word": "abiquiu",
+            "phones": "AH0 B IH1 K Y UW0"
+          },
+          {
+            "word": "accruing",
+            "phones": "AH0 K R UW1 IH0 NG"
+          },
+          {
+            "word": "acuity",
+            "phones": "AH0 K Y UW1 AH0 T IY0"
+          },
+          {
+            "word": "aguinaga",
+            "phones": "AA0 G UW0 IY0 N AA1 G AH0"
+          },
+          {
+            "word": "alleluia",
+            "phones": "AE2 L EH0 L UW1 Y AA0"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "ar",
+      "phones": [
+        "AA",
+        "R"
+      ],
+      "cost": 0,
+      "kind": "r_colored_group",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 6111,
+        "examples": [
+          {
+            "word": "aardema",
+            "phones": "AA0 R D EH1 M AH0"
+          },
+          {
+            "word": "aardvark",
+            "phones": "AA1 R D V AA2 R K"
+          },
+          {
+            "word": "aardvarks",
+            "phones": "AA1 R D V AA2 R K S"
+          },
+          {
+            "word": "aargh",
+            "phones": "AA1 R G"
+          },
+          {
+            "word": "aaronson",
+            "phones": "AA1 R AH0 N S AH0 N"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "ir",
+      "phones": [
+        "ER"
+      ],
+      "cost": 0,
+      "kind": "r_colored_group",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 1081,
+        "examples": [
+          {
+            "word": "acquire",
+            "phones": "AH0 K W AY1 ER0"
+          },
+          {
+            "word": "acquired",
+            "phones": "AH0 K W AY1 ER0 D"
+          },
+          {
+            "word": "acquirer",
+            "phones": "AH0 K W AY1 ER0 ER0"
+          },
+          {
+            "word": "acquirers",
+            "phones": "AH0 K W AY1 ER0 ER0 Z"
+          },
+          {
+            "word": "acquires",
+            "phones": "AH0 K W AY1 ER0 Z"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "or",
+      "phones": [
+        "AO",
+        "R"
+      ],
+      "cost": 0,
+      "kind": "r_colored_group",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 4979,
+        "examples": [
+          {
+            "word": "aalborg",
+            "phones": "AO1 L B AO0 R G # place, danish"
+          },
+          {
+            "word": "aancor",
+            "phones": "AA1 N K AO2 R"
+          },
+          {
+            "word": "abhor",
+            "phones": "AE0 B HH AO1 R"
+          },
+          {
+            "word": "abhorred",
+            "phones": "AH0 B HH AO1 R D"
+          },
+          {
+            "word": "abhorrence",
+            "phones": "AH0 B HH AO1 R AH0 N S"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "or",
+      "phones": [
+        "ER"
+      ],
+      "cost": 0,
+      "kind": "r_colored_group",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 3068,
+        "examples": [
+          {
+            "word": "abdnor",
+            "phones": "AE1 B D N ER0"
+          },
+          {
+            "word": "abductor",
+            "phones": "AE0 B D AH1 K T ER0"
+          },
+          {
+            "word": "abductors",
+            "phones": "AE0 B D AH1 K T ER0 Z"
+          },
+          {
+            "word": "aberford",
+            "phones": "EY1 B ER0 F ER0 D"
+          },
+          {
+            "word": "aboriginal",
+            "phones": "AE2 B ER0 IH1 JH AH0 N AH0 L"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "c",
+      "phones": [
+        "S"
+      ],
+      "cost": 1,
+      "kind": "contextual_orthography",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 12768,
+        "examples": [
+          {
+            "word": "course",
+            "phones": "K AO1 R S"
+          },
+          {
+            "word": "frisco",
+            "phones": "F R IH1 S K OW0"
+          },
+          {
+            "word": "abacus",
+            "phones": "AE1 B AH0 K AH0 S"
+          },
+          {
+            "word": "abascal",
+            "phones": "AE1 B AH0 S K AH0 L"
+          },
+          {
+            "word": "abc",
+            "phones": "EY1 B IY2 S IY2"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "ti",
+      "phones": [
+        "SH"
+      ],
+      "cost": 1,
+      "kind": "contextual_orthography",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 1880,
+        "examples": [
+          {
+            "word": "abbreviation",
+            "phones": "AH0 B R IY2 V IY0 EY1 SH AH0 N"
+          },
+          {
+            "word": "abdication",
+            "phones": "AE2 B D IH0 K EY1 SH AH0 N"
+          },
+          {
+            "word": "abduction",
+            "phones": "AE0 B D AH1 K SH AH0 N"
+          },
+          {
+            "word": "abductions",
+            "phones": "AE0 B D AH1 K SH AH0 N Z"
+          },
+          {
+            "word": "aberration",
+            "phones": "AE2 B ER0 EY1 SH AH0 N"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "si",
+      "phones": [
+        "SH"
+      ],
+      "cost": 1,
+      "kind": "contextual_orthography",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 267,
+        "examples": [
+          {
+            "word": "accession",
+            "phones": "AH0 K S EH1 SH AH0 N"
+          },
+          {
+            "word": "acquisition",
+            "phones": "AE2 K W AH0 Z IH1 SH AH0 N"
+          },
+          {
+            "word": "acquisitions",
+            "phones": "AE2 K W AH0 Z IH1 SH AH0 N Z"
+          },
+          {
+            "word": "admission",
+            "phones": "AE0 D M IH1 SH AH0 N"
+          },
+          {
+            "word": "admissions",
+            "phones": "AE0 D M IH1 SH AH0 N Z"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "si",
+      "phones": [
+        "ZH"
+      ],
+      "cost": 1,
+      "kind": "contextual_orthography",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 233,
+        "examples": [
+          {
+            "word": "abasia",
+            "phones": "AH0 B EY1 ZH Y AH0"
+          },
+          {
+            "word": "abrasion",
+            "phones": "AH0 B R EY1 ZH AH0 N"
+          },
+          {
+            "word": "abrasions",
+            "phones": "AH0 B R EY1 ZH AH0 N Z"
+          },
+          {
+            "word": "activision",
+            "phones": "AE1 K T IH0 V IH2 ZH AH0 N"
+          },
+          {
+            "word": "adhesion",
+            "phones": "AE0 D HH IY1 ZH AH0 N"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "ge",
+      "phones": [
+        "JH"
+      ],
+      "cost": 1,
+      "kind": "contextual_orthography",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 2508,
+        "examples": [
+          {
+            "word": "abridge",
+            "phones": "AH0 B R IH1 JH"
+          },
+          {
+            "word": "abridged",
+            "phones": "AH0 B R IH1 JH D"
+          },
+          {
+            "word": "abridgement",
+            "phones": "AH0 B R IH1 JH M AH0 N T"
+          },
+          {
+            "word": "abridges",
+            "phones": "AH0 B R IH1 JH AH0 Z"
+          },
+          {
+            "word": "acknowledge",
+            "phones": "AE0 K N AA1 L IH0 JH"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "le",
+      "phones": [
+        "AH",
+        "L"
+      ],
+      "cost": 1,
+      "kind": "contextual_orthography",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 3372,
+        "examples": [
+          {
+            "word": "abeles",
+            "phones": "EY1 B AH0 L IY2 Z"
+          },
+          {
+            "word": "aberle",
+            "phones": "AE1 B ER0 AH0 L"
+          },
+          {
+            "word": "able",
+            "phones": "EY1 B AH0 L"
+          },
+          {
+            "word": "ablebodied",
+            "phones": "EY1 B AH0 L B AA1 D IY0 D"
+          },
+          {
+            "word": "abled",
+            "phones": "EY1 B AH0 L D"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "ed",
+      "phones": [
+        "D"
+      ],
+      "cost": 1,
+      "kind": "contextual_orthography",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 6635,
+        "examples": [
+          {
+            "word": "abandoned",
+            "phones": "AH0 B AE1 N D AH0 N D"
+          },
+          {
+            "word": "abated",
+            "phones": "AH0 B EY1 T IH0 D"
+          },
+          {
+            "word": "abbreviated",
+            "phones": "AH0 B R IY1 V IY0 EY2 T IH0 D"
+          },
+          {
+            "word": "abdicated",
+            "phones": "AE1 B D AH0 K EY2 T IH0 D"
+          },
+          {
+            "word": "abducted",
+            "phones": "AE0 B D AH1 K T IH0 D"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "ed",
+      "phones": [
+        "T"
+      ],
+      "cost": 1,
+      "kind": "contextual_orthography",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 3345,
+        "examples": [
+          {
+            "word": "abashed",
+            "phones": "AH0 B AE1 SH T"
+          },
+          {
+            "word": "abated",
+            "phones": "AH0 B EY1 T IH0 D"
+          },
+          {
+            "word": "abbreviated",
+            "phones": "AH0 B R IY1 V IY0 EY2 T IH0 D"
+          },
+          {
+            "word": "abdicated",
+            "phones": "AE1 B D AH0 K EY2 T IH0 D"
+          },
+          {
+            "word": "abducted",
+            "phones": "AE0 B D AH1 K T IH0 D"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "ed",
+      "phones": [
+        "IH",
+        "D"
+      ],
+      "cost": 1,
+      "kind": "contextual_orthography",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 1629,
+        "examples": [
+          {
+            "word": "abated",
+            "phones": "AH0 B EY1 T IH0 D"
+          },
+          {
+            "word": "abbreviated",
+            "phones": "AH0 B R IY1 V IY0 EY2 T IH0 D"
+          },
+          {
+            "word": "abdicated",
+            "phones": "AE1 B D AH0 K EY2 T IH0 D"
+          },
+          {
+            "word": "abducted",
+            "phones": "AE0 B D AH1 K T IH0 D"
+          },
+          {
+            "word": "abetted",
+            "phones": "AH0 B EH1 T IH0 D"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "e",
+      "phones": [
+        "AH"
+      ],
+      "cost": 1,
+      "kind": "vowel_context_alternative",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 32678,
+        "examples": [
+          {
+            "word": "cause",
+            "phones": "K AH0 Z"
+          },
+          {
+            "word": "aachen",
+            "phones": "AA1 K AH0 N"
+          },
+          {
+            "word": "aachener",
+            "phones": "AA1 K AH0 N ER0"
+          },
+          {
+            "word": "aalen",
+            "phones": "AE1 L AH0 N # place, german"
+          },
+          {
+            "word": "aardema",
+            "phones": "AA0 R D EH1 M AH0"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "i",
+      "phones": [
+        "AH"
+      ],
+      "cost": 1,
+      "kind": "vowel_context_alternative",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 25309,
+        "examples": [
+          {
+            "word": "abadi",
+            "phones": "AH0 B AE1 D IY0"
+          },
+          {
+            "word": "abadie",
+            "phones": "AH0 B AE1 D IY0"
+          },
+          {
+            "word": "abair",
+            "phones": "AH0 B EH1 R"
+          },
+          {
+            "word": "abalkin",
+            "phones": "AH0 B AA1 L K IH0 N"
+          },
+          {
+            "word": "abandoning",
+            "phones": "AH0 B AE1 N D AH0 N IH0 NG"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "o",
+      "phones": [
+        "AH"
+      ],
+      "cost": 1,
+      "kind": "vowel_context_alternative",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 22574,
+        "examples": [
+          {
+            "word": "aamodt",
+            "phones": "AA1 M AH0 T"
+          },
+          {
+            "word": "aaron",
+            "phones": "EH1 R AH0 N"
+          },
+          {
+            "word": "aarons",
+            "phones": "EH1 R AH0 N Z"
+          },
+          {
+            "word": "aaronson",
+            "phones": "EH1 R AH0 N S AH0 N"
+          },
+          {
+            "word": "aaronsons",
+            "phones": "EH1 R AH0 N S AH0 N Z"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "y",
+      "phones": [
+        "IY"
+      ],
+      "cost": 1,
+      "kind": "vowel_context_alternative",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 9416,
+        "examples": [
+          {
+            "word": "aaliyah",
+            "phones": "AA2 L IY1 AA2"
+          },
+          {
+            "word": "abbey",
+            "phones": "AE1 B IY0"
+          },
+          {
+            "word": "abbeys",
+            "phones": "AE1 B IY0 Z"
+          },
+          {
+            "word": "abby",
+            "phones": "AE1 B IY0"
+          },
+          {
+            "word": "abernathy",
+            "phones": "AE1 B ER0 N AE2 TH IY0"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "i",
+      "phones": [
+        "IY"
+      ],
+      "cost": 1,
+      "kind": "vowel_context_alternative",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 18988,
+        "examples": [
+          {
+            "word": "aaliyah",
+            "phones": "AA2 L IY1 AA2"
+          },
+          {
+            "word": "aarti",
+            "phones": "AA1 R T IY2"
+          },
+          {
+            "word": "abadi",
+            "phones": "AH0 B AE1 D IY0"
+          },
+          {
+            "word": "abadie",
+            "phones": "AH0 B AE1 D IY0"
+          },
+          {
+            "word": "abbasi",
+            "phones": "AA0 B AA1 S IY0"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "u",
+      "phones": [
+        "Y",
+        "UW"
+      ],
+      "cost": 1,
+      "kind": "vowel_context_alternative",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 2107,
+        "examples": [
+          {
+            "word": "cuse",
+            "phones": "K Y UW1 Z"
+          },
+          {
+            "word": "abiquiu",
+            "phones": "AH0 B IH1 K Y UW0"
+          },
+          {
+            "word": "abuladze",
+            "phones": "AE2 B Y UW0 L AE1 D Z IY0"
+          },
+          {
+            "word": "abuse",
+            "phones": "AH0 B Y UW1 S"
+          },
+          {
+            "word": "abused",
+            "phones": "AH0 B Y UW1 Z D"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "u",
+      "phones": [
+        "Y",
+        "AH"
+      ],
+      "cost": 1,
+      "kind": "vowel_context_alternative",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 627,
+        "examples": [
+          {
+            "word": "accumulate",
+            "phones": "AH0 K Y UW1 M Y AH0 L EY2 T"
+          },
+          {
+            "word": "accumulated",
+            "phones": "AH0 K Y UW1 M Y AH0 L EY2 T IH0 D"
+          },
+          {
+            "word": "accumulates",
+            "phones": "AH0 K Y UW1 M Y AH0 L EY2 T S"
+          },
+          {
+            "word": "accumulating",
+            "phones": "AH0 K Y UW1 M Y AH0 L EY2 T IH0 NG"
+          },
+          {
+            "word": "accumulation",
+            "phones": "AH0 K Y UW2 M Y AH0 L EY1 SH AH0 N"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "ce",
+      "phones": [
+        "S"
+      ],
+      "cost": 1,
+      "kind": "contextual_orthography",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 2847,
+        "examples": [
+          {
+            "word": "abeyance",
+            "phones": "AH0 B EY1 AH0 N S"
+          },
+          {
+            "word": "abhorrence",
+            "phones": "AH0 B HH AO1 R AH0 N S"
+          },
+          {
+            "word": "abscess",
+            "phones": "AE1 B S EH2 S"
+          },
+          {
+            "word": "absence",
+            "phones": "AE1 B S AH0 N S"
+          },
+          {
+            "word": "absences",
+            "phones": "AE1 B S AH0 N S IH0 Z"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "ci",
+      "phones": [
+        "S"
+      ],
+      "cost": 1,
+      "kind": "contextual_orthography",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 1613,
+        "examples": [
+          {
+            "word": "accident",
+            "phones": "AE1 K S AH0 D AH0 N T"
+          },
+          {
+            "word": "accidents",
+            "phones": "AE1 K S AH0 D AH0 N T S"
+          },
+          {
+            "word": "accidental",
+            "phones": "AE2 K S AH0 D EH1 N T AH0 L"
+          },
+          {
+            "word": "accidentally",
+            "phones": "AE2 K S AH0 D EH1 N T AH0 L IY0"
+          },
+          {
+            "word": "accidently",
+            "phones": "AE1 K S AH0 D AH0 N T L IY0"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "cy",
+      "phones": [
+        "S"
+      ],
+      "cost": 1,
+      "kind": "contextual_orthography",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 393,
+        "examples": [
+          {
+            "word": "absorbency",
+            "phones": "AH0 B Z AO1 R B AH0 N S IY0"
+          },
+          {
+            "word": "accountancy",
+            "phones": "AH0 K AW1 N T AH0 N S IY0"
+          },
+          {
+            "word": "accuracy",
+            "phones": "AE1 K Y ER0 AH0 S IY0"
+          },
+          {
+            "word": "acyclovir",
+            "phones": "AH0 S IH1 K L OW0 V IH2 R"
+          },
+          {
+            "word": "adequacy",
+            "phones": "AE1 D AH0 K W AH0 S IY0"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "gi",
+      "phones": [
+        "JH"
+      ],
+      "cost": 1,
+      "kind": "contextual_orthography",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 985,
+        "examples": [
+          {
+            "word": "aboriginal",
+            "phones": "AE2 B ER0 IH1 JH AH0 N AH0 L"
+          },
+          {
+            "word": "aborigine",
+            "phones": "AE2 B ER0 IH1 JH AH0 N IY0"
+          },
+          {
+            "word": "aborigines",
+            "phones": "AE2 B ER0 IH1 JH AH0 N IY0 Z"
+          },
+          {
+            "word": "abridging",
+            "phones": "AH0 B R IH1 JH IH0 NG"
+          },
+          {
+            "word": "adrenergic",
+            "phones": "AH0 D R EH0 N EH1 R JH IH0 K"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "gy",
+      "phones": [
+        "JH"
+      ],
+      "cost": 1,
+      "kind": "contextual_orthography",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 209,
+        "examples": [
+          {
+            "word": "algy",
+            "phones": "AE1 L JH IY0"
+          },
+          {
+            "word": "allergy",
+            "phones": "AE1 L ER0 JH IY0"
+          },
+          {
+            "word": "analogy",
+            "phones": "AH0 N AE1 L AH0 JH IY0"
+          },
+          {
+            "word": "androgynous",
+            "phones": "AE0 N D R AO1 JH AH0 N AH0 S"
+          },
+          {
+            "word": "androgyny",
+            "phones": "AE0 N D R AO1 JH AH0 N IY0"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "ture",
+      "phones": [
+        "CH",
+        "ER"
+      ],
+      "cost": 1,
+      "kind": "contextual_orthography",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 181,
+        "examples": [
+          {
+            "word": "accenture",
+            "phones": "AE0 K S EH1 N CH ER0"
+          },
+          {
+            "word": "acupuncture",
+            "phones": "AE1 K Y UW0 P AH2 NG K CH ER0"
+          },
+          {
+            "word": "adventure",
+            "phones": "AE0 D V EH1 N CH ER0"
+          },
+          {
+            "word": "adventurer",
+            "phones": "AE0 D V EH1 N CH ER0 ER0"
+          },
+          {
+            "word": "adventurers",
+            "phones": "AE0 D V EH1 N CH ER0 ER0 Z"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "tu",
+      "phones": [
+        "CH",
+        "W"
+      ],
+      "cost": 1,
+      "kind": "contextual_orthography",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 4,
+        "examples": [
+          {
+            "word": "impetuous",
+            "phones": "IH2 M P EH1 CH W AH0 S"
+          },
+          {
+            "word": "incestuous",
+            "phones": "IH2 N S EH1 S CH W AH0 S"
+          },
+          {
+            "word": "sumptuous",
+            "phones": "S AH1 M P CH W AH0 S"
+          },
+          {
+            "word": "unctuous",
+            "phones": "AH1 NG CH W AH0 S"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "ough",
+      "phones": [
+        "AW"
+      ],
+      "cost": 1,
+      "kind": "contextual_orthography",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 78,
+        "examples": [
+          {
+            "word": "barraclough",
+            "phones": "B AE1 R AH0 K L AW0"
+          },
+          {
+            "word": "beougher",
+            "phones": "B AW1 F ER0"
+          },
+          {
+            "word": "blough",
+            "phones": "B L AW1"
+          },
+          {
+            "word": "bough",
+            "phones": "B AW1"
+          },
+          {
+            "word": "boughan",
+            "phones": "B AW1 AH0 N"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "igh",
+      "phones": [
+        "AY"
+      ],
+      "cost": 1,
+      "kind": "contextual_orthography",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 497,
+        "examples": [
+          {
+            "word": "airtight",
+            "phones": "EH1 R T AY2 T"
+          },
+          {
+            "word": "albright",
+            "phones": "AO1 L B R AY2 T"
+          },
+          {
+            "word": "albrights",
+            "phones": "AO1 L B R AY2 T S"
+          },
+          {
+            "word": "alight",
+            "phones": "AH0 L AY1 T"
+          },
+          {
+            "word": "allbright",
+            "phones": "AO1 L B R AY2 T"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "ar",
+      "phones": [
+        "ER"
+      ],
+      "cost": 1,
+      "kind": "r_colored_context_alternative",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 2637,
+        "examples": [
+          {
+            "word": "abelard",
+            "phones": "AE1 B IH0 L ER0 D"
+          },
+          {
+            "word": "acary",
+            "phones": "AE1 K ER0 IY0"
+          },
+          {
+            "word": "adversarial",
+            "phones": "AE2 D V ER0 S EH1 R IY0 AH0 L"
+          },
+          {
+            "word": "adversaries",
+            "phones": "AE1 D V ER0 S EH2 R IY0 Z"
+          },
+          {
+            "word": "adversary",
+            "phones": "AE1 D V ER0 S EH2 R IY0"
+          }
+        ]
+      }
+    },
+    {
+      "grapheme": "yr",
+      "phones": [
+        "ER"
+      ],
+      "cost": 1,
+      "kind": "r_colored_context_alternative",
+      "authority": "project_authored_finite_supplement",
+      "evidence": {
+        "mode": "spelling_substring_plus_phone_subsequence_cooccurrence; not grapheme-alignment proof",
+        "cooccurrence_count": 49,
+        "examples": [
+          {
+            "word": "ayrshire",
+            "phones": "EY1 ER0 SH AY2 ER0"
+          },
+          {
+            "word": "byrd",
+            "phones": "B ER1 D"
+          },
+          {
+            "word": "byrds",
+            "phones": "B ER1 D Z"
+          },
+          {
+            "word": "byrer",
+            "phones": "B AY1 R ER0"
+          },
+          {
+            "word": "byrne",
+            "phones": "B ER1 N"
+          }
+        ]
+      }
+    }
+  ],
+  "doubled_consonant_rule": {
+    "id": "doubled_consonant",
+    "cost": 1,
+    "authority": "project_authored_contextual_rule",
+    "rule": "two identical consonant letters may consume one phone only when that single consonant has an existing zero-cost CMU spelling-table mapping",
+    "examples": [
+      {
+        "word": "rabbit",
+        "pronunciations": [
+          "R AE1 B AH0 T",
+          "R AE1 B IH0 T"
+        ]
+      },
+      {
+        "word": "better",
+        "pronunciations": [
+          "B EH1 T ER0"
+        ]
+      },
+      {
+        "word": "coffee",
+        "pronunciations": [
+          "K AA1 F IY0",
+          "K AO1 F IY0"
+        ]
+      },
+      {
+        "word": "summer",
+        "pronunciations": [
+          "S AH1 M ER0"
+        ]
+      },
+      {
+        "word": "running",
+        "pronunciations": [
+          "R AH1 N IH0 NG"
+        ]
+      }
+    ]
+  },
+  "contextual_silence_rules": [
+    {
+      "id": "silent_final_e",
+      "letters": "e",
+      "cost": 1,
+      "when": "final_e",
+      "examples": [
+        "make",
+        "hope",
+        "time"
+      ],
+      "authority": "project_authored_contextual_rule",
+      "evidence": {
+        "mode": "exact bundled CMU pronunciation rows for named ordinary examples",
+        "examples": [
+          {
+            "word": "make",
+            "pronunciations": [
+              "M EY1 K"
+            ]
+          },
+          {
+            "word": "hope",
+            "pronunciations": [
+              "HH OW1 P"
+            ]
+          },
+          {
+            "word": "time",
+            "pronunciations": [
+              "T AY1 M"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "silent_initial_k_before_n",
+      "letters": "k",
+      "cost": 1,
+      "when": "initial_k_before_n",
+      "examples": [
+        "knee",
+        "knife",
+        "know"
+      ],
+      "authority": "project_authored_contextual_rule",
+      "evidence": {
+        "mode": "exact bundled CMU pronunciation rows for named ordinary examples",
+        "examples": [
+          {
+            "word": "knee",
+            "pronunciations": [
+              "N IY1"
+            ]
+          },
+          {
+            "word": "knife",
+            "pronunciations": [
+              "N AY1 F"
+            ]
+          },
+          {
+            "word": "know",
+            "pronunciations": [
+              "N OW1"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "silent_initial_w_before_r",
+      "letters": "w",
+      "cost": 1,
+      "when": "initial_w_before_r",
+      "examples": [
+        "write",
+        "wrong",
+        "wrap"
+      ],
+      "authority": "project_authored_contextual_rule",
+      "evidence": {
+        "mode": "exact bundled CMU pronunciation rows for named ordinary examples",
+        "examples": [
+          {
+            "word": "write",
+            "pronunciations": [
+              "R AY1 T"
+            ]
+          },
+          {
+            "word": "wrong",
+            "pronunciations": [
+              "R AO1 NG"
+            ]
+          },
+          {
+            "word": "wrap",
+            "pronunciations": [
+              "R AE1 P"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "silent_final_b_after_m",
+      "letters": "b",
+      "cost": 1,
+      "when": "final_b_after_m",
+      "examples": [
+        "lamb",
+        "comb",
+        "thumb"
+      ],
+      "authority": "project_authored_contextual_rule",
+      "evidence": {
+        "mode": "exact bundled CMU pronunciation rows for named ordinary examples",
+        "examples": [
+          {
+            "word": "lamb",
+            "pronunciations": [
+              "L AE1 M"
+            ]
+          },
+          {
+            "word": "comb",
+            "pronunciations": [
+              "K OW1 M"
+            ]
+          },
+          {
+            "word": "thumb",
+            "pronunciations": [
+              "TH AH1 M"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "allowed_vowel_groups": [
+    "a",
+    "e",
+    "i",
+    "o",
+    "u",
+    "y",
+    "ai",
+    "ay",
+    "au",
+    "aw",
+    "ea",
+    "ee",
+    "ei",
+    "ey",
+    "ie",
+    "oa",
+    "oe",
+    "oi",
+    "oy",
+    "oo",
+    "ou",
+    "ow",
+    "ue",
+    "ui",
+    "ar",
+    "er",
+    "ir",
+    "or",
+    "ur"
+  ],
+  "generic_vowel_fallback": {
+    "cost": 2,
+    "rule": "an allowed spelling group containing only vowel letters may align to one CMU vowel phone when no explicit mapping applies",
+    "authority": "bounded_project_policy"
+  },
+  "limits": {
+    "letters_per_transition": [
+      1,
+      4
+    ],
+    "phones_per_transition": [
+      0,
+      2
+    ],
+    "max_normalized_cost": 0.35,
+    "retain_cost_slack": 1,
+    "max_distinct_cmu_pronunciations": 3
+  },
+  "nonclaims": [
+    "not a general G2P model",
+    "not lexical authority",
+    "not invented-name pronunciation truth"
+  ]
+}

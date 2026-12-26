@@ -1,0 +1,20 @@
+{
+  "id": "H",
+  "name": "Destructive splice / portmanteau",
+  "target": 10000,
+  "strategy": "generic_blend",
+  "source_files": [],
+  "candidate_types": [
+    "splice"
+  ],
+  "forbidden_literal_terms": [],
+  "seed_offset": 88063,
+  "version": "1.2.2-generic-standard-r19",
+  "semantic_access": "current_project_literal",
+  "quality_saturation": {
+    "allow": true,
+    "min_rows": 0,
+    "reason": "trusted_pair_supply_exhausted_without_relaxing_pair_or_formation_quality",
+    "allow_empty": true
+  }
+}

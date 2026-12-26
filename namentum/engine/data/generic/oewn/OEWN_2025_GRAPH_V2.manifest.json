@@ -1,0 +1,69 @@
+{
+  "schema_version": "2.0",
+  "status": "R34_INTERPRETATION_GRAPH_READY",
+  "asset": "Open English WordNet 2025 R34 interpretation/witness projection",
+  "source": {
+    "path": "data/open/oewn/english-wordnet-2025.xml.gz",
+    "sha256": "9ca6d1dcb75f822fdd66617f7d9da48142ace38dd544d6ad5e2feca1674ad3fe",
+    "bytes": 11363503,
+    "identity": {
+      "id": "oewn",
+      "label": "Open English Wordnet",
+      "language": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "version": "2025",
+      "url": "https://github.com/globalwordnet/english-wordnet"
+    }
+  },
+  "baseline_v1": {
+    "manifest_path": "data/generic/oewn/OEWN_2025_GRAPH_V1.manifest.json",
+    "manifest_sha256": "ee89aecce1b4311c2a44770a17774b2483f2ce44fa221a68cfff0f98f499a675",
+    "runtime_sha256": "7e80ef55c61c1e0d18f231cb7bf48b05862cea535ea1492b8ef3440b1c7b02b1"
+  },
+  "license": {
+    "oewn": "CC-BY-4.0",
+    "upstream_repository": "https://github.com/globalwordnet/english-wordnet",
+    "princeton_wordnet_notice_required": true,
+    "notice_path": "THIRD_PARTY_NOTICES/OEWN_2025_NOTICE.md"
+  },
+  "transform": {
+    "script": "src/build_standard_oewn_graph_v1.mjs",
+    "script_sha256": "ea7ef5b01ffc74598f80ec3f0cbf1e6176a24cf000285b64795102ff5e28e99a",
+    "policy": "R34 full interpretation lexical-entry metadata plus source-sense-preserving one-hop witnesses whose targets are existing Generic Lexical Bank material; exact witness tuples only; no pair inference; no new material admission; deterministic gzip mtime=0"
+  },
+  "counts": {
+    "lexical_entries": 135969,
+    "interpretation_keys": 126722,
+    "source_entries_with_evidence": 111534,
+    "source_keys_with_evidence": 104590,
+    "witnesses": 609002,
+    "contrast_witnesses": 5149,
+    "bank_target_terms": 45162
+  },
+  "outputs": {
+    "OEWN_2025_INTERPRETATION_LEMMAS_V2.jsonl.gz": {
+      "path": "data/generic/oewn/OEWN_2025_INTERPRETATION_LEMMAS_V2.jsonl.gz",
+      "sha256": "d673e576001d660d334d231e166d2891c4862171bb4f3d9ca75c34d0e6d26dcb",
+      "bytes": 10324143,
+      "rows": 135969
+    },
+    "OEWN_2025_MATERIAL_WITNESSES_V2.jsonl.gz": {
+      "path": "data/generic/oewn/OEWN_2025_MATERIAL_WITNESSES_V2.jsonl.gz",
+      "sha256": "fb847b6df70a027022c22736801435e23e0b6297319ed30d1747f8250d959982",
+      "bytes": 11956263,
+      "rows": 111534
+    }
+  },
+  "authority": {
+    "source": "OEWN lexical/sense/relation evidence",
+    "target_material": "existing GENERIC_LEXICAL_BANK_V1 only",
+    "brand_quality": false,
+    "user_intent": false
+  },
+  "nonclaims": [
+    "Witness presence does not establish the intended current-project sense.",
+    "Interpretation vocabulary is not naming-material admission.",
+    "Witness count is not a naming-quality claim.",
+    "Only contextual selection may authorize sense-dependent expansion."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "F",
+  "name": "Descriptive/suggestive phrases",
+  "target": 10000,
+  "strategy": "generic_descriptive",
+  "source_files": [],
+  "candidate_types": [
+    "compound"
+  ],
+  "forbidden_literal_terms": [],
+  "seed_offset": 86045,
+  "version": "1.3.0-generic-standard-r12",
+  "semantic_access": "current_project_literal",
+  "quality_saturation": {
+    "allow": true,
+    "allow_empty": true,
+    "min_rows": 0,
+    "reason": "defensible_descriptive_phrase_or_compound_supply_exhausted_without_relaxing_source_compatibility_or_structure_quality"
+  }
+}

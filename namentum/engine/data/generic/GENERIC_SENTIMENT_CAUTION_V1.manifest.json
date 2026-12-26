@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "status": "READY_SOFT_CAUTION_ONLY",
+  "source": {
+    "path": "data/open/EN_SENTIMENT_V1_3_PDDL.xml",
+    "sha256": "0ca603db55570bab9b2865716a3696ede01e3da02b570c47628a9dbcc3b37d1e",
+    "declared_license": "PDDL",
+    "author": "Tom De Smedt, Walter Daelemans"
+  },
+  "output": {
+    "path": "data/generic/GENERIC_SENTIMENT_CAUTION_V1.csv",
+    "sha256": "dbb4762df54e8ccfb1a6c6b32ebc12914f29c42812170c00d87980a00af1175d",
+    "rows": 422
+  },
+  "policy": "negative polarity is soft naming-material caution only; never lexical truth, semantic relevance, safety prohibition, or brand quality proof",
+  "thresholds": {
+    "minimum_risk": 0.16
+  }
+}

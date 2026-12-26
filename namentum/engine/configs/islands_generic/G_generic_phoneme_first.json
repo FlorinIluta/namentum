@@ -1,0 +1,19 @@
+{
+  "id": "G",
+  "name": "Phoneme-first invention",
+  "target": 10000,
+  "strategy": "generic_phoneme_first",
+  "source_files": [],
+  "candidate_types": [
+    "invented"
+  ],
+  "forbidden_literal_terms": [],
+  "seed_offset": 87054,
+  "version": "1.1.0-generic-standard",
+  "semantic_access": "generic_neutral",
+  "quality_saturation": {
+    "allow": true,
+    "min_rows": 1,
+    "reason": "phoneme_first_supply_exhausted_within_frozen_attempt_budget_without_relaxing_realization_safety_or_admission"
+  }
+}

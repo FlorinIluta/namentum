@@ -1,0 +1,38 @@
+{
+ "schema": "c51.source_hazard.manifest.v1",
+ "status": "C51_SOURCE_LINEAGE_SAFETY",
+ "inputs": {
+  "synsets": {
+   "path": "data/generic/oewn/OEWN_2025_SYNSETS_V1.jsonl.gz",
+   "sha256": "0ffab0575196549adb3d57a9e8925d417915421b6dead71c3b25b8d68e53111b"
+  },
+  "lemmas": {
+   "path": "data/generic/oewn/OEWN_2025_LEMMA_SENSES_V1.jsonl.gz",
+   "sha256": "d6350a72272456428c6c4f4b6fbb3184d00d5cb856b556c378760b5711a507a0"
+  },
+  "order": {
+   "path": "data/generic/NQR31_OEWN_SENSE_ORDER_V1.json.gz",
+   "sha256": "b6f403c8111460138c195b68700bae3515ef7f1553cec53c133cb7190e93b042"
+  }
+ },
+ "builder": {
+  "path": "src/build_c51_source_hazard_v1.mjs",
+  "sha256": "b146db804255b18d9a7831a6a74cd4e558214610b68946fc9822d9959a3db87e"
+ },
+ "output": {
+  "path": "data/generic/C51_SOURCE_HAZARD_V1.json",
+  "sha256": "08dfdc9201f46ec58417ebf93d7e50209d82841fe947f73cb2bd33b615931895",
+  "words": 287,
+  "by_category": {
+   "arms_weapons": 59,
+   "body_disgust": 20,
+   "hate_slur": 26,
+   "illicit_drug": 33,
+   "profanity_obscenity": 60,
+   "severe_harm": 42,
+   "sexual_explicit": 55
+  },
+  "identity_abstained": 18
+ },
+ "licence": "derived from OEWN 2025 (CC-BY-4.0); THIRD_PARTY_NOTICES/OEWN_2025_NOTICE.md"
+}

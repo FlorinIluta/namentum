@@ -1,0 +1,32 @@
+# Starts Namentum and its server for coding agents on Windows, macOS and Linux, makes lists, stops them and deletes the folders.
+# It runs only when someone starts it by hand: Actions > Start test > Run workflow.
+# It installs nothing except Node.js, uses no secrets and can only read this repository.
+name: Start test
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  start:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: The start files, the background program, Quit and the messages
+        run: node namentum/app/test_start_namentum.mjs
+      - name: A real start from a folder with spaces, Quit, deleting the folder, and a new copy replacing an old one
+        if: ${{ !cancelled() }}
+        run: node namentum/app/test_package_start.mjs
+      - name: The server for coding agents, next to the running app, and no process left
+        if: ${{ !cancelled() }}
+        run: node namentum/app/test_mcp.mjs

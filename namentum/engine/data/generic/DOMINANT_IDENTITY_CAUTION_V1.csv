@@ -1,0 +1,38 @@
+term,risk,kind,source,note
+amazon,0.98,dominant_identity,nime_project_neutral_review_v1,major company/product identity
+anthropic,0.96,dominant_identity,nime_project_neutral_review_v1,major AI company identity
+apple,0.98,dominant_identity,nime_project_neutral_review_v1,major company/product identity
+asana,0.92,dominant_identity,nime_project_neutral_review_v1,software company identity
+claude,0.92,dominant_identity,nime_project_neutral_review_v1,major AI product identity
+cloudflare,0.96,dominant_identity,nime_project_neutral_review_v1,cloud/security company identity
+codex,0.92,dominant_identity,nime_project_neutral_review_v1,software/AI product identity
+copilot,0.94,dominant_identity,nime_project_neutral_review_v1,major software/AI product family
+cursor,0.95,dominant_identity,nime_project_neutral_review_v1,AI code editor identity
+datadog,0.96,dominant_identity,nime_project_neutral_review_v1,software company identity
+docker,0.96,dominant_identity,nime_project_neutral_review_v1,developer infrastructure identity
+figma,0.96,dominant_identity,nime_project_neutral_review_v1,design software identity
+gemini,0.90,dominant_identity,nime_project_neutral_review_v1,major AI product identity
+github,0.98,dominant_identity,nime_project_neutral_review_v1,developer platform identity
+gitlab,0.96,dominant_identity,nime_project_neutral_review_v1,developer platform identity
+google,1.00,dominant_identity,nime_project_neutral_review_v1,major company/product identity
+kubernetes,0.96,dominant_identity,nime_project_neutral_review_v1,software ecosystem identity
+linear,0.90,dominant_identity,nime_project_neutral_review_v1,software product identity
+meta,0.96,dominant_identity,nime_project_neutral_review_v1,major company identity
+microsoft,1.00,dominant_identity,nime_project_neutral_review_v1,major company identity
+mongodb,0.96,dominant_identity,nime_project_neutral_review_v1,database company/product identity
+notion,0.92,dominant_identity,nime_project_neutral_review_v1,software product identity
+openai,0.98,dominant_identity,nime_project_neutral_review_v1,major AI company identity
+oracle,1.00,dominant_identity,nime_project_neutral_review_v1,major company/product identity
+palantir,0.98,dominant_identity,nime_project_neutral_review_v1,software company identity
+postgres,0.86,dominant_identity,nime_project_neutral_review_v1,database ecosystem identity
+redis,0.90,dominant_identity,nime_project_neutral_review_v1,database product/company identity
+sentinelone,0.96,dominant_identity,nime_project_neutral_review_v1,security company identity
+slack,0.96,dominant_identity,nime_project_neutral_review_v1,software product identity
+snowflake,0.90,dominant_identity,nime_project_neutral_review_v1,software company identity
+stripe,0.96,dominant_identity,nime_project_neutral_review_v1,payments company identity
+supabase,0.96,dominant_identity,nime_project_neutral_review_v1,developer platform identity
+terraform,0.94,dominant_identity,nime_project_neutral_review_v1,software product identity
+twilio,0.96,dominant_identity,nime_project_neutral_review_v1,communications company identity
+vercel,0.96,dominant_identity,nime_project_neutral_review_v1,developer platform identity
+windsurf,0.92,dominant_identity,nime_project_neutral_review_v1,AI coding product identity
+xerox,0.99,dominant_identity,nime_project_neutral_review_v1,dominant brand identity that also appears lexically

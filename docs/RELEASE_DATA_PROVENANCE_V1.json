@@ -1,0 +1,414 @@
+{
+ "schema": "namentum.release_data_provenance.v1",
+ "status": "PUBLIC PACKAGE PROVENANCE (NAMENTUM_C6L_PUBLIC_PACKAGE_V3; generated from the development repository's rules, filtered to the sources and rules of the files this package ships). Draft for owner and counsel review. Not legal advice. Namentum's own material: AGPL-3.0-only (NOTICE.md); third-party data: the licences listed below; released under AGPL-3.0-only (NOTICE.md).",
+ "how_to_use": "Every data file of this package matches exactly one rule (first match wins); docs/RELEASE_DATA_LEDGER.md applies them file by file, with each file's SHA-256 and every hash a shipped manifest records compared with the shipped bytes.",
+ "sources": {
+  "oewn_2025": {
+   "provider": "Open English WordNet team",
+   "version": "OEWN 2025 (english-wordnet-2025.xml.gz)",
+   "upstream": "https://github.com/globalwordnet/english-wordnet",
+   "download": "https://en-word.net/downloads/english-wordnet-2025.xml.gz",
+   "raw_sha256": "9ca6d1dcb75f822fdd66617f7d9da48142ace38dd544d6ad5e2feca1674ad3fe",
+   "licence": "CC-BY-4.0, with the WordNet licence notice OEWN carries (docs/licences/OEWN_WNDB_License.txt)",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Open English WordNet, Copyright (c) 2019-present, The Open English WordNet Team (https://github.com/globalwordnet/english-wordnet), licensed CC BY 4.0, based on Princeton WordNet 3.1. Modified by Namentum (filtered and transformed projections).",
+   "notice_files": [
+    "namentum/engine/THIRD_PARTY_NOTICES/OEWN_2025_NOTICE.md",
+    "docs/THIRD_PARTY_NOTICES.md",
+    "docs/licences/OEWN_LICENSE.md",
+    "docs/licences/OEWN_WNDB_License.txt"
+   ],
+   "open": [],
+   "verified": [
+    "C6N 2026-11-06: docs/licences/OEWN_LICENSE.md and OEWN_WNDB_License.txt are byte-identical to LICENSE.md and WNDB_License.txt at tag 2025-edition (dc343f2683279ecbb13fab4e2fd778d7b162d287); the shipped release file declares license=\"https://creativecommons.org/licenses/by/4.0\" version=\"2025\" (experimental/c6_integrated_product_2026-11-03/c6n/NOTICE_VERIFICATION_C6N.json)",
+    "C6L 2026-11-06 (licence ledger s2 'raw source bytes or only approved derived runtime indexes'): the raw release file ships. The Advanced engine's generation contract hashes it (namentum/engine/src/lib/standard_generation_runtime_v1.mjs, STANDARD_DATA_FILES_V1; a missing file stops every Advanced run: 'Standard contract missing data'), so leaving it out would be an engine change; CC BY 4.0 permits redistribution, and the raw file is the source from which every OEWN-derived file in the package was built (experimental/c6_integrated_product_2026-11-03/c6l/SOURCE_RIGHTS_C6L.md)"
+   ]
+  },
+  "princeton_wordnet": {
+   "provider": "Princeton University",
+   "version": "WordNet 3.1 (the base of OEWN, per OEWN's own licence and README)",
+   "upstream": "https://wordnet.princeton.edu/",
+   "licence": "WordNet licence (permissive; its copyright notice, statements and disclaimer must appear on all copies, including modifications)",
+   "attribution": "WordNet 3.1 Copyright 2011 by Princeton University. All rights reserved.",
+   "notice_files": [
+    "docs/THIRD_PARTY_NOTICES.md",
+    "docs/licences/OEWN_WNDB_License.txt"
+   ],
+   "open": []
+  },
+  "princeton_wordnet_3_0": {
+   "provider": "Princeton University",
+   "version": "WordNet 3.0 (sense ids and glosses carried by the English sentiment lexicon: 2,918 entries with wordnet_id and a WordNet gloss)",
+   "upstream": "https://wordnet.princeton.edu/",
+   "licence": "WordNet 3.0 licence (permissive; its copyright notice, statements and disclaimer must appear on all copies, including modifications)",
+   "attribution": "WordNet 3.0 Copyright 2006 by Princeton University. All rights reserved.",
+   "notice_files": [
+    "docs/licences/WORDNET_3.0_LICENSE.txt"
+   ],
+   "open": [],
+   "verified": [
+    "C6L 2026-11-06 (after the C6L licensing review): the licence text ships verbatim from pattern/text/en/wordnet/dict/LICENSE.txt of clips/pattern at commit af754685cca3713db0abc4f020f2e94467c19d85, the repository that distributes the sentiment lexicon"
+   ]
+  },
+  "cmudict": {
+   "provider": "Carnegie Mellon University (CMU Pronouncing Dictionary)",
+   "version": "cmusphinx/cmudict commit 74790861f652b15e4ac49015a90074ad62a27690 (cmudict.dict, SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22)",
+   "upstream": "https://github.com/cmusphinx/cmudict",
+   "licence": "BSD-style (text in CMUDICT_DATA_LICENSE.txt)",
+   "attribution": "CMU Pronouncing Dictionary, Carnegie Mellon University",
+   "notice_files": [
+    "namentum/engine/THIRD_PARTY_NOTICES/CMUDICT_DATA_LICENSE.txt",
+    "namentum/engine/THIRD_PARTY_NOTICES/CMUDICT_DATA_README.txt"
+   ],
+   "open": [],
+   "verified": [
+    "C6N 2026-11-06: cmudict.dict, CMUDICT_DATA_LICENSE.txt and CMUDICT_DATA_README.txt are byte-identical to cmudict.dict, LICENSE and README at commit 74790861f652b15e4ac49015a90074ad62a27690 (experimental/c6_integrated_product_2026-11-03/c6n/NOTICE_VERIFICATION_C6N.json)"
+   ]
+  },
+  "scowl_hunspell_legacy": {
+   "provider": "SCOWL (Kevin Atkinson and contributors), as built and packaged by Debian (hunspell-en-us)",
+   "version": "Debian/Ubuntu package hunspell-en-us 1:2020.12.07-2, file usr/share/hunspell/en_US.dic (SHA-256 829a043cf078d1e80e886289a13823454977f442a239a859d2133ea61944aa60; byte-identical, also in -4 and -4build1). Debian built it from SCOWL 2020.12.07 (mk-list --accents=strip en_US 70) with its patches hunspell_size_70, remove_mys, move_sangs_to_insane and deprecate_reprized",
+   "upstream": "https://github.com/en-wl/wordlist (SCOWL); Debian source package scowl 2020.12.07-2 (archive.ubuntu.com/ubuntu/pool/main/s/scowl/)",
+   "licence": "the SCOWL collective-work notice as Debian ships it with this package (SCOWL permission notice, Ispell BSD-style licence, WordNet 1.6 notice, UKACD terms); permissive",
+   "attribution": "SCOWL / English Speller Database contributors",
+   "notice_files": [
+    "namentum/engine/THIRD_PARTY_NOTICES/SCOWL_HUNSPELL_EN_US_COPYRIGHT.txt",
+    "docs/licences/SCOWL_Copyright_en-wl-wordlist_rel-2026.02.25.txt"
+   ],
+   "open": [],
+   "verified": [
+    "C6L 2026-11-06: identified and pinned. The file is byte-identical to usr/share/hunspell/en_US.dic of hunspell-en-us 1:2020.12.07-2, and the shipped notice SCOWL_HUNSPELL_EN_US_COPYRIGHT.txt is byte-identical to that package's /usr/share/doc/hunspell-en-us/copyright. The three words SCOWL 2020.12.07 has and this file lacks (mys, sangs, reprized) are Debian's documented patches; C6N's '33 extra words' were affix-compression differences (expanded word sets: 0 extra). Namentum has not modified the file. Evidence: experimental/c6_integrated_product_2026-11-03/c6l/SCOWL_IDENTIFICATION_C6L.json; archived Debian copyright, rules and patches: c6l/licence_evidence/scowl_debian/"
+   ]
+  },
+  "en_sentiment_pddl": {
+   "provider": "Tom De Smedt, Walter Daelemans (English sentiment lexicon)",
+   "version": "EN_SENTIMENT_V1_3_PDDL.xml (SHA-256 0ca603db55570bab9b2865716a3696ede01e3da02b570c47628a9dbcc3b37d1e), byte-identical to pattern/text/en/en-sentiment.xml of github.com/clips/pattern at commit af754685cca3713db0abc4f020f2e94467c19d85 (master)",
+   "licence": "ODC-PDDL-1.0, declared by the file itself (<sentiment ... license=\"PDDL\">); the Pattern repository that distributes it licenses its software under BSD-3-Clause, whose notice also ships so that either reading is met; it also carries Princeton WordNet 3.0 sense ids and glosses, listed as the source princeton_wordnet_3_0",
+   "licence_url": "https://opendatacommons.org/licenses/pddl/1-0/",
+   "attribution": "English sentiment lexicon by Tom De Smedt and Walter Daelemans, PDDL 1.0",
+   "notice_files": [
+    "namentum/engine/THIRD_PARTY_NOTICES/EN_SENTIMENT_PDDL_NOTICE.md",
+    "docs/licences/ODC_PDDL_1.0.txt",
+    "docs/licences/PATTERN_LICENSE.txt"
+   ],
+   "open": [],
+   "upstream": "https://github.com/clips/pattern",
+   "verified": [
+    "C6L 2026-11-06: byte-identical to clips/pattern af754685 pattern/text/en/en-sentiment.xml (master and development branches); PDDL text archived from the Open Data Commons website source (okfn/opendatacommons.org c9902b1d content/licenses/pddl/pddl-10.txt), Pattern's LICENSE.txt archived at af754685 (c6l/licence_evidence/)"
+   ]
+  },
+  "census_2020_names": {
+   "provider": "U.S. Census Bureau",
+   "version": "2020 Census names data (Names2020_FirstNames_Sex.xlsx, Names2020_LastNames_RaceHispanic.xlsx)",
+   "download": "https://www2.census.gov/topics/genealogy/2020surnames/",
+   "raw_sha256": "b763374b9b0ea4a9496f8563721312e8572e5a45136d34244db9ffba666c3326 / 2e773c7edd934bb340b09be46e5d991b74a65cd63f547c94f80b6e233db462b3",
+   "licence": "U.S. federal statistical data; public-domain basis under 17 U.S.C. 105 'per current plan' (P2_INTELLIGENCE_MANIFEST_V1.json, review status RELEASE_AUDIT_PENDING); the release rights/notice audit 'remains a separate release gate' (the asset's manifest)",
+   "attribution": "Source: U.S. Census Bureau, 2020 Census names data. Namentum keeps aggregate name strings only (no race or ethnicity fields).",
+   "notice_files": [
+    "docs/THIRD_PARTY_NOTICES.md"
+   ],
+   "open": [
+    "Counsel: confirm the Census notice wording and the position outside the United States (17 U.S.C. 105 is a US rule)."
+   ]
+  },
+  "google_books_ngrams_2020": {
+   "provider": "Google Books Ngram Viewer",
+   "version": "English Fiction 1-grams, release 20200217, file 1-00000-of-00001.gz (match counts 1980-2019)",
+   "upstream": "https://storage.googleapis.com/books/ngrams/books/20200217/eng-fiction/1-00000-of-00001.gz",
+   "upstream_md5_base64": "1Li3sGVDEzWdo+7wDEiq/Q==",
+   "licence": "CC BY 3.0 Unported",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "attribution": "Google Books Ngram Viewer (https://books.google.com/ngrams), licensed CC BY 3.0. Modified by Namentum: summed over years, restricted to Namentum's word bank, converted to Zipf values and part-of-speech percentages.",
+   "notice_files": [
+    "docs/licences/GOOGLE_BOOKS_NGRAMS_NOTICE.md"
+   ],
+   "open": [],
+   "verified": [
+    "C7 2026-12-23: the downloaded file's MD5 equals the MD5 the storage host publishes; the licence was read on the dataset's own export page"
+   ]
+  },
+  "namentum_project": {
+   "provider": "Namentum project (the owner)",
+   "licence": "AGPL-3.0-only (chosen by the rights holder for Namentum's own material; released by the rights holder)",
+   "attribution": "",
+   "notice_files": [
+    "LICENSE",
+    "NOTICE.md"
+   ],
+   "open": [
+    "Owner: the copyright holder's legal name for NOTICE.md. Counsel: authorship and copyrightability of AI-assisted code and data."
+   ]
+  },
+  "namentum_project_ai_assisted": {
+   "provider": "Namentum project, records drafted with AI assistance (NQR-1)",
+   "licence": "AGPL-3.0-only (chosen by the rights holder), subject to the owner's and counsel's confirmation of ownership of these AI-assisted records before publication",
+   "attribution": "",
+   "notice_files": [
+    "LICENSE",
+    "NOTICE.md"
+   ],
+   "open": [
+    "Owner and counsel: confirm ownership of these AI-assisted records before publication."
+   ]
+  }
+ },
+ "classes": {
+  "upstream_raw": "third-party bytes as published upstream",
+  "derived": "transformed from the listed sources by a recorded build (its manifest names inputs, transform and output hash)",
+  "project": "authored or generated by the Namentum project"
+ },
+ "rules": [
+  {
+   "pattern": "^namentum/engine/data/open/oewn/english-wordnet-2025\\.xml\\.gz$",
+   "asset": "OEWN 2025 release (raw)",
+   "class": "upstream_raw",
+   "sources": [
+    "oewn_2025",
+    "princeton_wordnet"
+   ],
+   "transform": "none (upstream bytes; SHA-256 equals the recorded upstream hash)"
+  },
+  {
+   "pattern": "^namentum/engine/data/generic/oewn/OEWN_2025_[A-Z_]+_V[0-9]+\\.(jsonl\\.gz|manifest\\.json)$",
+   "asset": "OEWN 2025 projections (synsets, lemma senses, relations, runtime, interpretation lemmas, material witnesses, graph)",
+   "class": "derived",
+   "sources": [
+    "oewn_2025",
+    "princeton_wordnet"
+   ],
+   "transform": "R34/R35 OEWN projections; see the OEWN_2025_GRAPH_V*.manifest.json build records"
+  },
+  {
+   "pattern": "^namentum/engine/data/generic/(GENERIC_LEXICAL_BANK_V1|NQR2_OEWN_TYPED_RELATIONS_V1|NQR31_OEWN_SENSE_ORDER_V1)\\.(csv|json\\.gz|manifest\\.json)$",
+   "asset": "OEWN-derived lexical bank, typed relations, sense order",
+   "class": "derived",
+   "sources": [
+    "oewn_2025",
+    "princeton_wordnet"
+   ],
+   "transform": "recorded in each asset's .manifest.json (inputs, builder, output hash)"
+  },
+  {
+   "pattern": "^namentum/engine/data/generic/C4_VOCABULARY_V1\\.(json\\.gz|manifest\\.json)$",
+   "asset": "C4 concept-field vocabulary",
+   "class": "derived",
+   "sources": [
+    "oewn_2025",
+    "princeton_wordnet",
+    "cmudict",
+    "scowl_hunspell_legacy",
+    "en_sentiment_pddl",
+    "princeton_wordnet_3_0"
+   ],
+   "transform": "C4 build from OEWN synsets/lemma senses, the sense order, the lexical bank and the sentiment lexicon (C4_VOCABULARY_V1.manifest.json inputs; experimental/c4_creative_engine_2026-10-24/patch/c4_assets.mjs)"
+  },
+  {
+   "pattern": "^namentum/engine/data/generic/C51_SOURCE_HAZARD_V1\\.(json|manifest\\.json)$",
+   "asset": "C5.1 source-lineage hazard table (287 words)",
+   "class": "derived",
+   "sources": [
+    "oewn_2025",
+    "princeton_wordnet",
+    "namentum_project"
+   ],
+   "transform": "src/build_c51_source_hazard_v1.mjs over OEWN and Namentum's term policy (C51_SOURCE_HAZARD_V1.manifest.json)"
+  },
+  {
+   "pattern": "^namentum/engine/data/generic/C6N_SOUND_DONOR_HAZARD_V1\\.(json|manifest\\.json)$",
+   "asset": "C6N sound-donor hazard table (1,873 words)",
+   "class": "derived",
+   "sources": [
+    "oewn_2025",
+    "princeton_wordnet",
+    "namentum_project"
+   ],
+   "transform": "src/build_c6n_sound_donor_hazard_v1.mjs over OEWN usage labels, definitions and hypernyms, with Namentum's rule set (C6N_SOUND_DONOR_HAZARD_V1.manifest.json)"
+  },
+  {
+   "pattern": "^namentum/engine/data/intelligence/derived/(OEWN_NEUTRAL_EVIDENCE_V1\\.(jsonl|manifest\\.json)|OEWN_NEUTRAL_SOURCE_PROVENANCE_V1\\.json|P2_OEWN_COMPACT_V1\\.jsonl)$",
+   "asset": "OEWN neutral evidence and compact P2 projection",
+   "class": "derived",
+   "sources": [
+    "oewn_2025",
+    "princeton_wordnet"
+   ],
+   "transform": "recorded in OEWN_NEUTRAL_EVIDENCE_V1.manifest.json and P2_INTELLIGENCE_MANIFEST_V1.json"
+  },
+  {
+   "pattern": "^namentum/engine/data/corpora/cmudict\\.dict$",
+   "asset": "CMU Pronouncing Dictionary (working copy)",
+   "class": "upstream_raw",
+   "sources": [
+    "cmudict"
+   ],
+   "transform": "none"
+  },
+  {
+   "pattern": "^namentum/engine/data/corpora/scowl_en_US_hunspell\\.dic$",
+   "asset": "SCOWL / Hunspell en_US dictionary (legacy working copy)",
+   "class": "upstream_raw",
+   "sources": [
+    "scowl_hunspell_legacy"
+   ],
+   "transform": "none"
+  },
+  {
+   "pattern": "^namentum/engine/data/open/EN_SENTIMENT_V1_3_PDDL\\.xml$",
+   "asset": "English sentiment lexicon (raw)",
+   "class": "upstream_raw",
+   "sources": [
+    "en_sentiment_pddl",
+    "princeton_wordnet_3_0"
+   ],
+   "transform": "none"
+  },
+  {
+   "pattern": "^namentum/engine/data/generic/GENERIC_SENTIMENT_CAUTION_V1\\.(csv|manifest\\.json)$",
+   "asset": "Sentiment caution table (422 rows)",
+   "class": "derived",
+   "sources": [
+    "en_sentiment_pddl",
+    "princeton_wordnet_3_0"
+   ],
+   "transform": "negative-polarity filter (GENERIC_SENTIMENT_CAUTION_V1.manifest.json)"
+  },
+  {
+   "pattern": "^namentum/engine/data/(generic/STANDARD_CENSUS_2020_NAME_WARNINGS_V1\\.(csv|manifest\\.json)|intelligence/derived/P2_NAME_WARNINGS_V1\\.csv)$",
+   "asset": "Person-name warning table (Census 2020 names, aggregate)",
+   "class": "derived",
+   "sources": [
+    "census_2020_names"
+   ],
+   "transform": "aggregate name strings and counts only; race and ethnicity columns not imported (STANDARD_CENSUS_2020_NAME_WARNINGS_V1.manifest.json, P2_INTELLIGENCE_MANIFEST_V1.json)"
+  },
+  {
+   "pattern": "^namentum/engine/data/generic/(BRAND_[A-Z_]+_V[0-9]+(\\.manifest\\.json|\\.csv)|DOMINANT_IDENTITY_CAUTION_V1\\.csv|FUNCTION_BRIDGES_V1\\.json|R35_ALIGNMENT_MAPPING_V1\\.json)$",
+   "asset": "Project safety, caution, function-bridge and alignment tables",
+   "class": "project",
+   "sources": [
+    "namentum_project"
+   ],
+   "transform": "project-authored (R31–R35); the licence ledger (§2) calls the R35 alignment mapping \"project-authored ... policy/transform logic\" that \"must not be misrepresented as upstream CMU data\""
+  },
+  {
+   "pattern": "^namentum/engine/data/generic/OWNED_NAMING_ASSOCIATIONS_NQR1_V1\\.json$",
+   "asset": "Owned naming associations (12 functional records, NQR-1)",
+   "class": "project",
+   "sources": [
+    "namentum_project_ai_assisted"
+   ],
+   "transform": "project-authored with AI assistance"
+  },
+  {
+   "pattern": "^namentum/engine/data/intelligence/seed/[A-Z0-9_]+\\.csv$",
+   "asset": "Project-curated seed tables (safety core, category traps, entities, exceptions)",
+   "class": "project",
+   "sources": [
+    "namentum_project"
+   ],
+   "transform": "project-curated (rows carry source=project_curated_v1 or equivalent)"
+  },
+  {
+   "pattern": "^namentum/engine/data/source_lexicons/[A-Za-z0-9_]+\\.(csv|md)$",
+   "asset": "Curated island source lexicons",
+   "class": "project",
+   "sources": [
+    "namentum_project"
+   ],
+   "transform": "project-curated lexical fact lists (source_lexicons/CURATED_LEXICON_PROVENANCE.md)"
+  },
+  {
+   "pattern": "^namentum/studio/naming/SOUND_LEXICON_C6E_V1\\.json$",
+   "asset": "C6E sound lexicon (10,427 phoneme-first coinages)",
+   "class": "derived",
+   "sources": [
+    "namentum_project",
+    "cmudict"
+   ],
+   "transform": "experimental/c6_integrated_product_2026-11-03/tools/build_c6e_sound_lexicon.mjs through C5.7's frozen realizer (build record inside the file)"
+  },
+  {
+   "pattern": "^namentum/studio/naming/C7_IDEA_MAP_V1\\.json$",
+   "asset": "C7 idea map (654 ideas, naming words and a general appeal grade)",
+   "class": "project",
+   "sources": [
+    "namentum_project_ai_assisted"
+   ],
+   "transform": "project-authored with AI assistance, no human review (experimental/c7_name_quality_2026-12-23/data/*.txt); filtered through Namentum's bank and safety checks by tools/build_c7_data.mjs; holds no name from the owner's reviews"
+  },
+  {
+   "pattern": "^namentum/studio/naming/C8_IDEA_MAP_V1\\.json$",
+   "asset": "C8 idea map (627 meanings, naming words, phrases, melted names, clue words and roots)",
+   "class": "project",
+   "sources": [
+    "namentum_project_ai_assisted",
+    "oewn_2025",
+    "princeton_wordnet"
+   ],
+   "transform": "project-authored with AI assistance, no human review (experimental/c8_name_quality_2026-12-24/data; the main source files and their SHA-256 are listed inside the map); the words and expressions of data/curate were chosen from OEWN's word list; filtered through Namentum's bank and safety checks by experimental/c8_name_quality_2026-12-24/tools/build_c8_data.mjs"
+  },
+  {
+   "pattern": "^namentum/studio/naming/C7_WORD_FREQUENCY_V1\\.json\\.gz$",
+   "asset": "C7 word frequency and part of speech (40,798 bank words)",
+   "class": "derived",
+   "sources": [
+    "google_books_ngrams_2020",
+    "oewn_2025",
+    "princeton_wordnet"
+   ],
+   "transform": "experimental/c7_name_quality_2026-12-23/tools/extract_ngram_counts.py and build_c7_data.mjs; the word list is the OEWN-derived bank, the numbers are Google Books counts"
+  },
+  {
+   "pattern": "^namentum/studio/naming/G_ATTRACTORS_V[0-9]+\\.json$",
+   "asset": "Studio island-G attractor tables (V2 includes 1,886 dictionary words in e_attractors)",
+   "class": "derived",
+   "sources": [
+    "namentum_project",
+    "oewn_2025",
+    "princeton_wordnet",
+    "scowl_hunspell_legacy"
+   ],
+   "transform": "sampled from the Studio engine's own output on reference briefs (tools/build_g_attractors.mjs, build_attractors_c6c.mjs, build_attractors_c6d.mjs); the words come from the engine's bundled lexicons"
+  }
+ ],
+ "non_data": [
+  {
+   "pattern": "\\.(mjs|cjs|js|cmd|command|ps1|sh|html|css)$",
+   "kind": "code"
+  },
+  {
+   "pattern": "^\\.github/workflows/start-test\\.yml$",
+   "kind": "code"
+  },
+  {
+   "pattern": "^(\\.claude-plugin/(plugin|marketplace)|gemini-extension)\\.json$",
+   "kind": "code"
+  },
+  {
+   "pattern": "^(namentum/engine/configs/.+\\.json$|namentum/app/config/.+\\.json$|namentum/VERSION\\.json$|namentum/STATIC_MANIFEST_SHA256\\.txt$|namentum/engine/(outputs|state)/\\.gitkeep$)",
+   "kind": "configuration"
+  },
+  {
+   "pattern": "^namentum/engine/THIRD_PARTY_NOTICES/",
+   "kind": "notice"
+  },
+  {
+   "pattern": "^docs/licences/",
+   "kind": "notice"
+  },
+  {
+   "pattern": "^(LICENSE|NOTICE\\.md|REUSE\\.toml)$",
+   "kind": "licence"
+  },
+  {
+   "pattern": "^(README\\.md|AGENT_SETUP\\.md|skills/name-something/SKILL\\.md|LICENSE_PENDING\\.md|RELEASE_STATUS\\.md|CONTRIBUTING\\.md|SECURITY\\.md|INSTALL\\.md|MANIFEST\\.sha256|\\.gitignore|\\.gitattributes|docs/.+|namentum/engine/[A-Z_0-9]+\\.md)$",
+   "kind": "documentation"
+  }
+ ],
+ "excluded_from_release": [
+  {
+   "pattern": "\\.pre_[a-z0-9_]+$",
+   "reason": "developer backup copies of engine modules (for example novelty_qd_v3.mjs.pre_lane34); read by no code; excluded by the C6S package builder"
+  }
+ ]
+}

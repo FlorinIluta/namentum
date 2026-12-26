@@ -1,0 +1,11 @@
+{
+  "name": "namentum",
+  "displayName": "Namentum",
+  "description": "Names for products, apps and packages from two keywords, with the reason behind each name and domain checks. Runs on your computer.",
+  "author": {"name": "Florin Iluta"},
+  "homepage": "https://github.com/floriniluta/namentum",
+  "repository": "https://github.com/floriniluta/namentum",
+  "license": "AGPL-3.0-only",
+  "keywords": ["naming", "names", "brand", "domains", "mcp"],
+  "mcpServers": {"namentum": {"command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/namentum/app/mcp.mjs"]}}
+}

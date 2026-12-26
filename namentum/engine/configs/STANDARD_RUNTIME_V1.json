@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "default_profile": "laptop_safe_2",
+  "profiles": {
+    "laptop_safe_2": {
+      "max_workers": 2,
+      "min_free_memory_mb": 1100,
+      "memory_poll_ms": 1500,
+      "worker_priority": "below_normal",
+      "reuse_completed_islands": true,
+      "allow_saturation_completion": false,
+      "min_saturation_completion_ratio": 1.0,
+      "min_saturation_rows": 20,
+      "adaptive_worker_count": true,
+      "worker_memory_estimate_mb": 650,
+      "controller_memory_reserve_mb": 512
+    },
+    "single_worker_safe": {
+      "max_workers": 1,
+      "min_free_memory_mb": 700,
+      "memory_poll_ms": 1500,
+      "worker_priority": "below_normal",
+      "reuse_completed_islands": true,
+      "allow_saturation_completion": false,
+      "min_saturation_completion_ratio": 1.0,
+      "min_saturation_rows": 20,
+      "adaptive_worker_count": true,
+      "worker_memory_estimate_mb": 650,
+      "controller_memory_reserve_mb": 384
+    },
+    "test": {
+      "max_workers": 2,
+      "min_free_memory_mb": 64,
+      "memory_poll_ms": 50,
+      "worker_priority": "normal",
+      "reuse_completed_islands": true,
+      "allow_saturation_completion": true,
+      "min_saturation_completion_ratio": 0.15,
+      "min_saturation_rows": 5,
+      "adaptive_worker_count": true,
+      "worker_memory_estimate_mb": 650,
+      "controller_memory_reserve_mb": 256
+    }
+  }
+}

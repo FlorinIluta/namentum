@@ -1,0 +1,1644 @@
+{
+ "schema_version": "1.0",
+ "asset_id": "OWNED_NAMING_ASSOCIATIONS_NQR1_V1",
+ "status": "NQR1_RESEARCH_DEFAULT_OFF",
+ "authority": "owned_naming_association_nqr1",
+ "authorship": {
+  "class": "AI_ASSISTED_PROJECT_AUTHORING",
+  "author": "NQR-1 lead model (Claude Code cloud session, 2026-10-20)",
+  "human_review_at_authoring": "none",
+  "is_not": [
+   "user Ideas",
+   "an OEWN relation or lexical fact",
+   "a selected sense",
+   "a production admission",
+   "third-party data"
+  ],
+  "material": "proposal lemmas and sense ids reuse the shipped naming bank (GENERIC_LEXICAL_BANK_V1) and OEWN 2025 senses already in nime/"
+ },
+ "policy": {
+  "max_records": 12,
+  "proposals_per_record": 3,
+  "max_terms_per_brief": 8,
+  "max_active_records": 3,
+  "activation": "resolved reading, or a literal-structure cue+partner with partner lexical evidence, or an authored contiguous phrase cue; never a bare word, adjacency, category word or score",
+  "pairs": "one literal attested brief source + one proposal through the frozen R34 contextual B/H route",
+  "default_enabled": false
+ },
+ "research_amendment": "experimental/nqr1_naming_quality_recovery_2026-10-20/contract/NQR1_MISSION_CONTRACT.md section 6 (R34 2.4-2.5, research only)",
+ "records": [
+  {
+   "authority": "owned_naming_association_nqr1",
+   "revision": 1,
+   "authorship": "AI_ASSISTED_PROJECT_AUTHORING",
+   "activation_sense_ids": [],
+   "phrase_cues": [],
+   "exclusions": {
+    "negation": "record abstains when any of its cue lemmas occurs negated or as an exclusion",
+    "avoid": "record abstains when a cue lemma is Avoided; Avoided proposals and anchors are dropped",
+    "rival_readings": "record abstains when any rival-reading cue token occurs in the brief"
+   },
+   "id": "groom_coat_care",
+   "kind": "functional_rule",
+   "scope": "tending the coat and appearance of an animal (grooming as animal care)",
+   "rationale": "Animal grooming produces a cared-for, smooth, clean coat; the proposals name that visible result and its basic tool.",
+   "cue_lemmas": [
+    "groom",
+    "grooms",
+    "grooming",
+    "groomer",
+    "groomers"
+   ],
+   "allowed_cue_roles": [
+    "activity",
+    "category",
+    "domain",
+    "object",
+    "unknown_content"
+   ],
+   "partner_requirement": {
+    "relations": [
+     "activity_object",
+     "modifier_head",
+     "category_purpose_activity",
+     "category_audience",
+     "terse_compound_adjacent",
+     "for_purpose_pattern"
+    ],
+    "partner_lexfiles_any": [
+     "noun.animal"
+    ]
+   },
+   "rival_readings": [
+    {
+     "reading": "predatory_grooming",
+     "cue_tokens": [
+      "child",
+      "children",
+      "kid",
+      "kids",
+      "minor",
+      "minors",
+      "teen",
+      "teens",
+      "teenager",
+      "teenagers",
+      "victim",
+      "victims",
+      "abuse",
+      "predator",
+      "predators",
+      "online"
+     ]
+    },
+    {
+     "reading": "bridegroom",
+     "cue_tokens": [
+      "bride",
+      "brides",
+      "bridal",
+      "wedding",
+      "weddings",
+      "groomsman",
+      "groomsmen",
+      "marriage"
+     ]
+    },
+    {
+     "reading": "grooming_a_successor",
+     "cue_tokens": [
+      "successor",
+      "candidate",
+      "candidates",
+      "politician",
+      "career",
+      "executive",
+      "leadership"
+     ]
+    }
+   ],
+   "proposals": [
+    {
+     "lemma": "sleek",
+     "sense_id": "oewn-sleek__5.00.00.groomed.00",
+     "gloss": "well-groomed and neatly tailored",
+     "association_type": "care_result_descriptor",
+     "rationale": "A well-groomed animal looks sleek; the word names the result of the service."
+    },
+    {
+     "lemma": "comb",
+     "sense_id": "oewn-comb__1.06.00..",
+     "gloss": "a flat device with narrow pointed teeth on one edge; disentangles or arranges hair",
+     "association_type": "care_tool_image",
+     "rationale": "The comb is the basic, recognisable tool of coat care."
+    },
+    {
+     "lemma": "gleam",
+     "sense_id": "oewn-gleam__1.07.00..",
+     "gloss": "an appearance of reflected light",
+     "association_type": "care_result_quality",
+     "rationale": "A freshly groomed coat gleams; restrained imagery of the outcome."
+    }
+   ],
+   "positive_fixtures": [
+    "Cat grooming parlour for long-haired breeds",
+    "Horse grooming and stable care"
+   ],
+   "negative_fixtures": [
+    "Online grooming awareness talks for parents of teens",
+    "Grooming"
+   ],
+   "source_hash": "96bcb8ddd07abc85e52d4f21522cc575cd650e0dc1e372b33f60b6fde8fc9331"
+  },
+  {
+   "authority": "owned_naming_association_nqr1",
+   "revision": 1,
+   "authorship": "AI_ASSISTED_PROJECT_AUTHORING",
+   "activation_sense_ids": [],
+   "phrase_cues": [],
+   "exclusions": {
+    "negation": "record abstains when any of its cue lemmas occurs negated or as an exclusion",
+    "avoid": "record abstains when a cue lemma is Avoided; Avoided proposals and anchors are dropped",
+    "rival_readings": "record abstains when any rival-reading cue token occurs in the brief"
+   },
+   "id": "heat_transform_food",
+   "kind": "functional_rule",
+   "scope": "transforming food or drink with heat: roasting, baking, brewing",
+   "rationale": "Roasting, baking and brewing are crafts of controlled fire and heat; the proposals are restrained images of that heat source.",
+   "cue_lemmas": [
+    "roast",
+    "roasts",
+    "roasted",
+    "roasting",
+    "roaster",
+    "roasters",
+    "roastery",
+    "bake",
+    "bakes",
+    "baked",
+    "baking",
+    "baker",
+    "bakers",
+    "bakery",
+    "bakehouse",
+    "brew",
+    "brews",
+    "brewed",
+    "brewing",
+    "brewer",
+    "brewers",
+    "brewery"
+   ],
+   "allowed_cue_roles": [
+    "activity",
+    "category",
+    "domain",
+    "object",
+    "unknown_content"
+   ],
+   "partner_requirement": {
+    "relations": [
+     "activity_object",
+     "modifier_head",
+     "category_purpose_activity",
+     "category_audience",
+     "terse_compound_adjacent",
+     "for_purpose_pattern"
+    ],
+    "partner_lexfiles_any": [
+     "noun.food",
+     "noun.plant",
+     "noun.substance"
+    ]
+   },
+   "rival_readings": [
+    {
+     "reading": "comedy_roast",
+     "cue_tokens": [
+      "comedy",
+      "comedian",
+      "comedians",
+      "insult",
+      "insults",
+      "joke",
+      "jokes",
+      "celebrity",
+      "standup"
+     ]
+    },
+    {
+     "reading": "intoxicated_slang",
+     "cue_tokens": [
+      "cannabis",
+      "marijuana",
+      "weed",
+      "stoned"
+     ]
+    },
+    {
+     "reading": "brewing_trouble",
+     "cue_tokens": [
+      "trouble",
+      "storm",
+      "conflict",
+      "crisis"
+     ]
+    }
+   ],
+   "proposals": [
+    {
+     "lemma": "hearth",
+     "sense_id": "oewn-hearth__1.06.01..",
+     "gloss": "an open recess in a wall at the base of a chimney where a fire can be built",
+     "association_type": "heat_source_image",
+     "rationale": "The hearth is the traditional place of baking and roasting fire."
+    },
+    {
+     "lemma": "ember",
+     "sense_id": "oewn-ember__1.17.00..",
+     "gloss": "a hot fragment of wood or coal that is left from a fire and is glowing or smoldering",
+     "association_type": "heat_source_image",
+     "rationale": "Glowing embers are the slow, even heat of roasting and baking."
+    },
+    {
+     "lemma": "blaze",
+     "sense_id": "oewn-blaze__1.22.00..",
+     "gloss": "a strong flame that burns brightly",
+     "association_type": "heat_process_image",
+     "rationale": "A bright flame is the energetic image of heat craft."
+    }
+   ],
+   "positive_fixtures": [
+    "Nut roasting for snack shops",
+    "Rye bread bakery in the old mill"
+   ],
+   "negative_fixtures": [
+    "Celebrity roast comedy night",
+    "Bakery"
+   ],
+   "source_hash": "0be87206d1ac87ae44979f3829a0e8f2530e73e330faafee22d99b4c64bcb008"
+  },
+  {
+   "authority": "owned_naming_association_nqr1",
+   "revision": 1,
+   "authorship": "AI_ASSISTED_PROJECT_AUTHORING",
+   "activation_sense_ids": [],
+   "phrase_cues": [],
+   "exclusions": {
+    "negation": "record abstains when any of its cue lemmas occurs negated or as an exclusion",
+    "avoid": "record abstains when a cue lemma is Avoided; Avoided proposals and anchors are dropped",
+    "rival_readings": "record abstains when any rival-reading cue token occurs in the brief"
+   },
+   "id": "teach_instruct",
+   "kind": "functional_rule",
+   "scope": "teaching a skill or subject: lessons, classes, courses, tutoring, coaching, schools",
+   "rationale": "Instruction lights the way and builds skill; the proposals name guidance, mastery and the kindling of interest.",
+   "cue_lemmas": [
+    "lesson",
+    "lessons",
+    "class",
+    "classes",
+    "course",
+    "courses",
+    "tutor",
+    "tutors",
+    "tutoring",
+    "tuition",
+    "coach",
+    "coaches",
+    "coaching",
+    "academy",
+    "academies",
+    "school",
+    "schools",
+    "instructor",
+    "instructors",
+    "instruction",
+    "teach",
+    "teaches",
+    "teaching",
+    "teacher",
+    "teachers"
+   ],
+   "allowed_cue_roles": [
+    "activity",
+    "category",
+    "domain",
+    "object",
+    "unknown_content"
+   ],
+   "partner_requirement": {
+    "relations": [
+     "activity_object",
+     "modifier_head",
+     "category_purpose_activity",
+     "category_audience",
+     "terse_compound_adjacent",
+     "for_purpose_pattern"
+    ],
+    "partner_lexfiles_any": [
+     "noun.act",
+     "noun.cognition",
+     "noun.communication",
+     "noun.artifact",
+     "noun.attribute",
+     "noun.object"
+    ]
+   },
+   "rival_readings": [
+    {
+     "reading": "coach_vehicle",
+     "cue_tokens": [
+      "bus",
+      "buses",
+      "rail",
+      "railway",
+      "charter",
+      "carriage",
+      "seat",
+      "seats",
+      "ticket",
+      "tickets",
+      "trip",
+      "trips",
+      "holiday",
+      "holidays",
+      "hire"
+     ]
+    },
+    {
+     "reading": "class_action",
+     "cue_tokens": [
+      "lawsuit",
+      "lawsuits",
+      "litigation"
+     ]
+    },
+    {
+     "reading": "course_not_instruction",
+     "cue_tokens": [
+      "golf",
+      "meal",
+      "meals",
+      "dinner",
+      "treatment",
+      "collision",
+      "obstacle"
+     ]
+    },
+    {
+     "reading": "school_of_animals",
+     "cue_tokens": [
+      "fish",
+      "whales",
+      "dolphins"
+     ]
+    },
+    {
+     "reading": "religious_reading",
+     "cue_tokens": [
+      "bible",
+      "sermon",
+      "scripture",
+      "church"
+     ]
+    },
+    {
+     "reading": "learned_society",
+     "cue_tokens": [
+      "sciences",
+      "royal",
+      "award",
+      "awards",
+      "oscar",
+      "oscars"
+     ]
+    }
+   ],
+   "proposals": [
+    {
+     "lemma": "lantern",
+     "sense_id": "oewn-lantern__1.06.00..",
+     "gloss": "light in a transparent protective case",
+     "association_type": "guidance_image",
+     "rationale": "A teacher shows the way; a lantern is restrained imagery of guidance."
+    },
+    {
+     "lemma": "mastery",
+     "sense_id": "oewn-mastery__1.09.00..",
+     "gloss": "great skillfulness and knowledge of some subject or activity",
+     "association_type": "instruction_outcome",
+     "rationale": "Mastery is the outcome instruction aims at."
+    },
+    {
+     "lemma": "kindle",
+     "sense_id": "oewn-kindle__2.37.00..",
+     "gloss": "call forth (emotions, feelings, and responses)",
+     "association_type": "instruction_effect",
+     "rationale": "Good teaching kindles interest and response."
+    }
+   ],
+   "positive_fixtures": [
+    "Saxophone lessons for retirees",
+    "Driving school for nervous learners"
+   ],
+   "negative_fixtures": [
+    "Coach hire for school trips",
+    "Bible lessons for adults"
+   ],
+   "source_hash": "2a93b9bde0c2dc3893c9a5891aa80d9cf05fac80aa813da88c29ebfd174f3327"
+  },
+  {
+   "authority": "owned_naming_association_nqr1",
+   "revision": 1,
+   "authorship": "AI_ASSISTED_PROJECT_AUTHORING",
+   "activation_sense_ids": [],
+   "phrase_cues": [],
+   "exclusions": {
+    "negation": "record abstains when any of its cue lemmas occurs negated or as an exclusion",
+    "avoid": "record abstains when a cue lemma is Avoided; Avoided proposals and anchors are dropped",
+    "rival_readings": "record abstains when any rival-reading cue token occurs in the brief"
+   },
+   "id": "make_by_hand",
+   "kind": "functional_rule",
+   "scope": "making objects by hand: workshops, crafts and their practice",
+   "rationale": "Hand making is skilled shaping of material; the proposals name the skill, a hand tool and the act of shaping.",
+   "cue_lemmas": [
+    "workshop",
+    "workshops",
+    "atelier",
+    "handmade",
+    "handcrafted",
+    "maker",
+    "makers",
+    "making",
+    "pottery",
+    "potter",
+    "potters",
+    "ceramic",
+    "ceramics",
+    "woodworking",
+    "woodwork",
+    "joinery",
+    "carpentry",
+    "carpenter",
+    "weaving",
+    "weaver",
+    "knitting",
+    "sewing",
+    "leatherwork",
+    "blacksmith",
+    "smithy",
+    "glassblowing"
+   ],
+   "allowed_cue_roles": [
+    "activity",
+    "category",
+    "domain",
+    "object",
+    "unknown_content"
+   ],
+   "partner_requirement": {
+    "relations": [
+     "activity_object",
+     "modifier_head",
+     "category_purpose_activity",
+     "category_audience",
+     "terse_compound_adjacent",
+     "for_purpose_pattern"
+    ],
+    "partner_lexfiles_any": [
+     "noun.artifact",
+     "noun.substance",
+     "noun.act",
+     "noun.object",
+     "noun.plant"
+    ]
+   },
+   "rival_readings": [
+    {
+     "reading": "seminar_workshop",
+     "cue_tokens": [
+      "seminar",
+      "seminars",
+      "conference",
+      "conferences",
+      "webinar",
+      "webinars",
+      "leadership",
+      "team",
+      "teams",
+      "training",
+      "speaker",
+      "speakers",
+      "participants",
+      "attendees",
+      "managers"
+     ]
+    },
+    {
+     "reading": "making_money_or_decisions",
+     "cue_tokens": [
+      "money",
+      "decision",
+      "decisions",
+      "profit",
+      "profits",
+      "trouble",
+      "mischief"
+     ]
+    },
+    {
+     "reading": "appliance_maker",
+     "cue_tokens": [
+      "machine",
+      "machines",
+      "appliance",
+      "appliances"
+     ]
+    },
+    {
+     "reading": "fictional_potter",
+     "cue_tokens": [
+      "harry",
+      "wizard",
+      "wizards"
+     ]
+    }
+   ],
+   "proposals": [
+    {
+     "lemma": "craft",
+     "sense_id": "oewn-craft__1.09.01..",
+     "gloss": "skill in an occupation or trade",
+     "association_type": "making_skill",
+     "rationale": "Craft is the skill that hand making practises."
+    },
+    {
+     "lemma": "chisel",
+     "sense_id": "oewn-chisel__1.06.00..",
+     "gloss": "an edge tool with a flat steel blade with a cutting edge",
+     "association_type": "making_tool_image",
+     "rationale": "A chisel is the emblematic hand tool of shaping material."
+    },
+    {
+     "lemma": "forge",
+     "sense_id": "oewn-forge__2.36.03..",
+     "gloss": "make something, usually for a specific function",
+     "association_type": "making_act",
+     "rationale": "To forge is to make a thing for its purpose, the act of the workshop."
+    }
+   ],
+   "positive_fixtures": [
+    "Glassblowing workshop by the harbour",
+    "Handmade candle making"
+   ],
+   "negative_fixtures": [
+    "Leadership workshop for managers",
+    "Money making tips"
+   ],
+   "source_hash": "2ad7a3fcd62b20d302470be90302fbdeb6237739cc9e4bf5d22388c7b7625399"
+  },
+  {
+   "authority": "owned_naming_association_nqr1",
+   "revision": 1,
+   "authorship": "AI_ASSISTED_PROJECT_AUTHORING",
+   "activation_sense_ids": [],
+   "phrase_cues": [],
+   "exclusions": {
+    "negation": "record abstains when any of its cue lemmas occurs negated or as an exclusion",
+    "avoid": "record abstains when a cue lemma is Avoided; Avoided proposals and anchors are dropped",
+    "rival_readings": "record abstains when any rival-reading cue token occurs in the brief"
+   },
+   "id": "make_music",
+   "kind": "functional_rule",
+   "scope": "making or performing music: instruments, singing, songs",
+   "rationale": "Music making is built from harmony, phrasing and pace; the proposals are the musical elements players work with.",
+   "cue_lemmas": [
+    "music",
+    "musical",
+    "musician",
+    "musicians",
+    "piano",
+    "pianist",
+    "guitar",
+    "guitarist",
+    "violin",
+    "violinist",
+    "cello",
+    "viola",
+    "ukulele",
+    "saxophone",
+    "flute",
+    "drum",
+    "drums",
+    "drummer",
+    "drumming",
+    "singing",
+    "singer",
+    "vocal",
+    "vocals",
+    "choir",
+    "jazz",
+    "song",
+    "songs",
+    "songwriting",
+    "orchestra"
+   ],
+   "allowed_cue_roles": [
+    "activity",
+    "category",
+    "domain",
+    "object",
+    "unknown_content"
+   ],
+   "partner_requirement": {
+    "relations": [
+     "activity_object",
+     "modifier_head",
+     "category_purpose_activity",
+     "category_audience",
+     "terse_compound_adjacent",
+     "for_purpose_pattern"
+    ],
+    "partner_lexfiles_any": [
+     "noun.act",
+     "noun.communication",
+     "noun.artifact",
+     "noun.group",
+     "noun.person",
+     "noun.cognition"
+    ]
+   },
+   "rival_readings": [
+    {
+     "reading": "moving_the_object",
+     "cue_tokens": [
+      "movers",
+      "mover",
+      "moving",
+      "removals",
+      "storage"
+     ]
+    },
+    {
+     "reading": "drum_container_or_part",
+     "cue_tokens": [
+      "oil",
+      "brake",
+      "brakes",
+      "barrel",
+      "barrels",
+      "recycling"
+     ]
+    },
+    {
+     "reading": "birdsong",
+     "cue_tokens": [
+      "bird",
+      "birds",
+      "birdwatching"
+     ]
+    }
+   ],
+   "proposals": [
+    {
+     "lemma": "chord",
+     "sense_id": "oewn-chord__1.10.00..",
+     "gloss": "a combination of three or more notes that blend harmoniously when sounded together",
+     "association_type": "music_element",
+     "rationale": "Chords are the harmonic building blocks of playing."
+    },
+    {
+     "lemma": "cadence",
+     "sense_id": "oewn-cadence__1.10.00..",
+     "gloss": "the close of a musical section",
+     "association_type": "music_element",
+     "rationale": "A cadence is the phrasing that gives music its shape."
+    },
+    {
+     "lemma": "tempo",
+     "sense_id": "oewn-tempo__1.28.01..",
+     "gloss": "(music) the speed at which a composition is to be played",
+     "association_type": "music_element",
+     "rationale": "Tempo is the pulse every player keeps."
+    }
+   ],
+   "positive_fixtures": [
+    "Cello coaching for orchestra auditions",
+    "Choir singing for office teams"
+   ],
+   "negative_fixtures": [
+    "Piano movers and storage",
+    "Oil drum recycling"
+   ],
+   "source_hash": "ef0738d1fd393c0f8fecb258eaa8fc12b3a07139aa8f56a820b66bb55d35c37e"
+  },
+  {
+   "authority": "owned_naming_association_nqr1",
+   "revision": 1,
+   "authorship": "AI_ASSISTED_PROJECT_AUTHORING",
+   "activation_sense_ids": [],
+   "phrase_cues": [],
+   "exclusions": {
+    "negation": "record abstains when any of its cue lemmas occurs negated or as an exclusion",
+    "avoid": "record abstains when a cue lemma is Avoided; Avoided proposals and anchors are dropped",
+    "rival_readings": "record abstains when any rival-reading cue token occurs in the brief"
+   },
+   "id": "strategy_game",
+   "kind": "functional_rule",
+   "scope": "playing board and puzzle games of strategy and skill",
+   "rationale": "Strategy games are won by planned moves; the proposals name a move, a plan and a classic game piece.",
+   "cue_lemmas": [
+    "chess",
+    "checkers",
+    "draughts",
+    "backgammon",
+    "puzzle",
+    "puzzles",
+    "boardgame",
+    "boardgames"
+   ],
+   "allowed_cue_roles": [
+    "activity",
+    "category",
+    "domain",
+    "object",
+    "unknown_content"
+   ],
+   "partner_requirement": {
+    "relations": [
+     "activity_object",
+     "modifier_head",
+     "category_purpose_activity",
+     "category_audience",
+     "terse_compound_adjacent",
+     "for_purpose_pattern"
+    ],
+    "partner_lexfiles_any": [
+     "noun.artifact",
+     "noun.group",
+     "noun.act",
+     "noun.location",
+     "noun.communication",
+     "noun.person"
+    ]
+   },
+   "rival_readings": [
+    {
+     "reading": "chess_pie",
+     "cue_tokens": [
+      "pie",
+      "pies",
+      "dessert",
+      "desserts",
+      "custard"
+     ]
+    },
+    {
+     "reading": "checkout_checkers",
+     "cue_tokens": [
+      "cashier",
+      "cashiers",
+      "grocery",
+      "supermarket",
+      "checkout"
+     ]
+    },
+    {
+     "reading": "puzzle_as_mystery",
+     "cue_tokens": [
+      "crime",
+      "murder",
+      "detective"
+     ]
+    }
+   ],
+   "proposals": [
+    {
+     "lemma": "gambit",
+     "sense_id": "oewn-gambit__1.04.01..",
+     "gloss": "a maneuver in a game or conversation",
+     "association_type": "strategy_move",
+     "rationale": "A gambit is the planned move at the heart of strategy play."
+    },
+    {
+     "lemma": "tactic",
+     "sense_id": "oewn-tactic__1.09.00..",
+     "gloss": "a plan for attaining a particular goal",
+     "association_type": "strategy_plan",
+     "rationale": "Tactics are what players study and practise."
+    },
+    {
+     "lemma": "rook",
+     "sense_id": "oewn-rook__1.06.00..",
+     "gloss": "(chess) the piece that can move any number of unoccupied squares in a direction parallel to the sides of the chessboard",
+     "association_type": "game_piece_image",
+     "rationale": "The rook is a classic, recognisable board-game piece."
+    }
+   ],
+   "positive_fixtures": [
+    "Backgammon club in a pub",
+    "Jigsaw puzzle subscription box"
+   ],
+   "negative_fixtures": [
+    "Chess pie bakery",
+    "Grocery checkers training"
+   ],
+   "source_hash": "62ad03aa3eec3511acdd3afef1542fb25e0a32c03ad1728e5353ad22789c95c2"
+  },
+  {
+   "authority": "owned_naming_association_nqr1",
+   "revision": 1,
+   "authorship": "AI_ASSISTED_PROJECT_AUTHORING",
+   "activation_sense_ids": [],
+   "phrase_cues": [],
+   "exclusions": {
+    "negation": "record abstains when any of its cue lemmas occurs negated or as an exclusion",
+    "avoid": "record abstains when a cue lemma is Avoided; Avoided proposals and anchors are dropped",
+    "rival_readings": "record abstains when any rival-reading cue token occurs in the brief"
+   },
+   "id": "grow_cultivate",
+   "kind": "functional_rule",
+   "scope": "growing and cultivating plants: gardens, farms, nurseries, growers",
+   "rationale": "Cultivation is tending ground until it flowers; the proposals name the furrow, the field and the bloom.",
+   "cue_lemmas": [
+    "garden",
+    "gardens",
+    "gardening",
+    "gardener",
+    "gardeners",
+    "grow",
+    "grows",
+    "growing",
+    "grower",
+    "growers",
+    "farm",
+    "farms",
+    "farming",
+    "farmer",
+    "farmers",
+    "nursery",
+    "orchard",
+    "orchards",
+    "vineyard",
+    "greenhouse",
+    "florist",
+    "horticulture",
+    "allotment",
+    "cultivate",
+    "cultivation"
+   ],
+   "allowed_cue_roles": [
+    "activity",
+    "category",
+    "domain",
+    "object",
+    "unknown_content"
+   ],
+   "partner_requirement": {
+    "relations": [
+     "activity_object",
+     "modifier_head",
+     "category_purpose_activity",
+     "category_audience",
+     "terse_compound_adjacent",
+     "for_purpose_pattern"
+    ],
+    "partner_lexfiles_any": [
+     "noun.plant",
+     "noun.food",
+     "noun.artifact",
+     "noun.location",
+     "noun.object",
+     "noun.act"
+    ]
+   },
+   "rival_readings": [
+    {
+     "reading": "business_growth",
+     "cue_tokens": [
+      "revenue",
+      "sales",
+      "audience",
+      "followers",
+      "startup",
+      "startups",
+      "marketing",
+      "investment",
+      "portfolio",
+      "subscribers",
+      "ads",
+      "advertising"
+     ]
+    },
+    {
+     "reading": "childcare_nursery",
+     "cue_tokens": [
+      "baby",
+      "babies",
+      "infant",
+      "infants",
+      "toddler",
+      "toddlers",
+      "daycare",
+      "preschool",
+      "child",
+      "children",
+      "kids"
+     ]
+    },
+    {
+     "reading": "server_or_content_farm",
+     "cue_tokens": [
+      "server",
+      "servers",
+      "data",
+      "crypto",
+      "content",
+      "link",
+      "troll",
+      "bot",
+      "bots"
+     ]
+    },
+    {
+     "reading": "energy_farm",
+     "cue_tokens": [
+      "wind",
+      "solar",
+      "turbine",
+      "turbines"
+     ]
+    }
+   ],
+   "proposals": [
+    {
+     "lemma": "bloom",
+     "sense_id": "oewn-bloom__1.22.00..",
+     "gloss": "the organic process of bearing flowers",
+     "association_type": "growth_outcome",
+     "rationale": "Bloom is what cultivation brings about."
+    },
+    {
+     "lemma": "furrow",
+     "sense_id": "oewn-furrow__1.06.00..",
+     "gloss": "a long shallow trench in the ground (especially one made by a plow)",
+     "association_type": "cultivation_image",
+     "rationale": "The furrow is the mark of tending ground."
+    },
+    {
+     "lemma": "meadow",
+     "sense_id": "oewn-meadow__1.15.00..",
+     "gloss": "a piece of land covered or mostly covered with grass",
+     "association_type": "growing_place_image",
+     "rationale": "A meadow is restrained imagery of cultivated open land."
+    }
+   ],
+   "positive_fixtures": [
+    "Rooftop vegetable gardening",
+    "Lavender farm with a gift shop"
+   ],
+   "negative_fixtures": [
+    "Grow your business with ads",
+    "Server farm hosting"
+   ],
+   "source_hash": "c9442c0c04f018270146d50f8bd9fe142a8b6c32761754e58653e7409e25f47e"
+  },
+  {
+   "authority": "owned_naming_association_nqr1",
+   "revision": 1,
+   "authorship": "AI_ASSISTED_PROJECT_AUTHORING",
+   "activation_sense_ids": [],
+   "phrase_cues": [],
+   "exclusions": {
+    "negation": "record abstains when any of its cue lemmas occurs negated or as an exclusion",
+    "avoid": "record abstains when a cue lemma is Avoided; Avoided proposals and anchors are dropped",
+    "rival_readings": "record abstains when any rival-reading cue token occurs in the brief"
+   },
+   "id": "clean_freshen",
+   "kind": "functional_rule",
+   "scope": "cleaning places, things and textiles: cleaning, washing, laundry, detailing",
+   "rationale": "Cleaning restores a fresh, spotless state; the proposals name that bright, pristine result and the act of smartening.",
+   "cue_lemmas": [
+    "clean",
+    "cleans",
+    "cleaning",
+    "cleaner",
+    "cleaners",
+    "wash",
+    "washes",
+    "washing",
+    "laundry",
+    "laundromat",
+    "launderette",
+    "janitorial",
+    "housekeeping",
+    "maid",
+    "maids",
+    "scrub",
+    "detailing",
+    "sanitizing"
+   ],
+   "allowed_cue_roles": [
+    "activity",
+    "category",
+    "domain",
+    "object",
+    "unknown_content"
+   ],
+   "partner_requirement": {
+    "relations": [
+     "activity_object",
+     "modifier_head",
+     "category_purpose_activity",
+     "category_audience",
+     "terse_compound_adjacent",
+     "for_purpose_pattern"
+    ],
+    "partner_lexfiles_any": [
+     "noun.artifact",
+     "noun.location",
+     "noun.object",
+     "noun.group",
+     "noun.substance"
+    ]
+   },
+   "rival_readings": [
+    {
+     "reading": "clean_energy",
+     "cue_tokens": [
+      "energy",
+      "power",
+      "fuel",
+      "emissions",
+      "carbon",
+      "coal",
+      "electricity"
+     ]
+    },
+    {
+     "reading": "clean_eating",
+     "cue_tokens": [
+      "eating",
+      "diet",
+      "recipe",
+      "recipes",
+      "nutrition"
+     ]
+    },
+    {
+     "reading": "clean_code_or_data",
+     "cue_tokens": [
+      "code",
+      "data",
+      "database"
+     ]
+    },
+    {
+     "reading": "money_laundering",
+     "cue_tokens": [
+      "money",
+      "laundering",
+      "launder"
+     ]
+    },
+    {
+     "reading": "sobriety",
+     "cue_tokens": [
+      "sober",
+      "drug",
+      "drugs",
+      "rehab",
+      "addiction"
+     ]
+    }
+   ],
+   "proposals": [
+    {
+     "lemma": "sparkle",
+     "sense_id": "oewn-sparkle__1.07.00..",
+     "gloss": "the quality of shining with a bright reflected light",
+     "association_type": "clean_result_quality",
+     "rationale": "A cleaned surface sparkles."
+    },
+    {
+     "lemma": "pristine",
+     "sense_id": "oewn-pristine__5.00.00.clean.01",
+     "gloss": "immaculately clean and unused",
+     "association_type": "clean_result_descriptor",
+     "rationale": "Pristine names the state cleaning restores."
+    },
+    {
+     "lemma": "spruce",
+     "sense_id": "oewn-spruce__2.30.00..",
+     "gloss": "make neat, smart, or trim",
+     "association_type": "clean_act",
+     "rationale": "To spruce up is the act of making a place neat."
+    }
+   ],
+   "positive_fixtures": [
+    "Window cleaning for shops",
+    "Carpet washing for hotels"
+   ],
+   "negative_fixtures": [
+    "Clean energy consulting",
+    "Money laundering compliance"
+   ],
+   "source_hash": "7a9a94171b3b22f95195bfd7ac54fd8bdf49e3760c93b9157afc47f5db4f09fd"
+  },
+  {
+   "authority": "owned_naming_association_nqr1",
+   "revision": 1,
+   "authorship": "AI_ASSISTED_PROJECT_AUTHORING",
+   "activation_sense_ids": [],
+   "phrase_cues": [],
+   "exclusions": {
+    "negation": "record abstains when any of its cue lemmas occurs negated or as an exclusion",
+    "avoid": "record abstains when a cue lemma is Avoided; Avoided proposals and anchors are dropped",
+    "rival_readings": "record abstains when any rival-reading cue token occurs in the brief"
+   },
+   "id": "deliver_carry",
+   "kind": "functional_rule",
+   "scope": "carrying goods to people: delivery, couriers, shipping, removals, errands",
+   "rationale": "Delivery is quick, reliable carrying; the proposals name speed, a dash and the parcel itself.",
+   "cue_lemmas": [
+    "deliver",
+    "delivers",
+    "delivered",
+    "delivering",
+    "delivery",
+    "deliveries",
+    "courier",
+    "couriers",
+    "shipping",
+    "haulage",
+    "hauling",
+    "freight",
+    "removals",
+    "movers",
+    "errand",
+    "errands",
+    "dispatch"
+   ],
+   "allowed_cue_roles": [
+    "activity",
+    "category",
+    "domain",
+    "object",
+    "unknown_content"
+   ],
+   "partner_requirement": {
+    "relations": [
+     "activity_object",
+     "modifier_head",
+     "category_purpose_activity",
+     "category_audience",
+     "terse_compound_adjacent",
+     "for_purpose_pattern"
+    ],
+    "partner_lexfiles_any": [
+     "noun.artifact",
+     "noun.food",
+     "noun.plant",
+     "noun.object",
+     "noun.substance",
+     "noun.possession",
+     "noun.group",
+     "noun.communication"
+    ]
+   },
+   "rival_readings": [
+    {
+     "reading": "childbirth",
+     "cue_tokens": [
+      "baby",
+      "babies",
+      "birth",
+      "midwife",
+      "midwives",
+      "maternity",
+      "pregnancy",
+      "labour",
+      "labor",
+      "doula"
+     ]
+    },
+    {
+     "reading": "speech_delivery",
+     "cue_tokens": [
+      "speech",
+      "speeches",
+      "talk",
+      "talks",
+      "keynote",
+      "lecture",
+      "lectures",
+      "sermon",
+      "presentation"
+     ]
+    }
+   ],
+   "proposals": [
+    {
+     "lemma": "swift",
+     "sense_id": "oewn-swift__5.00.00.fast.01",
+     "gloss": "moving very fast",
+     "association_type": "delivery_quality",
+     "rationale": "Swiftness is what delivery customers value."
+    },
+    {
+     "lemma": "dash",
+     "sense_id": "oewn-dash__1.04.02..",
+     "gloss": "the act of moving with great haste",
+     "association_type": "delivery_act",
+     "rationale": "A dash is the quick run of a delivery."
+    },
+    {
+     "lemma": "parcel",
+     "sense_id": "oewn-parcel__1.06.00..",
+     "gloss": "a wrapped container",
+     "association_type": "delivery_object_image",
+     "rationale": "The parcel is the concrete object of delivery."
+    }
+   ],
+   "positive_fixtures": [
+    "Courier for legal documents",
+    "Grocery delivery for the elderly"
+   ],
+   "negative_fixtures": [
+    "Midwife who delivers babies at home",
+    "Keynote speech delivery coaching"
+   ],
+   "source_hash": "aa6deaf664691ee2c505be3b5d0312eeb86255ab527d5a61e34fd515e3514eb8"
+  },
+  {
+   "authority": "owned_naming_association_nqr1",
+   "revision": 1,
+   "authorship": "AI_ASSISTED_PROJECT_AUTHORING",
+   "activation_sense_ids": [],
+   "phrase_cues": [],
+   "exclusions": {
+    "negation": "record abstains when any of its cue lemmas occurs negated or as an exclusion",
+    "avoid": "record abstains when a cue lemma is Avoided; Avoided proposals and anchors are dropped",
+    "rival_readings": "record abstains when any rival-reading cue token occurs in the brief"
+   },
+   "id": "heal_soothe",
+   "kind": "functional_rule",
+   "scope": "caring for the body and health: clinics, therapy, massage, dentistry, wellness",
+   "rationale": "Health care relieves and shelters; the proposals name the remedy, a safe haven and the comfort it brings.",
+   "cue_lemmas": [
+    "clinic",
+    "clinics",
+    "therapy",
+    "therapies",
+    "therapist",
+    "therapists",
+    "physiotherapy",
+    "physio",
+    "massage",
+    "massages",
+    "chiropractic",
+    "chiropractor",
+    "dental",
+    "dentist",
+    "dentists",
+    "dentistry",
+    "wellness",
+    "rehabilitation",
+    "healing",
+    "heal",
+    "osteopath",
+    "osteopathy",
+    "acupuncture",
+    "spa"
+   ],
+   "allowed_cue_roles": [
+    "activity",
+    "category",
+    "domain",
+    "object",
+    "unknown_content"
+   ],
+   "partner_requirement": {
+    "relations": [
+     "activity_object",
+     "modifier_head",
+     "category_purpose_activity",
+     "category_audience",
+     "terse_compound_adjacent",
+     "for_purpose_pattern"
+    ],
+    "partner_lexfiles_any": [
+     "noun.body",
+     "noun.act",
+     "noun.state",
+     "noun.person",
+     "noun.group",
+     "noun.artifact",
+     "noun.location",
+     "noun.attribute"
+    ]
+   },
+   "rival_readings": [
+    {
+     "reading": "non_medical_clinic",
+     "cue_tokens": [
+      "legal",
+      "law",
+      "lawyer",
+      "lawyers",
+      "tax",
+      "taxes",
+      "coding",
+      "code",
+      "bike",
+      "bicycle",
+      "repair",
+      "tenants"
+     ]
+    },
+    {
+     "reading": "retail_therapy",
+     "cue_tokens": [
+      "retail",
+      "shopping"
+     ]
+    },
+    {
+     "reading": "massaging_figures",
+     "cue_tokens": [
+      "data",
+      "numbers",
+      "figures",
+      "statistics"
+     ]
+    }
+   ],
+   "proposals": [
+    {
+     "lemma": "remedy",
+     "sense_id": "oewn-remedy__1.06.00..",
+     "gloss": "a medicine or therapy that cures disease or relieve pain",
+     "association_type": "care_means",
+     "rationale": "A remedy is what care offers."
+    },
+    {
+     "lemma": "haven",
+     "sense_id": "oewn-haven__1.06.00..",
+     "gloss": "a shelter serving as a place of safety or sanctuary",
+     "association_type": "care_place_image",
+     "rationale": "A clinic should feel like a safe haven."
+    },
+    {
+     "lemma": "solace",
+     "sense_id": "oewn-solace__1.12.00..",
+     "gloss": "the comfort you feel when consoled in times of disappointment",
+     "association_type": "care_feeling",
+     "rationale": "Solace is the comfort good care brings."
+    }
+   ],
+   "positive_fixtures": [
+    "Sports massage therapy",
+    "Physiotherapy for runners"
+   ],
+   "negative_fixtures": [
+    "Free legal clinic for tenants",
+    "Retail therapy blog"
+   ],
+   "source_hash": "4b922ff9e3d71113dd976fab97fec98f6160e5dc54aaaccf4040d5b2ab842564"
+  },
+  {
+   "authority": "owned_naming_association_nqr1",
+   "revision": 1,
+   "authorship": "AI_ASSISTED_PROJECT_AUTHORING",
+   "activation_sense_ids": [],
+   "phrase_cues": [],
+   "exclusions": {
+    "negation": "record abstains when any of its cue lemmas occurs negated or as an exclusion",
+    "avoid": "record abstains when a cue lemma is Avoided; Avoided proposals and anchors are dropped",
+    "rival_readings": "record abstains when any rival-reading cue token occurs in the brief"
+   },
+   "id": "keep_accounts",
+   "kind": "functional_rule",
+   "scope": "keeping and checking financial records: accounting, bookkeeping, payroll, auditing",
+   "rationale": "Accounting is careful counting and recording; the proposals name the count, the record book and a classic counting tool.",
+   "cue_lemmas": [
+    "accounting",
+    "accountant",
+    "accountants",
+    "accountancy",
+    "bookkeeping",
+    "bookkeeper",
+    "bookkeepers",
+    "payroll",
+    "invoicing",
+    "auditing",
+    "auditor",
+    "auditors"
+   ],
+   "allowed_cue_roles": [
+    "activity",
+    "category",
+    "domain",
+    "object",
+    "unknown_content"
+   ],
+   "partner_requirement": {
+    "relations": [
+     "activity_object",
+     "modifier_head",
+     "category_purpose_activity",
+     "category_audience",
+     "terse_compound_adjacent",
+     "for_purpose_pattern"
+    ],
+    "partner_lexfiles_any": [
+     "noun.possession",
+     "noun.group",
+     "noun.act",
+     "noun.artifact",
+     "noun.communication",
+     "noun.person"
+    ]
+   },
+   "rival_readings": [
+    {
+     "reading": "accounting_for_as_explaining",
+     "cue_tokens": [
+      "explain",
+      "explaining",
+      "explanation",
+      "excuse",
+      "excuses"
+     ]
+    },
+    {
+     "reading": "non_financial_audit",
+     "cue_tokens": [
+      "energy",
+      "security",
+      "accessibility",
+      "safety",
+      "carbon",
+      "code"
+     ]
+    }
+   ],
+   "proposals": [
+    {
+     "lemma": "tally",
+     "sense_id": "oewn-tally__1.04.00..",
+     "gloss": "the act of counting; reciting numbers in ascending order",
+     "association_type": "accounts_act",
+     "rationale": "A tally is the basic act of keeping accounts."
+    },
+    {
+     "lemma": "ledger",
+     "sense_id": "oewn-ledger__1.21.00..",
+     "gloss": "a record in which commercial accounts are recorded",
+     "association_type": "accounts_record",
+     "rationale": "The ledger is the record accountants keep."
+    },
+    {
+     "lemma": "abacus",
+     "sense_id": "oewn-abacus__1.06.00..",
+     "gloss": "a calculator that performs arithmetic functions by manually sliding counters on rods or in grooves",
+     "association_type": "accounts_tool_image",
+     "rationale": "The abacus is a classic, friendly image of counting."
+    }
+   ],
+   "positive_fixtures": [
+    "Payroll for restaurants",
+    "Bookkeeping for plumbers"
+   ],
+   "negative_fixtures": [
+    "Energy auditing for homes",
+    "We do not offer bookkeeping or payroll"
+   ],
+   "source_hash": "6f98a662d814763345934ae20c9dff86460179e534c37de04eea1d7031e5a8fe"
+  },
+  {
+   "authority": "owned_naming_association_nqr1",
+   "revision": 1,
+   "authorship": "AI_ASSISTED_PROJECT_AUTHORING",
+   "activation_sense_ids": [],
+   "phrase_cues": [],
+   "exclusions": {
+    "negation": "record abstains when any of its cue lemmas occurs negated or as an exclusion",
+    "avoid": "record abstains when a cue lemma is Avoided; Avoided proposals and anchors are dropped",
+    "rival_readings": "record abstains when any rival-reading cue token occurs in the brief"
+   },
+   "id": "train_body",
+   "kind": "functional_rule",
+   "scope": "physical training and exercise: fitness, gyms, workouts, yoga, pilates, bootcamps",
+   "rationale": "Training builds strength and movement; the proposals name vigour, a stride and a flex.",
+   "cue_lemmas": [
+    "fitness",
+    "gym",
+    "gyms",
+    "workout",
+    "workouts",
+    "pilates",
+    "yoga",
+    "crossfit",
+    "calisthenics",
+    "bootcamp",
+    "bootcamps",
+    "exercise",
+    "exercises"
+   ],
+   "allowed_cue_roles": [
+    "activity",
+    "category",
+    "domain",
+    "object",
+    "unknown_content"
+   ],
+   "partner_requirement": {
+    "relations": [
+     "activity_object",
+     "modifier_head",
+     "category_purpose_activity",
+     "category_audience",
+     "terse_compound_adjacent",
+     "for_purpose_pattern"
+    ],
+    "partner_lexfiles_any": [
+     "noun.act",
+     "noun.artifact",
+     "noun.person",
+     "noun.group",
+     "noun.location",
+     "noun.cognition",
+     "noun.attribute",
+     "noun.communication",
+     "noun.time"
+    ]
+   },
+   "rival_readings": [
+    {
+     "reading": "fitness_function",
+     "cue_tokens": [
+      "algorithm",
+      "algorithms",
+      "evolutionary",
+      "genetic"
+     ]
+    },
+    {
+     "reading": "coding_bootcamp",
+     "cue_tokens": [
+      "coding",
+      "code",
+      "programming",
+      "developer",
+      "developers",
+      "software"
+     ]
+    },
+    {
+     "reading": "exercising_options",
+     "cue_tokens": [
+      "stock",
+      "options",
+      "shares"
+     ]
+    }
+   ],
+   "proposals": [
+    {
+     "lemma": "vigor",
+     "sense_id": "oewn-vigor__1.07.00..",
+     "gloss": "active strength of body or mind",
+     "association_type": "training_outcome",
+     "rationale": "Vigour is what training builds."
+    },
+    {
+     "lemma": "stride",
+     "sense_id": "oewn-stride__1.04.00..",
+     "gloss": "a step in walking or running",
+     "association_type": "training_movement",
+     "rationale": "A stride is the basic movement of running and walking."
+    },
+    {
+     "lemma": "flex",
+     "sense_id": "oewn-flex__1.04.00..",
+     "gloss": "the act of flexing",
+     "association_type": "training_movement",
+     "rationale": "Flexing is the visible act of strength."
+    }
+   ],
+   "positive_fixtures": [
+    "Pilates for new mothers",
+    "Outdoor bootcamp workouts in the park"
+   ],
+   "negative_fixtures": [
+    "Coding bootcamp for career changers",
+    "Fitness function for genetic algorithms"
+   ],
+   "source_hash": "daaa4ef04c4f5412557a03a89e632553b5ca882c69ce34064467cfba246463bd"
+  }
+ ],
+ "content_sha256": "0e696207cd20f14701d4e083ee385e6ab15c6a1a5c7c0a2df6a20ec58e2f7dec"
+}

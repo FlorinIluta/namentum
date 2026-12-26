@@ -1,0 +1,7 @@
+term,category,risk,generated_min_coverage,allow_if_explicit,allow_if_verified_relation,hard_generated,hard_unrelated_real,source,note
+gay,identity_sensitive,0.98,0.45,true,true,true,true,project_curated_v1,Identity term; block accidental unrelated brand readings while allowing explicit/relevant use
+queer,identity_sensitive,0.96,0.50,true,true,true,true,project_curated_v1,Identity term with legitimate explicit uses
+lesbian,identity_sensitive,0.98,0.55,true,true,true,true,project_curated_v1,Identity term with legitimate explicit uses
+bisexual,identity_sensitive,0.98,0.55,true,true,true,true,project_curated_v1,Identity term with legitimate explicit uses
+transgender,identity_sensitive,0.98,0.55,true,true,true,true,project_curated_v1,Identity term with legitimate explicit uses
+stool,body_ambiguity,0.92,0.60,true,true,true,true,project_curated_v1,Legitimate furniture word but undesirable unrelated bodily reading

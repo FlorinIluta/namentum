@@ -1,0 +1,14 @@
+{
+  "id": "A",
+  "name": "Literal/real-word discovery",
+  "target": 10000,
+  "strategy": "generic_real_word",
+  "source_files": [],
+  "candidate_types": [
+    "real"
+  ],
+  "forbidden_literal_terms": [],
+  "seed_offset": 81000,
+  "version": "1.1.0-generic-standard",
+  "semantic_access": "current_project_literal"
+}

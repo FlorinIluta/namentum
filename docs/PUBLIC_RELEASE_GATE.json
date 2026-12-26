@@ -1,0 +1,70 @@
+{
+ "schema": "namentum.public_release_gate.v3",
+ "policy": "NAMENTUM_C6L_PUBLIC_RELEASE_GATE_V3_2",
+ "ok": true,
+ "files_checked": 223,
+ "checks": [
+  {
+   "check": "G1_private_files_by_hash",
+   "ok": true
+  },
+  {
+   "check": "G2_private_records_in_data",
+   "ok": true
+  },
+  {
+   "check": "G3_private_names_in_tests",
+   "ok": true
+  },
+  {
+   "check": "G4_reaction_disclosure",
+   "ok": true
+  },
+  {
+   "check": "G5_private_project_tokens",
+   "ok": true
+  },
+  {
+   "check": "G6_learned_private_models",
+   "ok": true
+  },
+  {
+   "check": "G7_unknown_rights_overlay",
+   "ok": true
+  },
+  {
+   "check": "G8_notices_and_rights",
+   "ok": true
+  },
+  {
+   "check": "G9_dependencies_in_package",
+   "ok": true
+  },
+  {
+   "check": "G10_evaluation_outputs",
+   "ok": true
+  },
+  {
+   "check": "G11_file_types_and_manifest",
+   "ok": true
+  },
+  {
+   "check": "G12_commercial_only_material",
+   "ok": true
+  },
+  {
+   "check": "G13_licence_files",
+   "ok": true
+  },
+  {
+   "check": "G14_working_name",
+   "ok": true
+  },
+  {
+   "check": "G15_old_github_address",
+   "ok": true
+  }
+ ],
+ "scope": "every file of this package; this record and MANIFEST.sha256 are gated again after they are written",
+ "how": "experimental/c6_integrated_product_2026-11-03/tools/public_release_gate_c6p.mjs in the development repository: the private fingerprint is built there and never written into a package"
+}

@@ -1,0 +1,36 @@
+{
+ "schema": "c4.vocabulary.manifest.v1",
+ "status": "C4_EXPERIMENTAL_DERIVED_ASSET",
+ "output": {
+  "path": "data/generic/C4_VOCABULARY_V1.json.gz",
+  "sha256": "fecb53b8ec46ec1d2121a0373744b339748a430e87ae0dfb49a62a235f68731c",
+  "words": 44788,
+  "lexicon": 418,
+  "counts": {
+   "abstract": 14243,
+   "other": 9292,
+   "imagery": 4686,
+   "artifact": 3180,
+   "quality": 9480,
+   "aversive": 2993,
+   "body": 798,
+   "implement": 2232,
+   "food": 877
+  }
+ },
+ "inputs": {
+  "data/generic/oewn/OEWN_2025_SYNSETS_V1.jsonl.gz": "0ffab0575196549adb3d57a9e8925d417915421b6dead71c3b25b8d68e53111b",
+  "data/generic/oewn/OEWN_2025_LEMMA_SENSES_V1.jsonl.gz": "d6350a72272456428c6c4f4b6fbb3184d00d5cb856b556c378760b5711a507a0",
+  "data/generic/NQR31_OEWN_SENSE_ORDER_V1.json.gz": "b6f403c8111460138c195b68700bae3515ef7f1553cec53c133cb7190e93b042",
+  "data/generic/GENERIC_LEXICAL_BANK_V1.csv": "69076b9e9b9d56ff81cbdf35c6572bded1fada4e7625f6d9cd70683e571a3cd4",
+  "data/corpora/cmudict.dict": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+  "data/corpora/scowl_en_US_hunspell.dic": "829a043cf078d1e80e886289a13823454977f442a239a859d2133ea61944aa60",
+  "data/open/EN_SENTIMENT_V1_3_PDDL.xml": "0ca603db55570bab9b2865716a3696ede01e3da02b570c47628a9dbcc3b37d1e"
+ },
+ "licences": {
+  "oewn": "CC-BY-4.0",
+  "sentiment": "PDDL",
+  "cmudict": "BSD-style (shipped)",
+  "hunspell": "SCOWL (shipped)"
+ }
+}

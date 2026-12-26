@@ -1,0 +1,42 @@
+{
+ "schema": "namentum.public_package_record.v1",
+ "policy": "NAMENTUM_C6L_PUBLIC_PACKAGE_V3",
+ "private_build_commit": "e27f79fc30b4469948fb4472edc8d220c72ffd9c",
+ "version": "5.6.4-c6",
+ "built_from": "an explicit allowlist: the Studio entry points and public tests followed through their imports, the reviewed runtime data allowlist with retired consumer inputs excluded, launchers and shared formation configurations, the notices of the shipped sources and public documents",
+ "runtime_data_allowlist_sha256": "14eb2e2ad099cc497f9c72d8fc64692c0a031bac7479225e869885fff6dcf45a",
+ "runtime_data_allowlist_files": 61,
+ "application_files": 188,
+ "public_transforms": [
+  {
+   "file": "namentum/studio/ai_switch_v1.mjs",
+   "public_sha256": "4752c30cb16a7681c387f22bae60409eaeddeedb02600784cdccf98df91eb6c2",
+   "replacements": 2,
+   "reason": "the AI provider is switched off and its code is not in the public package (2026-12-26, the owner's decision)"
+  },
+  {
+   "file": "namentum/engine/THIRD_PARTY_NOTICES/OEWN_2025_NOTICE.md",
+   "public_sha256": "145e52106f9f717ff5d538bd8849d99fde2d936838774787358d84c016e6c271",
+   "replacements": 3,
+   "reason": "2026-12-25 (owner fix list): the public package says Namentum; this is the project's own notice, its meaning is unchanged and the source's licence text is not touched"
+  },
+  {
+   "file": "namentum/engine/THIRD_PARTY_NOTICES/EN_SENTIMENT_PDDL_NOTICE.md",
+   "public_sha256": "2ddaf740d2c1ebb0edbac195605678a69f1b6c1c3718e42bca51b5bff6f43c24",
+   "replacements": 1,
+   "reason": "2026-12-25 (owner fix list): the public package says Namentum; this is the project's own notice, its meaning is unchanged and the source's licence text is not touched"
+  }
+ ],
+ "public_comment_removal": {
+  "policy": "NAMENTUM_C6P_PUBLIC_COMMENT_REMOVAL_V1",
+  "files": 121,
+  "changed": 104,
+  "comments_removed": 2756,
+  "token_equivalent": true
+ },
+ "advanced_search": "not included",
+ "release_mode": "publication",
+ "licence": "AGPL-3.0-only for Namentum's own material; third-party data under its own licences (docs/FILE_LICENCES.json)",
+ "product_boundary": "NAMENTUM_C6L_PRODUCT_BOUNDARY_V1",
+ "static_manifest": "namentum/STATIC_MANIFEST_SHA256.txt lists this package's own namentum/ files"
+}
