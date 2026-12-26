@@ -53,7 +53,7 @@ It gives the agent two tools, `suggest_names` and `check_names`. Or add them you
 
 | Agent | One line | Tested? |
 |---|---|---|
-| Claude Code (2.1.275 or newer) | `/plugin install namentum --marketplace floriniluta/namentum` | Tested on Linux: it installs and connects, from a local copy of this package |
+| Claude Code (2.1.275 or newer) | `/plugin install namentum --marketplace floriniluta/namentum` | Tested on Linux: it installs from this address and makes names |
 | Codex and the ChatGPT desktop app (they share settings) | `codex mcp add namentum -- node "<folder>/namentum/app/mcp.mjs"` | Not tested |
 | Gemini CLI | `gemini extensions install https://github.com/floriniluta/namentum` | Not tested |
 | Grok Build | `grok mcp add namentum -- node "<folder>/namentum/app/mcp.mjs"` | Not tested |
