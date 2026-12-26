@@ -22,17 +22,21 @@ So we tried more pairs of keywords. With **momentum** and **name**, this name ca
 
 Two lessons we kept: **two short words work best**, and **check before you fall in love**.
 
-## Start in two steps
+## Start in three steps
 
-1. Install **Node.js 22.13 or newer** from <https://nodejs.org>. Nothing else is needed.
-2. Download Namentum, extract the whole zip file, and open the new folder:
+1. Install **Node.js** (22.13 or newer) from <https://nodejs.org>. Nothing else is needed.
+2. **[Download Namentum](https://github.com/floriniluta/namentum/archive/refs/heads/main.zip)** (zip, about 55 MB) and extract the whole zip file.
+3. Open the new folder and start it:
    - **Windows:** double-click `Start Namentum.cmd`;
    - **macOS:** double-click `Start Namentum.command` (the first time, macOS asks you to allow it: `docs/INSTALL.md`);
    - **Linux:** run `./start-namentum.sh`.
 
-Namentum opens in your browser. Choose **Quit** on its page to stop it; it also stops by itself about a minute after you close its last page.
+Namentum opens in your browser. Type two keywords and press Enter. That's it.
 
-**Windows** can warn about an unknown publisher, because the app is not signed. Continue only if you downloaded it from our GitHub page.
+Choose **Quit** on its page to stop it; it also stops by itself about a minute after you close its last page.
+
+**Windows** can warn about an unknown publisher, because the app is not signed. If you downloaded it from our GitHub page, choose **More info**, then
+**Run anyway**.
 
 Full instructions, troubleshooting, update, reset and uninstall: `docs/INSTALL.md`.
 
