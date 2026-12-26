@@ -1,6 +1,6 @@
 {
   "name": "namentum",
   "version": "5.6.4-c6",
-  "description": "Names for products, apps and packages from two keywords, with the reason behind each name and domain checks. Runs on your computer.",
+  "description": "Names for products, apps and packages from a few keywords, with the reason behind each name and domain checks. Runs on your computer.",
   "mcpServers": {"namentum": {"command": "node", "args": ["${extensionPath}${/}namentum${/}app${/}mcp.mjs"]}}
 }

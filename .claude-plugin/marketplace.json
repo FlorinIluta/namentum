@@ -2,5 +2,5 @@
   "name": "namentum",
   "owner": {"name": "Florin Iluta"},
   "description": "Namentum, the open-source naming engine that named itself.",
-  "plugins": [{"name": "namentum", "source": "./", "description": "Names from two keywords, with reasons and domain checks."}]
+  "plugins": [{"name": "namentum", "source": "./", "description": "Names from a few keywords, with reasons and domain checks."}]
 }

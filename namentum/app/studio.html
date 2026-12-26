@@ -242,7 +242,7 @@ function formHtml(p){
   const d=draftFor(p),dis=p&&(state.busy||state.checking)?'disabled':'';
   return `<form id="composeForm" novalidate>
     <div class="kw"><label for="keywords">Keywords</label><input id="keywords" type="text" value="${esc(d.keywords)}" placeholder="momentum name" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="keywordsHint" ${dis}>
-      <p class="hint" id="keywordsHint">Two short words work best. Press Enter to make names.</p></div>
+      <p class="hint" id="keywordsHint">One to five words. Two short ones work best. Press Enter to make names.</p></div>
     <div class="what"><label for="brief">What is it? <span>(optional)</span></label><input id="brief" type="text" value="${esc(d.brief)}" maxlength="2000" placeholder="an app for freelancers" autocomplete="off" aria-describedby="briefHint" ${dis}>
       <p class="hint" id="briefHint">Helps pick the right meaning of your keywords.</p></div>
     <div class="go-row"><button class="btn brand" type="submit" id="go" ${dis}>Generate names</button><span class="changed" id="changed" role="status"></span>${p&&state.busy?'<span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>':''}</div>
@@ -255,7 +255,7 @@ function formHtml(p){
 }
 const paintAll=()=>$('#d-all')?.setAttribute('aria-pressed',String(DOMAINS.every(t=>$('#d-'+t).checked)));
 const usable=w=>/^[a-z][a-z' -]{1,30}$/.test(w);                                                                                               
-const noKeyword=w=>!w.length?'Type one or two keywords.':w.every(x=>!/\p{L}/u.test(x))?'Use words with letters.':w.some(x=>x.length>31)?'That word is too long.':'Use whole words with the letters a to z.';
+const noKeyword=w=>!w.length?'Type at least one keyword.':w.every(x=>!/\p{L}/u.test(x))?'Use words with letters.':w.some(x=>x.length>31)?'That word is too long.':'Use whole words with the letters a to z.';
                                                                                                                                                  
                                                                                                                                             
 let listAt=0;const AGAIN_MS=1500;
@@ -321,13 +321,13 @@ function renderStart(){
   app.innerHTML=`<section class="start" aria-labelledby="startH">
     <div>
       <h1 id="startH">What are you naming?</h1>
-      <p class="lede">Type two keywords. Namentum makes names from them and from sound, and shows how each one was made.</p>
+      <p class="lede">Type one or more keywords; two work best. Namentum makes names from them and from sound, and shows how each one was made.</p>
       ${formHtml(null)}
       ${errorNote()}
       <div class="tries"><span class="small muted">Or try</span>${EXAMPLES.map(x=>`<button type="button" class="try" data-ex="${esc(x)}">${esc(x)}</button>`).join('')}</div>
     </div>
     <aside class="howto" aria-label="How Namentum works"><ol>
-      <li><b>Type two keywords</b><span>What it is, how it should feel. No account.</span></li>
+      <li><b>Type your keywords</b><span>One is enough, two work best: what it is, how it should feel.</span></li>
       <li><b>Refine</b><span>Like names, ask for more like them, or avoid a word.</span></li>
       <li><b>Shortlist and check</b><span>Compare side by side, check domains and package names, then download.</span></li></ol>
       <ul class="facts"><li>Runs on this computer</li><li>Works offline; checks need a connection</li><li>No account, no AI key</li></ul></aside>
@@ -395,7 +395,7 @@ function renderWork(){
   <div class="tools"><div class="tabs" role="group" aria-label="Show names made">${tabs.map(([k,l])=>`<button class="tab" type="button" data-filter="${k}" aria-pressed="${state.filter===k}">${esc(l)}<span class="n">${k==='all'?every.length:counts(k)}</span></button>`).join('')}</div></div>
   ${state.busy?`<div class="busybar" id="busyRow" tabindex="-1"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span role="status">${esc(state.busy)}…</span><button class="btn sm" id="cancelNaming" type="button">Cancel</button></div>`:''}
   ${errorNote()}
-  <div class="work"><div class="sheet" aria-label="Names">${p.boards.length&&!(p.boards.at(-1).provenance||p).ideas?.length?'<p class="kw-tip" id="kwTip"><a href="#keywords">Add two keywords for better names</a></p>':''}${setsHtml||`<div class="empty">No names match this filter yet. Choose “All” to review the names.</div>`}
+  <div class="work"><div class="sheet" aria-label="Names">${p.boards.length&&!(p.boards.at(-1).provenance||p).ideas?.length?'<p class="kw-tip" id="kwTip"><a href="#keywords">Add keywords for better names</a></p>':''}${setsHtml||`<div class="empty">No names match this filter yet. Choose “All” to review the names.</div>`}
     <p class="foot-note"><span>Each list keeps the keywords and text it was made from. <b>New project</b> starts a separate one.</span></p></div>
     ${shortlist(p)}</div>
   <button class="mobilebar" type="button" id="toList" aria-controls="shortlist"><span>Shortlist${p.favourites.length?' · check and download':''}</span><b>${p.favourites.length}</b></button>`;

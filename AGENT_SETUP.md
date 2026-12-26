@@ -3,7 +3,7 @@
 You are a coding agent, and the user asked you to set up Namentum. Follow these steps in order. Install nothing else and change no other
 setting. If a step fails, stop and tell the user what you saw.
 
-Namentum is a local program that makes names from two keywords and says how each was made. You use it through a local MCP server with two
+Namentum is a local program that makes names from your keywords and says how each was made. You use it through a local MCP server with two
 tools, `suggest_names` and `check_names`. It needs no account and no key.
 
 ## 1. Check Node.js

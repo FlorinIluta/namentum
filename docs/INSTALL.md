@@ -50,7 +50,7 @@ the one that is running first; a list that it is making is finished.
 
 ## First run
 
-- Type two keywords, for example `momentum name`, and press Enter. The line under them, "What is it?", is optional: it helps Namentum pick the
+- Type one to five keywords, for example `momentum name`, and press Enter. Two short words work best. The line under them, "What is it?", is optional: it helps Namentum pick the
   right meaning of your keywords.
 - The engine gets ready while you type, so the first list usually takes a few seconds; just after a start it can take up to about 20 seconds.
 - Namentum is served at <http://127.0.0.1:41737/>. If another program uses that port, Namentum picks the next free one, up to 41747.

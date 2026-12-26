@@ -1,7 +1,7 @@
 {
   "name": "namentum",
   "displayName": "Namentum",
-  "description": "Names for products, apps and packages from two keywords, with the reason behind each name and domain checks. Runs on your computer.",
+  "description": "Names for products, apps and packages from a few keywords, with the reason behind each name and domain checks. Runs on your computer.",
   "author": {"name": "Florin Iluta"},
   "homepage": "https://github.com/floriniluta/namentum",
   "repository": "https://github.com/floriniluta/namentum",

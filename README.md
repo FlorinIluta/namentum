@@ -1,6 +1,7 @@
 # Namentum
 
-**The naming engine that named itself.** Type two keywords and get a list of names with the reason behind each one.
+**The naming engine that named itself.** Type a few keywords and get a list of names with the reason behind each one.
+One keyword is enough, two work best, five is the most.
 It is free, open source and runs on your own computer.
 
 ![Namentum Studio: a list of names for a bakery, each with how it was made](.github/images/studio.png)
@@ -31,7 +32,7 @@ Two lessons we kept: **two short words work best**, and **check before you fall 
    - **macOS:** double-click `Start Namentum.command` (the first time, macOS asks you to allow it: `docs/INSTALL.md`);
    - **Linux:** run `./start-namentum.sh`.
 
-Namentum opens in your browser. Type two keywords and press Enter. That's it.
+Namentum opens in your browser. Type one or more keywords and press Enter. That's it.
 
 Choose **Quit** on its page to stop it; it also stops by itself about a minute after you close its last page.
 
@@ -71,7 +72,7 @@ local program. There, use the Namentum app itself.
 ## What it does
 
 - **Studio**, one page for everything:
-  - two keywords, then **Generate names**; one line that says what it is helps, but is optional;
+  - one to five keywords, then **Generate names**; one line that says what it is helps, but is optional;
   - **More names**, **More like this** and words to avoid;
   - favourites, **Compare**, preliminary **Check**;
   - **CSV** downloads and a **report**;
@@ -97,7 +98,7 @@ local program. There, use the Namentum app itself.
   These are automatic checks, not a guarantee.
 
 What Namentum does **not** do: clear trademarks, predict registrability, or guarantee that a domain, package or handle can be obtained. Namentum's
-names have no independent human quality evaluation yet: some lists are good, some miss the point. Two keywords usually help.
+names have no independent human quality evaluation yet: some lists are good, some miss the point. A second keyword usually helps.
 
 ## Documents
 

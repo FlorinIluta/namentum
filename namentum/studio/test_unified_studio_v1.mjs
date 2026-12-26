@@ -43,8 +43,8 @@ await t('keywords only, description only, both empty: what is accepted, what the
   k.favourite(q.id,{key:q.boards[0].board[0].key});assert.match(k.exportCsv(q.id,{scope:'all'}),/"project \+ continuity"/);const r=k.report(q.id);assert.equal(r.json.project.brief,'project + continuity');assert.match(r.html,/<h1>project \+ continuity<\/h1>/);assert.match(r.html,/Keywords: project \+ continuity/);assert.doesNotMatch(r.html,/Original brief/);
   ({q,a}=await gen({brief:'an app for freelancers'}));assert.deepEqual([a.input,a.ideas],['an app for freelancers',[]]);assert.equal(k.present(q).title,'an app for freelancers');
   ({q,a}=await gen({ideas:'momentum name',brief:'an app for freelancers'}));assert.deepEqual([a.input,a.ideas],['an app for freelancers',['momentum','name']]);assert.equal(k.present(q).title,'an app for freelancers');
-  const n=calls.length;for(const b of [{},{brief:' ',ideas:' , '},{brief:'',ideas:[]}])await assert.rejects(k.createProject(b),e=>e.message==='Type one or two keywords.'&&e.http===400);assert.equal(calls.length,n);
-  await assert.rejects(k.updateBrief(q.id,{brief:'',ideas:''}),/Type one or two keywords/);
+  const n=calls.length;for(const b of [{},{brief:' ',ideas:' , '},{brief:'',ideas:[]}])await assert.rejects(k.createProject(b),e=>e.message==='Type at least one keyword.'&&e.http===400);assert.equal(calls.length,n);
+  await assert.rejects(k.updateBrief(q.id,{brief:'',ideas:''}),/Type at least one keyword/);
   const one=(await gen({ideas:'bread'})).q;await assert.rejects(k.avoidWord(one.id,{word:'bread'}),/your only keyword/);assert.deepEqual([k.getProject(one.id).ideas,k.getProject(one.id).avoid],[['bread'],[]]);
 });
 await t('commas separate keywords, else spaces; 1, 2, 3 and 5 are kept in order, 6 are refused, an older project keeps its 7',async()=>{

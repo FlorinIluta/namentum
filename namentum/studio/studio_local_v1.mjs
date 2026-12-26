@@ -40,7 +40,7 @@ const answered = f => f.status === 'found' || f.status === 'no_result';
                                                                                                                                
 export function noKeywordV1(typed) {
   const w = typed.map(x => String(x).trim()).filter(Boolean);
-  return !w.length ? 'Type one or two keywords.' : w.every(x => !/\p{L}/u.test(x)) ? 'Use words with letters.' : w.some(x => x.length > 31) ? 'That word is too long.' : 'Use whole words with the letters a to z.';
+  return !w.length ? 'Type at least one keyword.' : w.every(x => !/\p{L}/u.test(x)) ? 'Use words with letters.' : w.some(x => x.length > 31) ? 'That word is too long.' : 'Use whole words with the letters a to z.';
 }
 export function validateBriefV1(b = {}, {had = 0} = {}) {
   const brief = String(b.brief ?? '').replace(/\s+/g, ' ').trim();
@@ -53,7 +53,7 @@ export function validateBriefV1(b = {}, {had = 0} = {}) {
   const ideas = list(Array.isArray(b.ideas) ? b.ideas : splitKeywordsV1(b.ideas), 60);
   if (ideas.length > Math.max(MAX_KEYWORDS, had)) throw new StudioError('too_many_keywords', `Use up to ${MAX_KEYWORDS} keywords. Put a longer text in the line below.`);
   if (!ideas.length && !brief) throw new StudioError('brief_too_short', noKeywordV1(Array.isArray(b.ideas) ? b.ideas : splitKeywordsV1(b.ideas)));
-  if (!ideas.length && brief.length < 3) throw new StudioError('brief_too_short', 'Type one or two keywords, or a longer description.');
+  if (!ideas.length && brief.length < 3) throw new StudioError('brief_too_short', 'Type at least one keyword, or a longer description.');
   return {brief, ideas, avoid: list(b.avoid, 20), direction,maxLetters,domains:DOMAIN_ENDINGS_V1.filter(t=>domains.includes(t)), name: String(b.name || '').trim().slice(0, 80) || titleOfV1({brief, ideas}).slice(0, 48)};
 }
 
