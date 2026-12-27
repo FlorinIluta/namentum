@@ -43,7 +43,7 @@ Full instructions, troubleshooting, update, reset and uninstall: `docs/INSTALL.m
 
 ## Use it from your AI agent
 
-Paste this into a coding agent that runs on your computer:
+Paste this into your coding agent:
 
 ```text
 Set up Namentum from https://github.com/floriniluta/namentum by following AGENT_SETUP.md, then find a name for this project.
@@ -64,12 +64,17 @@ Namentum.
 {"mcpServers": {"namentum": {"command": "node", "args": ["<folder>/namentum/app/mcp.mjs"]}}}
 ```
 
-**Tested so far:** the Claude Code install (on Linux) and the local server that every line starts. The other lines follow each product's own
-documentation (December 2026), but we have not tried them yet. Every way needs Node.js 22.13 or newer. Gemini CLI no longer works with a free or
-Google AI Pro or Ultra account.
+**Tested on 27 December 2026, in each agent's own Linux cloud environment:**
 
-**The limit:** this works in agents that run on your computer. The chat websites (chatgpt.com, gemini.google.com, grok.com) cannot start a
-local program. There, use the Namentum app itself.
+- **Claude Code:** followed the sentence above, set Namentum up and suggested names for a project.
+- **Codex in ChatGPT:** found both tools, made names and checked a live domain.
+- **Google Antigravity:** set Namentum up, made names, and all the server's tests passed.
+
+The other lines follow each product's own documentation, but we have not tried them yet. Every way needs Node.js 22.13 or newer. Gemini CLI no
+longer works with a free or Google AI Pro or Ultra account.
+
+**What the agent needs:** it must be able to run programs, on your computer or in its own cloud environment. A plain chat without that cannot
+start Namentum; use the app itself there. In a cloud environment you may have to set it up again for each new session.
 
 ## What it does
 
