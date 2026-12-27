@@ -49,22 +49,24 @@ Paste this into a coding agent that runs on your computer:
 Set up Namentum from https://github.com/floriniluta/namentum by following AGENT_SETUP.md, then find a name for this project.
 ```
 
-It gives the agent two tools, `suggest_names` and `check_names`. Or add them yourself. `<folder>` is the folder where you keep Namentum.
+It gives the agent two tools, `suggest_names` and `check_names`. Or add them yourself, with one line. `<folder>` is the folder where you keep
+Namentum.
 
-| Agent | One line | Tested? |
-|---|---|---|
-| Claude Code (2.1.275 or newer) | `/plugin install namentum --marketplace floriniluta/namentum` | Tested on Linux: it installs from this address and makes names |
-| Codex and the ChatGPT desktop app (they share settings) | `codex mcp add namentum -- node "<folder>/namentum/app/mcp.mjs"` | Not tested |
-| Gemini CLI | `gemini extensions install https://github.com/floriniluta/namentum` | Not tested |
-| Grok Build | `grok mcp add namentum -- node "<folder>/namentum/app/mcp.mjs"` | Not tested |
-| Cursor and other MCP clients | the entry below, for Cursor in `~/.cursor/mcp.json` | Not tested |
+| Agent | One line |
+|---|---|
+| Claude Code (2.1.275 or newer) | `/plugin install namentum --marketplace floriniluta/namentum` |
+| Codex and the ChatGPT desktop app (they share settings) | `codex mcp add namentum -- node "<folder>/namentum/app/mcp.mjs"` |
+| Gemini CLI | `gemini extensions install https://github.com/floriniluta/namentum` |
+| Grok Build | `grok mcp add namentum -- node "<folder>/namentum/app/mcp.mjs"` |
+| Cursor, Antigravity and other MCP clients | the entry below, in the agent's own MCP settings (for Cursor: `~/.cursor/mcp.json`) |
 
 ```json
 {"mcpServers": {"namentum": {"command": "node", "args": ["<folder>/namentum/app/mcp.mjs"]}}}
 ```
 
-The lines that are not tested follow each product's own documentation (December 2026), and the server behind them is tested. Every way needs
-Node.js 22.13 or newer. Gemini CLI no longer works with a free or Google AI Pro or Ultra account.
+**Tested so far:** the Claude Code install (on Linux) and the local server that every line starts. The other lines follow each product's own
+documentation (December 2026), but we have not tried them yet. Every way needs Node.js 22.13 or newer. Gemini CLI no longer works with a free or
+Google AI Pro or Ultra account.
 
 **The limit:** this works in agents that run on your computer. The chat websites (chatgpt.com, gemini.google.com, grok.com) cannot start a
 local program. There, use the Namentum app itself.
