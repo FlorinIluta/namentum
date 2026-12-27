@@ -36,8 +36,8 @@ server called `namentum` is already there and starts `<folder>/namentum/app/mcp.
 | Claude Code | `claude mcp add --scope user namentum -- node "<folder>/namentum/app/mcp.mjs"` | `~/.claude.json` |
 | Codex, ChatGPT desktop app | `codex mcp add namentum -- node "<folder>/namentum/app/mcp.mjs"` | `~/.codex/config.toml` |
 | Gemini CLI | `gemini mcp add --scope user namentum node "<folder>/namentum/app/mcp.mjs"` | `~/.gemini/settings.json` |
-| Grok Build | `grok mcp add namentum -- node "<folder>/namentum/app/mcp.mjs"` | `~/.grok/config.toml` |
-| Cursor | add the entry below | `~/.cursor/mcp.json` |
+| Grok Build in the terminal | `grok mcp add namentum -- node "<folder>/namentum/app/mcp.mjs"` | `~/.grok/config.toml` |
+| Grok Build desktop app (formerly Cursor) | add the entry below | `~/.cursor/mcp.json` |
 | Another MCP client | add the entry below | its own MCP settings |
 
 Add this entry and keep every other entry in the file:

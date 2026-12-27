@@ -57,20 +57,22 @@ Namentum.
 | Claude Code (2.1.275 or newer) | `/plugin install namentum --marketplace floriniluta/namentum` |
 | Codex and the ChatGPT desktop app (they share settings) | `codex mcp add namentum -- node "<folder>/namentum/app/mcp.mjs"` |
 | Gemini CLI | `gemini extensions install https://github.com/floriniluta/namentum` |
-| Grok Build | `grok mcp add namentum -- node "<folder>/namentum/app/mcp.mjs"` |
-| Cursor, Antigravity and other MCP clients | the entry below, in the agent's own MCP settings (for Cursor: `~/.cursor/mcp.json`) |
+| Grok Build desktop app (formerly Cursor) | the entry below, in `~/.cursor/mcp.json` (the file kept its old name) |
+| Grok Build in the terminal | `grok mcp add namentum -- node "<folder>/namentum/app/mcp.mjs"` |
+| Antigravity and other MCP clients | the entry below, in the agent's own MCP settings |
 
 ```json
 {"mcpServers": {"namentum": {"command": "node", "args": ["<folder>/namentum/app/mcp.mjs"]}}}
 ```
 
-**Tested on 27 December 2026, in each agent's own Linux cloud environment:**
+**Tested on 27 December 2026**, the first three in the agent's own Linux cloud environment and Grok Build on a Windows PC:
 
 - **Claude Code:** followed the sentence above, set Namentum up and suggested names for a project.
 - **Codex in ChatGPT:** found both tools, made names and checked a live domain.
 - **Google Antigravity:** set Namentum up, made names, and all the server's tests passed.
+- **Grok Build desktop app (formerly Cursor):** set Namentum up on Windows without Git, made a list of names and loaded both tools.
 
-The other lines follow each product's own documentation, but we have not tried them yet. Every way needs Node.js 22.13 or newer. Gemini CLI no
+Gemini CLI and Grok Build in the terminal follow their own documentation, but we have not tried them yet. Every way needs Node.js 22.13 or newer. Gemini CLI no
 longer works with a free or Google AI Pro or Ultra account.
 
 **What the agent needs:** it must be able to run programs, on your computer or in its own cloud environment. A plain chat without that cannot
